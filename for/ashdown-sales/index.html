@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Glass merchants | Ashdown (Sales) Ltd</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/ashdown-sales/"><meta property="og:title" content="Glass merchants | Ashdown (Sales) Ltd"><meta property="og:description" content="A new homepage for Glass merchants | Ashdown (Sales) Ltd."><meta property="og:image" content="https://operasolutions.tech/for/ashdown-sales/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/ashdown-sales/share-card.jpg">
+<meta name="description" content="Ashdown (Sales) Ltd, Cardiff. Stained glass, leaded windows, sash window and glass restoration, glass panels and doors. Founded in 1889.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --room:#2a2a2a;        /* the dark wall around their round window */
+  --room-2:#333333;
+  --paper:#f4f0e7;
+  --paper-2:#e9e3d5;
+  --cream:#f1ebdf;
+  --indigo:#2e3192;      /* their own blue */
+  --indigo-deep:#1d1f5e;
+  --lead:#4a4d53;
+  --amber:#f2a531;
+  --text:#24242a;
+  --muted:#5b5a60;
+  --display:"Libre Caslon Display","Libre Caslon Text",Georgia,serif;
+  --serif:"Libre Caslon Text",Georgia,serif;
+  --sans:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --wrap:1200px;
+  --gut:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,figure,blockquote,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.skip{position:absolute;left:-999px;top:0;background:var(--amber);color:#111;padding:12px 16px;z-index:20}
+.skip:focus{left:8px;top:8px}
+
+h2{font-family:var(--display);font-weight:400;font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.08;letter-spacing:-.005em}
+h3{font-family:var(--serif);font-weight:700;font-size:1.12rem;line-height:1.35}
+.lede{font-family:var(--serif);font-size:clamp(1.15rem,1.7vw,1.38rem);line-height:1.55}
+
+/* ---------- header + hero: the page is the dark room, the window is theirs ---------- */
+.top{background:var(--room);color:var(--cream);position:relative;overflow:hidden}
+.bar{position:relative;z-index:3;display:flex;align-items:center;gap:28px;height:92px;border-bottom:1px solid #444}
+.name{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.name img{width:46px;height:auto}
+.name span{font-family:var(--serif);font-size:1.32rem;letter-spacing:.005em;white-space:nowrap}
+.nav{display:flex;gap:26px;font-size:.95rem}
+.nav a{text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-bottom-color:var(--amber)}
+.bar .tel{font-weight:600;text-decoration:none;white-space:nowrap;padding:11px 18px;border:1px solid rgba(241,235,223,.45);font-size:1rem}
+.bar .tel:hover{border-color:var(--amber);color:var(--amber)}
+.menu{display:none}
+
+.hero{position:relative;z-index:2}
+.hero-text{padding:clamp(40px,7vw,96px) 0 clamp(56px,8vw,120px);max-width:min(600px,calc(100vw - 800px))}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(2.6rem,4.3vw,4.1rem);line-height:1.04;letter-spacing:-.01em}
+.hero p{margin-top:26px;font-family:var(--serif);font-size:1.16rem;line-height:1.6;color:#ddd6c8;max-width:31em}
+.founded{display:block;margin-top:30px;font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--amber)}
+.actions{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:34px}
+.btn{display:inline-block;background:var(--amber);color:#1c1b19;font-weight:600;text-decoration:none;padding:16px 26px;font-size:1.02rem;line-height:1.2}
+.btn:hover{background:#ffbb52}
+.btn.indigo{background:var(--indigo);color:#fff}
+.btn.indigo:hover{background:var(--indigo-deep)}
+.plain{font-weight:500;text-underline-offset:5px;text-decoration-thickness:1px;padding:12px 0}
+.roundel{position:absolute;top:93px;right:-150px;height:calc(100% - 93px);width:auto;max-width:none;z-index:1}
+.roundel-small{display:none}
+
+/* ---------- intro ---------- */
+.intro{padding:clamp(64px,9vw,128px) 0 clamp(56px,7vw,96px)}
+.intro .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(36px,7vw,110px);align-items:start}
+.intro .lede{color:var(--indigo-deep);font-size:clamp(1.35rem,2.5vw,1.95rem);line-height:1.42}
+.intro .lede + p{margin-top:24px;max-width:38em}
+.index li{border-top:2px solid var(--lead)}
+.index li:last-child{border-bottom:2px solid var(--lead)}
+.index a{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:17px 2px;text-decoration:none;font-family:var(--serif);font-size:1.12rem}
+.index a span:last-child{font-family:var(--sans);font-size:.9rem;color:var(--muted);white-space:nowrap}
+.index a:hover{color:var(--indigo)}
+
+/* ---------- stained glass ---------- */
+.dark{background:var(--room);color:var(--cream)}
+.stained{padding:clamp(64px,9vw,120px) 0 clamp(64px,9vw,120px)}
+.stained .head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:end}
+.stained .head p{color:#d9d2c4}
+.stained .head p + p{margin-top:16px}
+.wall{display:flex;gap:14px;margin-top:clamp(40px,6vw,72px)}
+.half{display:flex;gap:14px;min-width:0}
+.half.a{flex:538}.half.b{flex:461}
+.col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.a .col:first-child{flex:256}.a .col:last-child{flex:282}
+.b .col:first-child{flex:241}.b .col:last-child{flex:220}
+.wall img{width:100%;background:#1c1c1c}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);margin-top:clamp(36px,5vw,64px)}
+.notes h3{color:var(--amber);font-weight:400;font-style:italic;font-size:1.25rem;margin-bottom:10px}
+.ruled li{padding:11px 0;border-top:1px solid rgba(241,235,223,.2)}
+.ruled li:last-child{border-bottom:1px solid rgba(241,235,223,.2)}
+
+/* ---------- restoration ---------- */
+.restore{padding:clamp(64px,9vw,128px) 0}
+.restore .top-row{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.restore h2{color:var(--indigo-deep)}
+.restore .lede{margin-top:26px}
+.keep{margin-top:34px;padding:22px 0 22px 26px;border-left:6px solid var(--lead);font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.05rem);line-height:1.22;color:var(--indigo-deep)}
+.keep small{display:block;margin-top:12px;font-family:var(--sans);font-size:.98rem;line-height:1.55;color:var(--text)}
+.pair{display:grid;grid-template-columns:1.12fr .88fr;gap:14px;align-items:end}
+.pair figure{position:relative}
+.pair img{width:100%;border:6px solid var(--lead)}
+.pair figcaption{margin-top:10px;font-size:.95rem;color:var(--muted)}
+.pair figcaption b{font-family:var(--serif);font-weight:700;color:var(--text)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);margin-top:clamp(48px,7vw,88px)}
+.two h3{margin-bottom:6px;color:var(--indigo-deep);font-size:1.22rem}
+.two p{margin-bottom:16px}
+.light li{padding:10px 0;border-top:1px solid #cfc8b8}
+.light li:last-child{border-bottom:1px solid #cfc8b8}
+
+/* ---------- doors ---------- */
+.doors{background:var(--indigo-deep);color:var(--cream)}
+.doors .grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(32px,6vw,96px);align-items:center}
+.doors .photo{align-self:stretch}
+.doors .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;min-height:520px}
+.doors .copy{padding:clamp(64px,8vw,112px) 0}
+.doors p{color:#dcd8ee;margin-top:20px;max-width:36em}
+.patterns{margin-top:36px;padding-top:26px;border-top:1px solid rgba(241,235,223,.28)}
+.patterns h3{font-weight:400;font-family:var(--sans);font-size:1rem;color:#c9c5e6}
+.patterns ul{display:flex;flex-wrap:wrap;gap:4px 30px;margin-top:10px;font-family:var(--display);font-style:normal;font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.25}
+.patterns ul li:nth-child(even){color:var(--amber)}
+.patterns p{font-size:.98rem;margin-top:14px}
+.swatches{display:flex;gap:12px;align-items:flex-end;margin-top:26px}
+.swatches img{height:118px;width:auto;border:4px solid #0f1038}
+.swatches span{font-size:.92rem;color:#c9c5e6;max-width:15em;padding-left:6px}
+.supply{margin-top:34px;columns:2;column-gap:36px}
+.supply li{padding:9px 0;border-top:1px solid rgba(241,235,223,.2);break-inside:avoid}
+
+/* ---------- merchants: the stock list set out as a leaded light ---------- */
+.merchant{padding:clamp(64px,9vw,128px) 0}
+.merchant .head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:end}
+.merchant h2{color:var(--indigo-deep)}
+.merchant .body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);margin-top:clamp(40px,6vw,72px);align-items:start}
+.leaded{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;background:var(--lead);border:6px solid var(--lead)}
+.leaded li{background:#fbf8f1;padding:22px 16px;min-height:132px;display:flex;align-items:flex-end;font-family:var(--serif);font-size:1.08rem;line-height:1.25;grid-column:span 2}
+.leaded .w3{grid-column:span 3}
+.leaded .w4{grid-column:span 4}
+.leaded .b{background:#cfe0ee}
+.leaded .r{background:#f0cfc9}
+.leaded .g{background:#d3e8cf}
+.leaded .p{background:#e3d0e4}
+.leaded .y{background:#f7ecae}
+.cut{font-family:var(--serif)}
+.cut img{width:100%;border:6px solid var(--lead)}
+.cut blockquote{margin-top:26px;font-size:1.2rem;line-height:1.5;color:var(--indigo-deep)}
+.cut cite{display:block;margin-top:10px;font-family:var(--sans);font-style:normal;font-size:.95rem;color:var(--muted)}
+
+/* ---------- reviews ---------- */
+.reviews{padding:clamp(64px,9vw,128px) 0}
+.reviews h2{max-width:14em}
+.big-quote{margin-top:clamp(36px,5vw,60px);font-family:var(--display);font-size:clamp(1.9rem,4.2vw,3.5rem);line-height:1.14;max-width:20em}
+.big-quote + cite, .q cite{display:block;margin-top:16px;font-style:normal;font-size:.98rem;color:#bdb6a8}
+.qs{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(48px,7vw,88px);padding-top:clamp(28px,4vw,44px);border-top:2px solid #55585e}
+.q blockquote{font-family:var(--serif);font-size:1.06rem;line-height:1.62;color:#e4ddd0}
+
+/* ---------- visit ---------- */
+.visit{padding:clamp(64px,9vw,128px) 0 clamp(56px,8vw,104px)}
+.visit .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,7vw,110px);align-items:start}
+.visit h2{color:var(--indigo-deep)}
+.visit .lede{margin-top:22px;max-width:30em}
+.bigtel{display:inline-block;margin-top:34px;font-family:var(--display);font-size:clamp(2.7rem,7vw,5.2rem);line-height:1;color:var(--indigo);text-decoration:none;letter-spacing:-.01em}
+.bigtel:hover{color:var(--indigo-deep)}
+.mail{display:inline-block;margin-top:14px;font-family:var(--serif);font-size:clamp(1.05rem,2vw,1.35rem);padding:10px 0;text-underline-offset:5px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.visit .more{margin-top:26px;max-width:34em;color:var(--muted)}
+.card{border-top:6px solid var(--lead)}
+.card div{padding:22px 0;border-bottom:1px solid #cfc8b8}
+.card dt{font-family:var(--serif);font-weight:700;margin-bottom:4px}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:2px 28px}
+
+/* ---------- footer ---------- */
+footer{background:var(--room);color:#cfc8ba;padding:48px 0 34px;font-size:.93rem}
+footer .row{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:flex-start}
+footer .name span{color:var(--cream)}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+footer nav a{padding:8px 0;text-underline-offset:4px;text-decoration-thickness:1px}
+footer .legal{margin-top:30px;padding-top:22px;border-top:1px solid #4b4b4b;max-width:62em}
+footer .concept{margin-top:22px;font-size:.8rem;color:#a39d91}
+
+/* ---------- narrower screens ---------- */
+@media (max-width:1239px){
+  .roundel{display:none}
+  .roundel-small{display:block;width:100%;max-width:760px;margin-left:auto}
+  .hero-text{max-width:640px;padding-top:28px}
+  .nav{gap:20px}
+}
+@media (max-width:1120px){
+  .nav,.bar .tel span{display:none}
+  .menu{display:block;position:relative}
+  .menu summary{list-style:none;cursor:pointer;padding:11px 16px;border:1px solid rgba(241,235,223,.45);font-weight:500}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu ul{position:absolute;right:0;top:calc(100% + 8px);background:#1e1e1e;border:1px solid #555;min-width:250px;padding:8px 0;z-index:10}
+  .menu li a{display:block;padding:13px 20px;text-decoration:none}
+}
+@media (max-width:1000px){
+  .intro .grid,.stained .head,.notes,.restore .top-row,.two,.doors .grid,.merchant .head,.merchant .body,.visit .grid{grid-template-columns:1fr}
+  .doors .wrap{padding-left:0;padding-right:0}
+  .doors .copy{padding:8px var(--gut) 64px}
+  .doors .photo img{min-height:0;height:auto;aspect-ratio:4/3.4}
+  .qs{grid-template-columns:1fr}
+  .cut{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center}
+  .cut blockquote{margin-top:0}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .bar{gap:10px;height:68px}
+  .bar .tel{display:none}
+  .name img{width:36px}
+  .name span{font-size:1.1rem}
+  .menu summary{padding:11px 12px;font-size:.95rem}
+  .top .hero.wrap{padding-left:0;padding-right:0}
+  .hero-text{padding:26px var(--gut) 52px}
+  .hero h1{font-size:2.45rem}
+  .hero p{font-size:1.06rem;margin-top:20px}
+  .btn{width:100%;text-align:center}
+  .wall{flex-direction:column;gap:10px}
+  .half,.col{gap:10px}
+  .a .col:first-child{flex:476}.a .col:last-child{flex:524}
+  .b .col:first-child{flex:524}.b .col:last-child{flex:476}
+  .leaded{grid-template-columns:repeat(2,1fr);gap:5px;border-width:5px}
+  .leaded li,.leaded .w3,.leaded .w4{grid-column:span 1;min-height:84px;padding:16px 12px;font-size:1rem}
+  .leaded .w4{grid-column:span 2}
+  .leaded .m1{grid-column:span 1}
+  .supply{columns:1}
+  .cut{display:block}
+  .cut blockquote{margin-top:22px}
+  .pair{grid-template-columns:1fr;gap:22px}
+  .swatches img{height:96px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="top">
+  <header class="bar wrap">
+    <a class="name" href="#top" id="top" aria-label="Ashdown (Sales) Ltd, home">
+      <img src="assets/mark.svg" alt="" width="46" height="28">
+      <span>Ashdown (Sales) Ltd</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#stained-glass">Stained glass</a>
+      <a href="#restoration">Restoration</a>
+      <a href="#doors">Panels and doors</a>
+      <a href="#merchants">Glass merchants</a>
+      <a href="#visit">Contact</a>
+    </nav>
+    <a class="tel" href="tel:02920221573"><span>Call </span>029 2022 1573</a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <ul>
+        <li><a href="#stained-glass">Stained glass and leaded windows</a></li>
+        <li><a href="#restoration">Sash window and glass restoration</a></li>
+        <li><a href="#doors">Glass panels and doors</a></li>
+        <li><a href="#merchants">Glass merchants</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Contact and showroom</a></li>
+      </ul>
+    </details>
+  </header>
+
+  <div class="hero wrap">
+    <img class="roundel-small" src="assets/round-window-crop.jpg" width="1160" height="850" alt="A round leaded window in clear, textured and blue glass with bevelled roundels">
+    <div class="hero-text">
+      <h1>Stained glass and glazing, made and mended in Cardiff.</h1>
+      <p>We design, make, restore and fit glass for homes, churches, colleges and listed buildings across South Wales, and cut everyday glass to size at our showroom in Canton.</p>
+      <span class="founded">Founded in 1889</span>
+      <div class="actions">
+        <a class="btn" href="tel:02920221573">Call 029 2022 1573</a>
+        <a class="plain" href="#stained-glass">See some of our windows</a>
+      </div>
+    </div>
+  </div>
+  <img class="roundel" src="assets/round-window.jpg" width="1720" height="850" alt="A round leaded window in clear, textured and blue glass with bevelled roundels">
+</div>
+
+<main id="main">
+
+<section class="intro">
+  <div class="wrap grid">
+    <div>
+      <p class="lede">If you own or look after a listed building, a church or a college, the glass is part of what makes it. We repair or replace old windows so they keep the look they were made with, whether the design is Georgian, Victorian or modern.</p>
+      <p>Every window is designed for the opening it goes into. One of our glaziers will come out to measure and design your job free of charge, for domestic and commercial customers alike.</p>
+    </div>
+    <ul class="index" aria-label="What we do">
+      <li><a href="#stained-glass"><span>Stained glass and leaded windows</span><span>made to order</span></a></li>
+      <li><a href="#restoration"><span>Sash window and glass restoration</span><span>repair and renewal</span></a></li>
+      <li><a href="#doors"><span>Glass panels and doors</span><span>etched and decorative</span></a></li>
+      <li><a href="#merchants"><span>Glass merchants</span><span>cut, supplied, fitted</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="stained dark" id="stained-glass">
+  <div class="wrap">
+    <div class="head">
+      <h2>Stained glass and leaded windows</h2>
+      <div>
+        <p>We supply and install all types of stained glass and leaded windows, in traditional and modern designs, for houses and for commercial buildings. Colours run from delicate pastels to intense hues.</p>
+        <p>If you already have a design in mind, bring it to us and we will make it to your specification.</p>
+      </div>
+    </div>
+
+    <div class="wall">
+      <div class="half a"><div class="col"><img src="assets/tree-window.jpg" width="880" height="830" loading="lazy" alt="Large leaded window showing a green tree across eight panels"><img src="assets/stair-window.jpg" width="592" height="800" loading="lazy" alt="Tall stair window with curving leaded lines in purple and green glass"></div><div class="col"><img src="assets/koi-window.jpg" width="724" height="960" loading="lazy" alt="Stained glass window of koi carp, water lilies and a white bridge"><img src="assets/hall-windows.jpg" width="640" height="480" loading="lazy" alt="Hall with tall narrow windows in sweeping modern stained glass"></div></div>
+      <div class="half b"><div class="col"><img src="assets/arched-window.jpg" width="480" height="640" loading="lazy" alt="Arched window in abstract stained glass with orange and green circles"><img src="assets/flower-panel.jpg" width="465" height="511" loading="lazy" alt="Square leaded panel with a many coloured flower design"></div><div class="col"><img src="assets/amber-window.jpg" width="710" height="950" loading="lazy" alt="Window in swirled amber glass crossed by dark amber bands"><img src="assets/rose-window.jpg" width="480" height="640" loading="lazy" alt="Small leaded window with a red rose design in a deep reveal"></div></div>
+    </div>
+
+    <div class="notes">
+      <div>
+        <h3>What you get from us</h3>
+        <ul class="ruled">
+          <li>Experienced craftsmen</li>
+          <li>A free consultation and estimate, with a visit to measure up</li>
+          <li>Antique glass restoration you can rely on</li>
+          <li>Delivery to all locations</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Why people choose leaded windows</h3>
+        <ul class="ruled">
+          <li>Simple in design</li>
+          <li>Affordable</li>
+          <li>Right for ornate buildings and private houses alike</li>
+          <li>Repaired, refurbished or replaced with a new hand-made window, in any size</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="restore" id="restoration">
+  <div class="wrap">
+    <div class="top-row">
+      <div>
+        <h2>Sash window and glass restoration</h2>
+        <p class="lede">We use traditional and modern methods together, so the glass goes back looking as it did. A church, a college or a listed building keeps its history in its windows, and we can preserve it.</p>
+        <p class="keep">If a window breaks, keep every fragment.
+          <small>Those pieces are essential to the restoration. While we work, the parts of the window that are still intact stay that way.</small>
+        </p>
+      </div>
+      <div class="pair">
+        <figure>
+          <img src="assets/church-before.jpg" width="640" height="490" loading="lazy" alt="The foot of a painted church window, badly broken and packed with insulation">
+          <figcaption><b>Before.</b> A painted church window, broken at the foot.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/church-after.jpg" width="570" height="830" loading="lazy" alt="The same two-light church window after restoration, complete and back in its stone opening">
+          <figcaption><b>After.</b> Both lights restored and back in place.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h3>Glass restoration</h3>
+        <p>For an estimate, get in touch or call in at the showroom.</p>
+        <ul class="light">
+          <li>Restoration glass</li>
+          <li>Victorian patterns</li>
+          <li>Muranese glass</li>
+          <li>Stained glass and damaged glass</li>
+          <li>Frame restoration and draught proofing</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sash windows</h3>
+        <p>Right for period properties and just as good on newer ones, made in the best timber and materials.</p>
+        <ul class="light">
+          <li>Sash window installation</li>
+          <li>Sash window repairs</li>
+          <li>Maintenance work</li>
+          <li>Double glazing repairs</li>
+          <li>Secondary glazing installation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="doors" id="doors">
+  <div class="wrap grid">
+    <div class="photo">
+      <img src="assets/front-door.jpg" width="1100" height="1382" loading="lazy" alt="Dark blue Victorian front door with leaded glass panels, side lights and a leaded fanlight">
+    </div>
+    <div class="copy">
+      <h2>Glass panels and doors</h2>
+      <p>When we copy a Victorian original we use the same materials and the same techniques the glaziers used then. Victorian pine doors can be glazed and restored to their original standard, inlaid with coloured or sandblasted glass panels.</p>
+
+      <div class="patterns">
+        <h3>Etched glass patterns</h3>
+        <ul>
+          <li>Fleur</li><li>Regent</li><li>Silbeck / Empress</li><li>Star</li><li>Star light</li>
+        </ul>
+        <p>All available in toughened or annealed safety glass. Brilliant cut glory stars come in red and blue.</p>
+        <div class="swatches">
+          <img src="assets/etched-fleur.jpg" width="222" height="281" loading="lazy" alt="Etched glass with a repeating fleur de lys pattern">
+          <img src="assets/etched-star.jpg" width="172" height="281" loading="lazy" alt="Two etched glass door panels with a small repeating star pattern">
+          <span>Two of the patterns, as glazed.</span>
+        </div>
+      </div>
+
+      <ul class="supply">
+        <li>Decorative glass</li>
+        <li>Restoration and stained glass</li>
+        <li>Toughened, wired and laminated safety glass</li>
+        <li>Glass suitable for fire doors</li>
+        <li>Sandblasted and brilliant cut panels</li>
+        <li>The full Pilkington range</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="merchant" id="merchants">
+  <div class="wrap">
+    <div class="head">
+      <h2>Glass merchants, too</h2>
+      <p class="lede">We supply and fit all types of glass, coloured glass included, for domestic and commercial customers. Call in at the showroom on Cowbridge Road East and tell us what you need.</p>
+    </div>
+    <div class="body">
+      <ul class="leaded" aria-label="Glass we supply and fit">
+        <li class="w3 b">Mirrors</li>
+        <li class="w3">Splashbacks</li>
+        <li>Shower screens</li>
+        <li class="w4 y m1">Glass balustrades</li>
+        <li class="w4">Double glazed units and glass installations</li>
+        <li class="g">Shelving</li>
+        <li class="r">Roof lights</li>
+        <li>Cabinet doors</li>
+        <li class="p">Etched patterns</li>
+        <li class="w3">All types of coloured glass</li>
+        <li class="w3 b">Leaded windows made to order</li>
+      </ul>
+      <div class="cut">
+        <img src="assets/balustrade.jpg" width="960" height="1280" loading="lazy" alt="Glass balustrade with white posts and handrail at the top of a staircase">
+        <div>
+          <blockquote>I needed a large sheet of glass fast for an artist's work. Ashdown's produced the 1030mm x 1020mm cut to size in less than half an hour. Excellent work, very pleased with them.</blockquote>
+          <cite>Richard Windus</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews dark" id="reviews">
+  <div class="wrap">
+    <h2>From our customers</h2>
+    <blockquote class="big-quote">I've been using Ashdown's for more than 40 years. Knocks the shed trade into next week.</blockquote>
+    <cite>David Michael</cite>
+
+    <div class="qs">
+      <div class="q">
+        <blockquote>Having rung around for quotes for my smashed patio window, I was given a very competitive price over the phone and someone came out to measure up within the hour (impressive service). The window had been ordered and replaced within the week.</blockquote>
+        <cite>Julia Watkins</cite>
+      </div>
+      <div class="q">
+        <blockquote>This is a working design establishment for stained glass from concept to installation of the glass design as well as restoration and repair.</blockquote>
+        <cite>Simon Butler</cite>
+      </div>
+      <div class="q">
+        <blockquote>Great service, and specialist advice, got my job done in half the time of another local trader and for a very competitive price.</blockquote>
+        <cite>T. Tampson</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div>
+      <h2>Ring us, or call in at the showroom</h2>
+      <p class="lede">Tell us about the window, door or piece of glass. We can visit to measure and design the job free of charge.</p>
+      <a class="bigtel" href="tel:02920221573">029 2022 1573</a><br>
+      <a class="mail" href="mailto:info@ashdownsalesltd.co.uk">info@ashdownsalesltd.co.uk</a>
+      <p class="more">Based in Cardiff, we work across Barry, Penarth, Dinas Powys, Cowbridge, Newport, Caerleon and Monmouth, and the rest of South Wales and surrounding areas.</p>
+    </div>
+    <dl class="card">
+      <div>
+        <dt>Showroom</dt>
+        <dd>Ashdown (Sales) Ltd<br>159 Cowbridge Road East, Canton,<br>Cardiff, CF11 9AH</dd>
+      </div>
+      <div>
+        <dt>Business hours</dt>
+        <dd class="hours"><span>Mon to Fri</span><span>8:30 to 17:00</span><span>Sat and Sun</span><span>Closed</span></dd>
+      </div>
+      <div>
+        <dt>Prefer to write?</dt>
+        <dd><a href="https://www.ashdownsalesltd.co.uk/contact">Use the contact form</a> or find us on <a href="https://www.facebook.com/pages/Ashdown-Sales/520781441439834">Facebook</a>.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <a class="name" href="#top">
+        <img src="assets/mark.svg" alt="" width="46" height="28">
+        <span>Ashdown (Sales) Ltd</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="#stained-glass">Stained glass and leaded windows</a>
+        <a href="#restoration">Sash window and glass restoration</a>
+        <a href="#doors">Glass panels and doors</a>
+        <a href="#merchants">Glass merchants</a>
+        <a href="#visit">Contact</a>
+      </nav>
+    </div>
+    <p class="legal">Ashdown (Sales) Ltd, registered as a limited company in England and Wales under company number: 00986596. Registered Company Address: 159 Cowbridge Road East, Canton, Cardiff, CF11 9AH</p>
+    <p class="concept">Concept homepage prepared for Ashdown (Sales) Ltd by Opera Solutions. This is not the live website.</p>
+  </div>
+</footer>
+</body>
+</html>
