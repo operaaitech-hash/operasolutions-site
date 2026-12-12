@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Physio-Care &amp; Sports Injury Clinic</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/physiocare/"><meta property="og:title" content="Physio-Care &amp; Sports Injury Clinic"><meta property="og:description" content="A new homepage for Physio-Care &amp; Sports Injury Clinic."><meta property="og:image" content="https://operasolutions.tech/for/physiocare/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/physiocare/share-card.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10323d;
+  --ink-soft:#3f5a63;
+  --blue:#35a7df;
+  --blue-deep:#0c6a94;
+  --sea:#7bc4b5;
+  --wash:#eaf4f1;
+  --paper:#fbfaf6;
+  --card:#fffdf7;
+  --rule:#cfdcd9;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue-deep)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:24px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:#fff;padding:10px 14px;z-index:20}
+
+/* header */
+.top{background:#fff;border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
+.top .logo img{height:58px;width:auto}
+.top nav{margin-left:auto;display:flex;gap:26px}
+.top nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;padding:10px 0}
+.top nav a:hover{color:var(--blue-deep)}
+.top .tel{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap;padding:10px 0}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:4px;line-height:1.2}
+.btn:hover{background:#0a242c}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.menu{display:none}
+
+/* hero */
+.hero{background:#fff;padding-block:64px 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:start}
+.hero h1{font-size:clamp(44px,6.1vw,88px);margin-bottom:28px}
+.hero h1 em{font-style:italic;color:var(--blue-deep)}
+.hero .lead{font-size:21px;line-height:1.5;color:var(--ink-soft);max-width:31em;margin-bottom:32px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero .where{margin-top:36px;padding-top:20px;border-top:1px solid var(--rule);color:var(--ink-soft);font-size:16px;max-width:31em}
+.hero .where strong{color:var(--ink)}
+.pic{position:relative;padding-bottom:120px}
+.pic img.shot{width:100%;aspect-ratio:6/5;object-fit:cover;border-radius:4px}
+
+/* the appointment card */
+.apptcard{position:absolute;left:-56px;bottom:0;width:min(370px,92%);background:var(--card);border:1px solid #d9d3c2;border-top:6px solid var(--sea);padding:22px 26px 20px;box-shadow:0 18px 40px -22px rgba(16,50,61,.55)}
+.apptcard h2{font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:0;margin-bottom:6px}
+.apptcard dl{margin:0}
+.apptcard div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;border-bottom:1px solid #dcd6c6;padding:9px 0}
+.apptcard div:last-child{border-bottom:0;padding-bottom:0}
+.apptcard dt{color:var(--ink-soft);font-size:15px}
+.apptcard dd{margin:0;font-family:var(--serif);font-size:21px;text-align:right;white-space:nowrap}
+
+section{padding-block:104px}
+.kicker-h{font-size:clamp(32px,3.6vw,50px);margin-bottom:24px}
+
+/* what we treat */
+.treat .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:72px;align-items:start}
+.treat aside{padding-top:10px}
+.treat .state{font-family:var(--serif);font-size:clamp(28px,3.3vw,46px);line-height:1.16;font-weight:400}
+.treat .state b{font-weight:400;font-style:italic;color:var(--blue-deep)}
+.treat aside p{color:var(--ink-soft)}
+.conds{margin-top:44px;border-top:1px solid var(--rule);padding-top:26px}
+.conds h3{font-family:var(--sans);font-size:16px;font-weight:700;margin-bottom:12px}
+.conds ul{list-style:none;margin:0;padding:0;font-family:var(--serif);font-size:23px;line-height:1.55;color:var(--ink)}
+.conds li{display:inline-block;white-space:nowrap}
+.conds li:not(:last-child)::after{content:"/";color:var(--sea);margin:0 .5em}
+
+/* treatments */
+.tx{background:var(--wash)}
+.tx .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:72px;align-items:start}
+.tx .side{position:sticky;top:32px}
+.tx .side p{color:var(--ink-soft);margin-bottom:28px}
+.tx .side img{border-radius:4px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.tx dl{margin:0;border-top:2px solid var(--ink)}
+.tx dl div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:28px;padding:20px 0;border-bottom:1px solid #bcd3ce}
+.tx dt{font-family:var(--serif);font-size:25px;line-height:1.15}
+.tx dd{margin:0;color:var(--ink-soft)}
+
+/* first appointment */
+.first .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start}
+.first ol{list-style:none;margin:0 0 32px;padding:0;counter-reset:s}
+.first ol li{counter-increment:s;position:relative;padding:0 0 18px 58px}
+.first ol li::before{content:counter(s);position:absolute;left:0;top:-8px;font-family:var(--serif);font-size:42px;line-height:1;color:var(--sea)}
+.first img{border-radius:4px;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:60% 50%;margin-bottom:28px}
+.fees{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
+.fees caption{text-align:left;font-weight:700;padding-bottom:10px}
+.fees th,.fees td{padding:14px 0;border-bottom:1px solid var(--rule);vertical-align:baseline;text-align:left;font-weight:400}
+.fees th span{display:block;color:var(--ink-soft);font-size:15px}
+.fees td{text-align:right;font-family:var(--serif);font-size:25px;white-space:nowrap;padding-left:16px}
+.small{font-size:15.5px;color:var(--ink-soft);margin-top:18px}
+
+/* home visits */
+.home{background:var(--ink);color:#fff;padding-block:96px}
+.home .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:72px;align-items:end}
+.home h2{font-size:clamp(36px,4.6vw,66px)}
+.home h2 em{color:var(--sea);font-style:italic}
+.home p{color:#d5e3e2;font-size:18px}
+.home .fee{font-family:var(--serif);font-size:24px;color:#fff;border-top:1px solid #36565f;padding-top:18px;margin-top:22px}
+.home a{color:#fff;font-weight:600}
+
+/* team */
+.team ul{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 72px;border-top:2px solid var(--ink)}
+.team li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:start}
+.team img,.team .mono{width:112px;height:112px;border-radius:50%;object-fit:cover}
+.team .mono{display:flex;align-items:center;justify-content:center;background:var(--wash);font-family:var(--serif);font-size:38px;color:var(--blue-deep)}
+.team h3{font-size:27px;margin-bottom:2px}
+.team .role{font-weight:600;font-size:15.5px;margin-bottom:8px}
+.team p{color:var(--ink-soft);margin:0;font-size:16.5px}
+.team .intro{max-width:44em;color:var(--ink-soft);font-size:19px}
+
+/* words */
+.words{background:var(--wash)}
+.words figure{margin:0}
+.words .big blockquote{margin:0;font-family:var(--serif);font-size:clamp(25px,2.9vw,40px);line-height:1.24;max-width:27em}
+.words figcaption{margin-top:14px;font-weight:600}
+.words .rest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:64px;border-top:1px solid #bcd3ce;padding-top:32px}
+.words .rest blockquote{margin:0;color:var(--ink-soft)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:72px}
+.contact .phone{font-family:var(--serif);font-size:clamp(46px,6.4vw,92px);line-height:1;color:var(--ink);text-decoration:none;display:inline-block;margin:6px 0 22px}
+.contact .phone:hover{color:var(--blue-deep)}
+.contact address{font-style:normal;font-size:20px;margin-bottom:22px}
+.hours{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
+.hours caption{text-align:left;font-weight:700;padding-bottom:10px}
+.hours th,.hours td{padding:13px 0;border-bottom:1px solid var(--rule);font-weight:400;text-align:left}
+.hours td{text-align:right;white-space:nowrap}
+.contact .acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.ins{margin-top:30px;padding-top:22px;border-top:1px solid var(--rule);color:var(--ink-soft)}
+.ins strong{color:var(--ink)}
+
+footer{background:#fff;border-top:1px solid var(--rule);padding-block:48px 36px;font-size:15.5px;color:var(--ink-soft)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:48px}
+footer img.flogo{height:48px;width:auto;margin-bottom:16px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:inline-block;padding:5px 0}
+.bodies{display:flex;gap:10px;margin:0 0 14px}
+.bodies img{width:60px;height:60px}
+.concept{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:18px;margin:0;font-size:13px;color:#5d7178}
+
+@media (max-width:1020px){
+  .top nav{display:none}
+  .top .tel{margin-left:auto}
+  .hero .wrap,.treat .wrap,.tx .wrap,.first .wrap,.home .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:40px}
+  .tx .side{position:static}
+  .apptcard{left:20px}
+  .team ul{grid-template-columns:minmax(0,1fr)}
+  .words .rest{grid-template-columns:minmax(0,1fr);gap:28px}
+  footer .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
+  section{padding-block:72px}
+  .menu{display:block;background:#fff;border-bottom:1px solid var(--rule)}
+  .menu summary{list-style:none;cursor:pointer;padding:14px 24px;font-weight:600}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu summary::after{content:"+";float:right;font-size:22px;line-height:1}
+  .menu[open] summary::after{content:"\2212"}
+  .menu a{display:block;padding:13px 24px;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .wrap{padding-inline:20px}
+  .top .wrap{gap:10px;padding-block:10px}
+  .top .logo img{height:44px}
+  .top .btn{display:none}
+  .top .tel{background:var(--ink);color:#fff;padding:12px 14px;border-radius:4px;font-size:15px}
+  .hero{padding-top:36px}
+  .hero h1{font-size:46px;margin-bottom:20px}
+  .hero .lead{font-size:18.5px}
+  .hero .acts .btn{flex:1 1 100%;text-align:center}
+  .pic{padding-bottom:0}
+  .apptcard{position:relative;left:auto;width:auto;margin:-36px 12px 0}
+  .tx dl div{grid-template-columns:minmax(0,1fr);gap:6px}
+  .conds ul{font-size:20px}
+  .team li{grid-template-columns:76px minmax(0,1fr);gap:16px}
+  .team img,.team .mono{width:76px;height:76px}
+  .team .mono{font-size:27px}
+  .team h3{font-size:24px}
+  .contact .acts .btn{flex:1 1 100%;text-align:center}
+  .home{padding-block:72px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="PhysioCare &amp; Sports Injury Clinic, top of page"><img src="assets/logo.svg" alt="PhysioCare &amp; Sports Injury Clinic" width="235" height="58"></a>
+    <nav aria-label="Main">
+      <a href="#treatments">Treatments</a>
+      <a href="#first">Your first visit</a>
+      <a href="#home-visits">Home visits</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tel" href="tel:01983812576">01983 812576</a>
+    <a class="btn" href="https://physiocareltd.connect.tm3app.com">Book online</a>
+  </div>
+</header>
+<details class="menu">
+  <summary>Menu</summary>
+  <a href="#treatments">Treatments</a>
+  <a href="#first">Your first visit</a>
+  <a href="#home-visits">Home visits</a>
+  <a href="#team">Team</a>
+  <a href="#contact">Contact</a>
+</details>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Don&rsquo;t wait weeks. Be seen <em>within days.</em></h1>
+      <p class="lead">Niggling or persistent pain that won&rsquo;t go away? We are a private physiotherapy practice on the Isle of Wight, and we aim to see patients within 48 hours, or sooner.</p>
+      <div class="acts">
+        <a class="btn" href="https://physiocareltd.connect.tm3app.com">Book an appointment online</a>
+        <a class="btn line" href="tel:01983812576">Call 01983 812576</a>
+      </div>
+      <p class="where"><strong>102 George Street, Ryde, PO33 2JE.</strong> If you can&rsquo;t get to us, a physiotherapist can visit you at home.</p>
+    </div>
+    <div class="pic">
+      <img class="shot" src="assets/knee-taping.jpg" alt="A PhysioCare physiotherapist applying blue support tape to a patient&rsquo;s knee" width="1000" height="667">
+      <div class="apptcard">
+        <h2>Your first appointment</h2>
+        <dl>
+          <div><dt>We aim to see you</dt><dd>within 48 hours</dd></div>
+          <div><dt>Time with your physiotherapist</dt><dd>up to 40 mins</dd></div>
+          <div><dt>Cost</dt><dd>&pound;85</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="treat" id="conditions">
+  <div class="wrap">
+    <div>
+    <p class="state">We treat all <b>musculoskeletal</b> conditions, as well as <b>neurological, respiratory, gynaecological</b> and <b>vestibular</b> conditions.</p>
+    <div class="conds">
+      <h3>Some of what we see in clinic</h3>
+      <ul>
+        <li>Back pain</li><li>Neck pain</li><li>Knee pain</li><li>Hip pain</li><li>Ankle pain</li><li>Frozen shoulder</li><li>Arthritis</li><li>Osteoarthritis</li><li>Plantar fasciitis</li><li>Golfer&rsquo;s elbow</li><li>Hand injuries</li><li>Patellar pain</li><li>Parkinson&rsquo;s, MS and stroke</li>
+      </ul>
+    </div>
+    </div>
+    <aside>
+      <p>Our Chartered Physiotherapists each have areas of special interest. When you book, our receptionist will ask a few specific questions so that you are placed with the most suitable practitioner for your particular problem.</p>
+      <p>We give each patient a programme made for them, and we teach you to manage the problem yourself as soon as possible.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="tx" id="treatments">
+  <div class="wrap">
+    <div class="side">
+      <h2 class="kicker-h">How we can help</h2>
+      <p>We like hands-on physiotherapy, and we combine it with the other treatments that matter, above all exercise you can keep up at home.</p>
+      <img src="assets/neck-assessment.jpg" alt="A physiotherapist checking a patient&rsquo;s neck posture as he stands against an exercise ball" width="1000" height="667" loading="lazy">
+    </div>
+    <dl>
+      <div><dt>Joint and back pain</dt><dd>Hands-on treatment, including joint mobilisations, to help you feel better and get you moving. The vast majority of our patients respond very well.</dd></div>
+      <div><dt>Exercise prescription</dt><dd>Exercises explained clearly and written for you, including core stability work based on modified Pilates.</dd></div>
+      <div><dt>Sports injuries</dt><dd>From ankle sprains to shoulder problems, for weekend warriors and competitive athletes alike, with sports and remedial massage.</dd></div>
+      <div><dt>Acupuncture</dt><dd>Used for conditions such as migraines, headaches, neck pain, low back pain and knee osteoarthritis. All our Chartered Physiotherapists have been trained by the AACP.</dd></div>
+      <div><dt>Shockwave</dt><dd>For chronic tendon and soft tissue conditions that have not responded to other treatment, such as plantar fasciitis and Achilles tendinopathy. A course is 3 to 6 sessions.</dd></div>
+      <div><dt>Neurological physiotherapy</dt><dd>Treatment for people living with stroke, head injury, spinal cord injuries, MS and Parkinson&rsquo;s, starting with a detailed assessment of your needs and goals.</dd></div>
+      <div><dt>Posture re-education</dt><dd>Simple advice, awareness and exercises to improve the sitting and standing habits behind a lot of spinal pain.</dd></div>
+      <div><dt>Electrotherapy</dt><dd>Ultrasound alongside your treatment, and TENS machines to borrow on trial or to buy.</dd></div>
+      <div><dt>Ergonomics</dt><dd>We can visit your workplace, assess your work station and advise on adjustments and exercises.</dd></div>
+      <div><dt>Warm up and stretching</dt><dd>Advice on the right stretches for your sport or activity, whatever your level.</dd></div>
+      <div><dt>Medico-legal</dt><dd>Assessment reports and rehabilitation for clients referred by a solicitor or an insurance company.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="first" id="first">
+  <div class="wrap">
+    <div>
+      <h2 class="kicker-h">What happens at your first appointment</h2>
+      <ol>
+        <li>Your physiotherapist carries out a thorough assessment, with the aim of diagnosing the problem.</li>
+        <li>You talk through the treatment options together and get advice on managing the condition, often with an exercise programme to do at home.</li>
+        <li>If the assessment is not too complex, there is normally time for treatment in the same session.</li>
+      </ol>
+      <a class="btn" href="https://physiocareltd.connect.tm3app.com">Book and pay online</a>
+    </div>
+    <div>
+      <img src="assets/treatment-room.jpg" alt="A physiotherapist treating a patient&rsquo;s lower back in the PhysioCare treatment room" width="2000" height="666" loading="lazy">
+      <table class="fees">
+        <caption>What it costs</caption>
+        <tr><th scope="row">Appointment<span>Up to 40 minutes</span></th><td>&pound;85</td></tr>
+        <tr><th scope="row">Longer first assessment<span>60 minutes, for more complex cases. Later appointments are at the standard rate.</span></th><td>&pound;125</td></tr>
+        <tr><th scope="row">Home visit<span>Depending on where you live</span></th><td>from &pound;140</td></tr>
+        <tr><th scope="row">Letters and reports<span>For GPs and consultants, depending on length and detail</span></th><td>from &pound;25</td></tr>
+      </table>
+      <p class="small">Pay by credit or debit card, Apple Pay or cash in clinic, or book and pay online.</p>
+    </div>
+  </div>
+</section>
+
+<section class="home" id="home-visits">
+  <div class="wrap">
+    <h2>If you can&rsquo;t come to the clinic, <em>we come to you.</em></h2>
+    <div>
+      <p>We have designated physiotherapists who visit patients in their own homes, Island-wide. Whether you are not as strong on your legs as you used to be, or you are recovering from surgery, we can help you improve your strength, mobility and balance.</p>
+      <p class="fee">Home visits from &pound;140, depending on location. <a href="tel:01983812576">Call 01983 812576</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <h2 class="kicker-h">The people who will treat you</h2>
+    <p class="intro">Our Chartered Physiotherapists have worked in both private practice and the NHS for many years, and are all HCPC registered. Each has their own areas of special interest.</p>
+    <ul>
+      <li>
+        <img src="assets/sam-pryor.webp" alt="Sam Pryor" width="460" height="460" loading="lazy">
+        <div><h3>Sam Pryor</h3><p class="role">Clinical Director</p><p>Sports injury specialist who has worked with the first teams at Middlesbrough and Portsmouth Football Clubs. Also shockwave, acupuncture and pain management.</p></div>
+      </li>
+      <li>
+        <img src="assets/shincy-george.webp" alt="Shincy George" width="460" height="460" loading="lazy">
+        <div><h3>Shincy George</h3><p class="role">Chartered Physiotherapist</p><p>Musculoskeletal and sports injuries, and rehabilitation before and after orthopaedic surgery, particularly shoulders. Masters Degree in Sports Physiotherapy.</p></div>
+      </li>
+      <li>
+        <div class="mono" aria-hidden="true">GM</div>
+        <div><h3>Gill McEwen</h3><p class="role">Senior Physiotherapist</p><p>Neurological conditions such as MS and Parkinson&rsquo;s, respiratory and women&rsquo;s health, with a deep interest in the role of CBT for people with chronic pain.</p></div>
+      </li>
+      <li>
+        <img src="assets/sofia-luciani.jpg" alt="Sofia Luciani" width="460" height="460" loading="lazy">
+        <div><h3>Sofia Luciani</h3><p class="role">Chartered Physiotherapist</p><p>Musculoskeletal and sports rehabilitation. Sofia has worked with athletes and believes strongly in movement as a tool for recovery and long-term health.</p></div>
+      </li>
+      <li>
+        <img src="assets/david-stevenson.jpg" alt="Dr David Stevenson" width="460" height="460" loading="lazy">
+        <div><h3>Dr David Stevenson</h3><p class="role">Guided Injection Practitioner</p><p>An Island GP with an interest in musculoskeletal medicine, trained in performing ultrasound guided injections.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="words" id="patients">
+  <div class="wrap">
+    <h2 class="kicker-h">From our patients</h2>
+    <figure class="big">
+      <blockquote>&ldquo;I just wanted to say thank you for all your help with my recovery from my knee ligament injury. I am now back playing football properly and have today been told I have been selected for the Island Games Ladies Football Squad, so after a long and difficult time out, all the hard work has paid off.&rdquo;</blockquote>
+      <figcaption>Mrs S.</figcaption>
+    </figure>
+    <div class="rest">
+      <figure>
+        <blockquote>&ldquo;I walked into the clinic in pain and bent over and emerged much more relaxed, standing and walking upright and in much less discomfort. Not only did my physiotherapist treat me with a great deal of care and understanding, she also restored my confidence.&rdquo;</blockquote>
+        <figcaption>Charlotte, Ryde</figcaption>
+      </figure>
+      <figure>
+        <blockquote>&ldquo;My Physiotherapist has a unique way of dealing with her patients. She first and foremost has the skill required to help solve their problems and has an interested, inquisitive and open mind. She also expresses a great deal of care.&rdquo;</blockquote>
+        <figcaption>Richard, Cowes</figcaption>
+      </figure>
+      <figure>
+        <blockquote>&ldquo;Due to having received an impeccable standard of treatment and professional service I would feel it wise for someone requiring a physiotherapist or help with pain to seriously consider visiting PhysioCare for assistance.&rdquo;</blockquote>
+        <figcaption>Steve, Cowes</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 class="kicker-h">Book your appointment</h2>
+      <a class="phone" href="tel:01983812576">01983 812576</a>
+      <address>PhysioCare &amp; Sports Injury Clinic<br>102 George Street, Ryde, PO33 2JE</address>
+      <p>Outside reception hours, please do leave a message. It is emailed to us and we will respond when we are back in the office. Or email <a href="mailto:manager@physio-care.com">manager@physio-care.com</a>.</p>
+      <div class="acts">
+        <a class="btn" href="https://physiocareltd.connect.tm3app.com">Book online</a>
+        <a class="btn line" href="mailto:manager@physio-care.com">Email us</a>
+      </div>
+    </div>
+    <div>
+      <table class="hours">
+        <caption>Reception hours</caption>
+        <tr><th scope="row">Monday</th><td>9am to 4pm</td></tr>
+        <tr><th scope="row">Tuesday to Thursday</th><td>8:30am to 6:30pm</td></tr>
+        <tr><th scope="row">Friday</th><td>8:30am to 4:30pm</td></tr>
+      </table>
+      <p class="ins"><strong>Using health insurance?</strong> We&rsquo;re a recognised provider for most major health insurance companies. We accept cover from Bupa, Axa PP, WPA, Aviva, Simply Health and Nuffield Health. If you have any questions about how insurance can help with your treatment, call or email us.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img class="flogo" src="assets/logo.svg" alt="PhysioCare &amp; Sports Injury Clinic" width="194" height="48">
+      <p>102 George Street, Ryde, PO33 2JE<br><a href="tel:01983812576">01983 812576</a> &middot; <a href="mailto:manager@physio-care.com">manager@physio-care.com</a></p>
+    </div>
+    <div>
+      <div class="bodies">
+        <img src="assets/hcpc.png" alt="HCPC" width="60" height="60" loading="lazy">
+        <img src="assets/aacp.png" alt="Acupuncture Association of Chartered Physiotherapists" width="60" height="60" loading="lazy">
+        <img src="assets/physio-first.png" alt="Physio First" width="60" height="60" loading="lazy">
+        <img src="assets/csp.png" alt="Chartered Society of Physiotherapy" width="60" height="60" loading="lazy">
+      </div>
+      <p>Our Chartered Physiotherapists (HCPC &amp; CSP registered) cover a wide range of specialities.</p>
+      <p>PhysioCare is a member of Bembridge Business Association and Cowes Business Association.</p>
+    </div>
+    <ul>
+      <li><a href="https://physiocareltd.connect.tm3app.com">Book online</a></li>
+      <li><a href="https://www.facebook.com/PhysioCare-372624709417283">Facebook</a></li>
+      <li><a href="https://www.instagram.com/physiocareiow/">Instagram</a></li>
+    </ul>
+    <p class="concept">Concept homepage prepared for PhysioCare &amp; Sports Injury Clinic by Opera Solutions. This is not the live website.</p>
+  </div>
+</footer>
+</body>
+</html>

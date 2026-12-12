@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Hello Beauty Clinic</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/hello-beauty-clinic/"><meta property="og:title" content="Hello Beauty Clinic"><meta property="og:description" content="A new homepage for Hello Beauty Clinic."><meta property="og:image" content="https://operasolutions.tech/for/hello-beauty-clinic/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/hello-beauty-clinic/share-card.jpg">
+<meta name="description" content="Hello Beauty Clinic is a tanning, laser and beauty salon in the heart of Enfield.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbf8f5;
+  --white:#ffffff;
+  --ink:#16131a;
+  --soft:#4f4a52;
+  --wine:#7a1d3b;
+  --blush:#f7ebee;
+  --rule:#d9cfd2;
+  --serif:"Bodoni Moda","Didot","Bodoni MT",Georgia,serif;
+  --sans:"Jost","Century Gothic","Helvetica Neue",Arial,sans-serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.on-dark a:focus-visible{outline-color:#fff}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:50}
+.skip:focus{left:0}
+
+/* Fascia: the header is set like the sign above their door */
+.fascia{background:var(--white);border-bottom:6px solid var(--ink)}
+.fascia .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;padding-bottom:18px}
+.sign{text-decoration:none;display:block;line-height:1}
+.sign b{display:block;font-family:var(--serif);font-weight:500;font-size:34px;letter-spacing:.2em;margin-right:-.2em}
+.sign span{display:block;font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;margin-top:5px;font-weight:500}
+.nav{display:flex;align-items:center;gap:30px;font-size:17px}
+.nav a{text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-bottom-color:var(--ink)}
+.nav .tel{font-weight:500;white-space:nowrap}
+.btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:500;font-size:18px;padding:15px 28px;border:1px solid var(--wine);line-height:1.2}
+.btn:hover{background:#5d142c;border-color:#5d142c}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.nav .btn{padding:12px 22px;font-size:17px;border-bottom:1px solid var(--wine)}
+
+/* Hero */
+.hero{background:var(--white);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,80px);align-items:end;padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(40px,6vw,88px)}
+.hello{font-family:var(--serif);font-weight:400;font-size:clamp(104px,14.5vw,212px);line-height:.82;letter-spacing:-.035em;margin-left:-.05em;display:block;white-space:nowrap}
+.hello i{color:var(--wine);font-style:normal}
+.lede{font-family:var(--serif);font-size:clamp(25px,2.5vw,36px);line-height:1.22;margin-top:clamp(26px,3vw,44px);max-width:17em}
+.hero p.sub{color:var(--soft);margin-top:18px;max-width:30em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.today{margin-top:26px;font-size:17px;color:var(--soft)}
+.today strong{color:var(--ink);font-weight:500}
+.shop{position:relative}
+.shop img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:62% 40%}
+.shop figcaption{font-size:16px;color:var(--soft);margin-top:12px}
+
+/* Menu */
+.menu{background:var(--blush);padding:clamp(56px,8vw,112px) 0}
+.menu-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.02em}
+.menu-head p{max-width:32em;color:var(--soft)}
+.cols{columns:2;column-gap:clamp(40px,7vw,112px)}
+.group{break-inside:avoid;padding-bottom:44px}
+.group h3{font-family:var(--serif);font-weight:500;font-size:27px;line-height:1.15;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:6px}
+.group li{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.group li span:first-child{flex:1 1 auto;min-width:0}
+.group li small{font-size:15.5px;color:var(--soft);white-space:nowrap}
+.group li em{font-style:normal;font-weight:500;white-space:nowrap;min-width:5.2em;text-align:right;font-variant-numeric:tabular-nums}
+.group .note{font-size:16px;color:var(--wine);margin-top:10px}
+.menu-foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px}
+.menu-foot p{flex:1 1 320px;color:var(--soft);font-size:17px}
+
+/* Salon */
+.salon{padding:clamp(56px,8vw,112px) 0}
+.salon-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px)}
+.salon-top .words p{max-width:34em}
+.salon-top .words p+p{margin-top:18px}
+.team{font-family:var(--serif);font-size:clamp(28px,3.4vw,46px);line-height:1.15;margin-top:36px}
+.team span{display:block;font-family:var(--sans);font-size:17px;color:var(--soft);margin-bottom:8px}
+.rooms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(40px,6vw,72px)}
+.rooms img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.rooms figcaption{font-size:15.5px;color:var(--soft);margin-top:8px}
+.brands{margin-top:clamp(40px,6vw,72px);padding-top:26px;border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 44px}
+.brands h3{font-family:var(--sans);font-weight:400;font-size:17px;color:var(--soft)}
+.brands li{display:inline-block;font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);margin-right:36px}
+.brands li:last-child{margin-right:0}
+
+/* Words from clients */
+.said{background:var(--wine);color:#fff;padding:clamp(56px,8vw,112px) 0}
+.said h2{margin-bottom:clamp(32px,5vw,60px)}
+.quotes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,4vw,64px)}
+.quotes blockquote p{font-family:var(--serif);font-size:clamp(21px,1.9vw,26px);line-height:1.35}
+.quotes footer{margin-top:16px;font-size:17px;color:#f3d9e0}
+.stars{letter-spacing:.2em;font-size:16px;color:#f0cf8a;margin-bottom:14px}
+
+/* Visit */
+.visit{padding:clamp(56px,8vw,112px) 0;background:var(--white)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(28px,4vw,52px)}
+address{font-style:normal;font-family:var(--serif);font-size:clamp(26px,2.8vw,38px);line-height:1.2}
+.reach{margin-top:30px}
+.reach dt{font-size:16px;color:var(--soft)}
+.reach dd{font-size:clamp(20px,2.1vw,26px);margin-bottom:18px;overflow-wrap:anywhere}
+.reach a{text-decoration-thickness:1px;text-underline-offset:5px;display:inline-block;padding:6px 0}
+.night{display:flex;gap:18px;align-items:flex-end;margin-top:26px}
+.night img{width:210px;aspect-ratio:3/2;object-fit:cover}
+.night figcaption{font-size:15.5px;color:var(--soft);max-width:12em}
+table{width:100%;border-collapse:collapse;font-size:19px}
+caption{text-align:left;font-size:16px;color:var(--soft);padding-bottom:10px}
+th,td{padding:14px 12px;border-bottom:1px solid var(--rule);text-align:left;font-weight:400}
+td{text-align:right;font-variant-numeric:tabular-nums}
+tr:first-child th,tr:first-child td{border-top:2px solid var(--ink)}
+tr.now th,tr.now td{background:var(--blush);font-weight:500}
+tr.shut td{color:var(--soft)}
+
+footer.foot{background:var(--ink);color:#e9e3e6;padding:48px 0 40px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+.foot .sign{color:#fff}
+.foot ul{display:flex;flex-wrap:wrap;gap:6px 28px}
+.foot ul a{display:inline-block;padding:10px 0}
+.foot p.concept{flex-basis:100%;font-size:14px;color:#b5acb1;border-top:1px solid #3a343d;padding-top:20px;margin-top:8px}
+
+.bar{display:none}
+
+@media (max-width:980px){
+  .nav a.jump{display:none}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);align-items:start}
+  .menu-head,.salon-top,.visit-grid{grid-template-columns:minmax(0,1fr)}
+  .quotes{grid-template-columns:minmax(0,1fr)}
+  .rooms{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  body{font-size:17px;padding-bottom:68px}
+  .cols{columns:1}
+  .fascia .wrap{padding-top:14px;padding-bottom:14px}
+  .sign b{font-size:27px}
+  .sign span{font-size:10.5px}
+  .nav .tel,.nav .btn{display:none}
+  .nav a.jump.keep{display:inline-block;font-size:16px;padding:12px 0;border-bottom:1px solid var(--ink)}
+  .hello{font-size:31vw}
+  .actions .btn{flex:1 1 100%;text-align:center}
+  .group{padding-bottom:32px}
+  .group li{display:block;position:relative;padding:10px 5.6em 10px 0}
+  .group li small{margin-left:6px}
+  .group li em{position:absolute;right:0;top:10px}
+  .menu-foot .btn{flex:1 1 100%;text-align:center}
+  .rooms{gap:12px}
+  .brands li{display:block;margin:0 0 4px}
+  .night img{width:150px}
+  table{font-size:18px}
+  th,td{padding:13px 8px}
+  .bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;border-top:1px solid var(--ink)}
+  .bar a{display:block;text-align:center;text-decoration:none;font-weight:500;font-size:17px;padding:19px 8px;background:var(--white);color:var(--ink)}
+  .bar a+a{background:var(--wine);color:#fff}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="fascia">
+  <div class="wrap">
+    <a class="sign" href="#top" aria-label="Hello Beauty Clinic, top of page"><b>HELLO</b><span>Beauty Clinic</span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="jump keep" href="#prices">Prices</a>
+      <a class="jump" href="#salon">The salon</a>
+      <a class="jump" href="#reviews">Reviews</a>
+      <a class="jump" href="#visit">Find us</a>
+      <a class="tel" href="tel:02086162320">020 8616 2320</a>
+      <a class="btn" href="https://widget.treatwell.co.uk/place/hello-beauty-clinic/?utm_source=partner&amp;utm_medium=partner-site-book-now-widget">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span class="hello">Hello<i>.</i></span>
+      <span class="lede" style="display:block">Tanning, laser and beauty in the heart of Enfield.</span></h1>
+      <p class="sub">A clean, calm and welcoming salon on Lancaster Road, with friendly, professional staff who are ready to listen to you.</p>
+      <div class="actions">
+        <a class="btn" href="https://widget.treatwell.co.uk/place/hello-beauty-clinic/?utm_source=partner&amp;utm_medium=partner-site-book-now-widget">Book an appointment</a>
+        <a class="btn line" href="tel:02086162320">Call 020 8616 2320</a>
+      </div>
+      <p class="today" id="today">Open Monday to Saturday. Closed on Sunday.</p>
+    </div>
+    <figure class="shop">
+      <img src="assets/img01.jpg" width="1080" height="720" alt="The white shop front of Hello Beauty Clinic on the corner of Lancaster Road and Kynaston Road, Enfield">
+      <figcaption>80 Lancaster Road, Enfield EN2 0BX</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="menu" id="prices">
+  <div class="wrap">
+    <div class="menu-head">
+      <h2>Treatments and prices</h2>
+      <p>A wide range of treatments under one roof. This is a selection; the full list, with every option and length, is on our booking page.</p>
+    </div>
+
+    <div class="cols">
+      <div class="group">
+        <h3>Laser hair removal</h3>
+        <ul>
+          <li><span>Ladies' laser hair removal, single treatment</span><small>15 mins to 1 hr 30</small><em>from £15</em></li>
+          <li><span>Men's laser hair removal</span><small>15 mins to 1 hr</small><em>from £18</em></li>
+          <li><span>Patch test, face</span><small>5 mins</small><em>£0</em></li>
+        </ul>
+        <p class="note">Pre-pay 6 or more and save 20%. Pre-pay 10 or more and save 30%.</p>
+      </div>
+
+      <div class="group">
+        <h3>Tanning</h3>
+        <ul>
+          <li><span>St Tropez tanning</span><small>30 mins</small><em>£37</em></li>
+        </ul>
+      </div>
+
+      <div class="group">
+        <h3>Eyebrows and eyelashes</h3>
+        <ul>
+          <li><span>Eyebrow threading</span><small>15 to 20 mins</small><em>from £15</em></li>
+          <li><span>Eyebrow waxing</span><small>15 to 20 mins</small><em>from £16</em></li>
+          <li><span>Eyebrow and eyelash tint</span><small>10 to 30 mins</small><em>from £15</em></li>
+          <li><span>Lash lift, including tint</span><small>1 hr</small><em>£56</em></li>
+          <li><span>Brow lamination, includes threading and tint</span><small>1 hr 15</small><em>£56</em></li>
+          <li><span>Party lashes with semi-permanent glue</span><small>45 mins</small><em>£30</em></li>
+        </ul>
+      </div>
+
+      <div class="group">
+        <h3>Nails</h3>
+        <ul>
+          <li><span>Manicure</span><small>30 mins to 1 hr</small><em>from £25</em></li>
+          <li><span>Pedicure</span><small>30 mins to 1 hr</small><em>from £25</em></li>
+          <li><span>Shellac manicure</span><small>1 hr</small><em>£36</em></li>
+          <li><span>Shellac pedicure</span><small>45 mins to 1 hr</small><em>from £36</em></li>
+          <li><span>Luxury gel manicure</span><small>1 hr 10</small><em>£40</em></li>
+          <li><span>BIAB and BIAB infill</span><small>30 mins to 1 hr 30</small><em>from £12</em></li>
+        </ul>
+      </div>
+
+      <div class="group">
+        <h3>Facials</h3>
+        <ul>
+          <li><span>Express facial</span><small>30 mins</small><em>£35</em></li>
+          <li><span>Lunch time lift</span><small>45 mins</small><em>£55</em></li>
+          <li><span>Microdermabrasion</span><small>50 mins</small><em>£58</em></li>
+          <li><span>Non-surgical face lift</span><small>1 hr</small><em>£70</em></li>
+          <li><span>Micro-needling</span><small>1 hr 15</small><em>£140</em></li>
+        </ul>
+      </div>
+
+      <div class="group">
+        <h3>Waxing</h3>
+        <ul>
+          <li><span>Facial waxing</span><small>10 to 30 mins</small><em>from £7</em></li>
+          <li><span>Arm and underarm</span><small>15 to 25 mins</small><em>from £16</em></li>
+          <li><span>Leg</span><small>20 to 45 mins</small><em>from £29</em></li>
+          <li><span>Bikini</span><small>15 mins</small><em>£23</em></li>
+          <li><span>Brazilian</span><small>30 mins</small><em>£34</em></li>
+          <li><span>Hollywood</span><small>30 mins</small><em>£36</em></li>
+        </ul>
+      </div>
+
+      <div class="group">
+        <h3>Massage</h3>
+        <ul>
+          <li><span>Head and neck</span><small>25 mins</small><em>£28</em></li>
+          <li><span>Back, neck and shoulder</span><small>30 mins</small><em>£39</em></li>
+          <li><span>Relaxation full body</span><small>50 mins</small><em>£60</em></li>
+          <li><span>Deep tissue full body</span><small>1 hr</small><em>£68</em></li>
+          <li><span>Sports massage</span><small>1 hr</small><em>£80</em></li>
+        </ul>
+      </div>
+
+      <div class="group">
+        <h3>Semi-permanent makeup</h3>
+        <ul>
+          <li><span>Microblading</span><small>1 hr 30</small><em>£240</em></li>
+          <li><span>Eyebrows</span><small>1 hr</small><em>£240</em></li>
+          <li><span>Eyeliner, top and bottom</span><small>1 hr</small><em>£230</em></li>
+          <li><span>Lip blush</span><small>1 hr</small><em>£250</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu-foot">
+      <p>Not sure which treatment you need? Give us a call on <a href="tel:02086162320">020 8616 2320</a>.</p>
+      <a class="btn line" href="https://hello-beauty-clinic.mytreatwell.co.uk/services.html">See the full price list</a>
+      <a class="btn" href="https://widget.treatwell.co.uk/place/hello-beauty-clinic/?utm_source=partner&amp;utm_medium=partner-site-book-now-widget">Book now</a>
+    </div>
+  </div>
+</section>
+
+<section class="salon" id="salon">
+  <div class="wrap">
+    <div class="salon-top">
+      <h2>A little peace and quiet</h2>
+      <div class="words">
+        <p>Hello Beauty Clinic is a tanning, laser and beauty salon in the heart of Enfield. We offer a wide range of treatments, and the team prides itself on excellent customer service and satisfaction.</p>
+        <p>Come in for some time to yourself in a clean, calm and welcoming salon. Our staff are friendly, efficient and professional, and they are ready to listen to you and give you some well-deserved pampering.</p>
+        <p class="team"><span>The team</span>Neda, Samira, Jan and Rose</p>
+      </div>
+    </div>
+
+    <div class="rooms">
+      <figure><img src="assets/img03.jpg" width="360" height="240" alt="The nail desk with shelves of polish on the wall" loading="lazy"><figcaption>The nail desk</figcaption></figure>
+      <figure><img src="assets/img04.jpg" width="360" height="240" alt="A treatment room with a couch and a round mirror" loading="lazy"><figcaption>A treatment room</figcaption></figure>
+      <figure><img src="assets/img05.jpg" width="360" height="240" alt="A treatment room with a couch and equipment beside it" loading="lazy"><figcaption>Another of our rooms</figcaption></figure>
+      <figure><img src="assets/img08.jpg" width="360" height="240" alt="The shop front lit up in the evening" loading="lazy"><figcaption>The shop in the evening</figcaption></figure>
+    </div>
+
+    <div class="brands">
+      <h3>Products we use</h3>
+      <ul>
+        <li>Shellac</li>
+        <li>Murad</li>
+        <li>St. Tropez</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="said on-dark" id="reviews">
+  <div class="wrap">
+    <h2>What clients say</h2>
+    <div class="quotes">
+      <blockquote>
+        <div class="stars" role="img" aria-label="Five stars">★★★★★</div>
+        <p>“Rose is really talented, welcoming, sweet girl. I love going for manicure with her.”</p>
+        <footer>Tina</footer>
+      </blockquote>
+      <blockquote>
+        <div class="stars" role="img" aria-label="Five stars">★★★★★</div>
+        <p>“First visit and treatment with Jan. Very lovely and great service. Very quick wax”</p>
+        <footer>Neresa</footer>
+      </blockquote>
+      <blockquote>
+        <div class="stars" role="img" aria-label="Five stars">★★★★★</div>
+        <p>“Hello Beauty is a very relaxed and friendly clinic, they put me at ease from the first time I visited and I was well out of my comfort zone. Jana is very thorough she shaped and tinted my eyebrows just as I wanted, as natural as possible.”</p>
+        <footer>Paula</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>Come and say hello</h2>
+    <div class="visit-grid">
+      <div>
+        <address>80 Lancaster Road<br>Enfield<br>London<br>EN2 0BX</address>
+        <dl class="reach">
+          <dt>Call us</dt>
+          <dd><a href="tel:02086162320">020 8616 2320</a></dd>
+          <dt>Email us</dt>
+          <dd><a href="mailto:thetanningrooms@outlook.com">thetanningrooms@outlook.com</a></dd>
+        </dl>
+        <a class="btn" href="https://widget.treatwell.co.uk/place/hello-beauty-clinic/?utm_source=partner&amp;utm_medium=partner-site-book-now-widget">Book an appointment</a>
+      </div>
+      <div>
+        <table id="hours">
+          <caption>Opening hours</caption>
+          <tbody>
+            <tr data-d="1"><th scope="row">Monday</th><td>10:00 to 19:00</td></tr>
+            <tr data-d="2"><th scope="row">Tuesday</th><td>10:00 to 20:00</td></tr>
+            <tr data-d="3"><th scope="row">Wednesday</th><td>10:00 to 20:00</td></tr>
+            <tr data-d="4"><th scope="row">Thursday</th><td>10:00 to 20:00</td></tr>
+            <tr data-d="5"><th scope="row">Friday</th><td>10:00 to 20:00</td></tr>
+            <tr data-d="6"><th scope="row">Saturday</th><td>09:00 to 18:00</td></tr>
+            <tr data-d="0" class="shut"><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <a class="sign" href="#top" aria-label="Hello Beauty Clinic, top of page"><b>HELLO</b><span>Beauty Clinic</span></a>
+    <ul>
+      <li><a href="tel:02086162320">020 8616 2320</a></li>
+      <li><a href="mailto:thetanningrooms@outlook.com">thetanningrooms@outlook.com</a></li>
+      <li><a href="https://www.treatwell.co.uk/info/privacy-policy">Privacy policy</a></li>
+    </ul>
+    <p class="concept">Concept homepage prepared for HELLO Beauty Clinic by Opera Solutions. This is not the live website.</p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a href="tel:02086162320">Call us</a>
+  <a href="https://widget.treatwell.co.uk/place/hello-beauty-clinic/?utm_source=partner&amp;utm_medium=partner-site-book-now-widget">Book now</a>
+</div>
+
+<script>
+(function(){
+  var d=new Date().getDay(),r=document.querySelector('#hours tr[data-d="'+d+'"]'),t=document.getElementById('today');
+  if(!r||!t)return;
+  r.className+=' now';
+  var h=r.querySelector('td').textContent;
+  t.innerHTML=d===0?'<strong>Closed today.</strong> Open again on Monday, 10:00 to 19:00.':'<strong>Open today, '+h+'.</strong> Closed on Sunday.';
+})();
+</script>
+</body>
+</html>

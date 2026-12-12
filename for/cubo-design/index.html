@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CUBO Design</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/cubo-design/"><meta property="og:title" content="CUBO Design"><meta property="og:description" content="A new homepage for CUBO Design."><meta property="og:image" content="https://operasolutions.tech/for/cubo-design/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/cubo-design/share-card.jpg">
+<meta name="description" content="CUBO Design. Architecture and interior design: extensions, conversions and refurbishments, from concept design to project management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2f3f1;
+  --sheet:#ffffff;
+  --ink:#14181b;
+  --soft:#525b60;
+  --line:#c9cdca;
+  --cyan:#59c9c9;
+  --deep:#0d6468;
+  --night:#0b1016;
+  --pad:clamp(20px,4.4vw,64px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.night a:focus-visible{outline-color:var(--cyan)}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:10}
+.skip:focus{left:0}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px}
+.mark{display:inline-flex;align-items:center;gap:11px;text-decoration:none;font-size:19px;letter-spacing:.14em;font-weight:600;padding-block:8px}
+.mark span{font-weight:300}
+.mark i{width:17px;height:17px;background:var(--cyan);display:block}
+.top nav ul{display:flex;gap:34px}
+.top nav a{text-decoration:none;font-size:16px;padding-block:12px;display:block;border-bottom:1px solid transparent}
+.top nav a:hover{border-bottom-color:var(--ink)}
+.ring{text-decoration:none;font-weight:500;font-size:16px;padding-block:12px;white-space:nowrap;background:linear-gradient(var(--cyan),var(--cyan)) 0 calc(100% - 8px)/100% 2px no-repeat}
+
+/* opening */
+.open{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4.5vw,72px);align-items:end;padding-top:clamp(18px,3vw,44px)}
+.open h1{font-weight:300;font-size:clamp(38px,5vw,74px);line-height:1.04;letter-spacing:-.025em;text-wrap:balance}
+.open .say{margin-top:26px;max-width:31em;color:var(--soft);font-size:18px}
+.open .go{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:15px 24px;font-weight:500;font-size:16px}
+.btn:hover{background:var(--deep)}
+.txt{font-weight:500;padding-block:12px;text-underline-offset:5px;text-decoration-thickness:1px}
+.open figure img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 62%}
+figcaption{font-size:14.5px;color:var(--soft);margin-top:10px;line-height:1.45}
+
+/* how it got there */
+.steps{margin-top:clamp(44px,6vw,84px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(16px,2.4vw,36px);border-top:1px solid var(--ink);position:relative}
+.steps li{position:relative;padding-top:20px}
+.steps li::before{content:"";position:absolute;top:-7px;left:0;width:1px;height:13px;background:var(--ink)}
+.steps b{display:block;font-weight:500;font-size:17px;margin-bottom:12px}
+.steps img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.steps p{font-size:15.5px;color:var(--soft);margin-top:11px;max-width:27em;line-height:1.5}
+
+/* statement */
+.state{padding-block:clamp(72px,10vw,150px) clamp(56px,8vw,110px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px clamp(24px,3vw,48px)}
+.state p{font-size:clamp(24px,2.9vw,40px);line-height:1.25;font-weight:300;letter-spacing:-.012em;max-width:23em}
+.state blockquote{margin:0;font-size:16px;line-height:1.5;padding-top:.8em;max-width:13em}
+.state cite{display:block;font-style:normal;color:var(--soft);margin-top:6px}
+
+/* projects */
+.band{background:var(--sheet)}
+.sec{padding-block:clamp(60px,8vw,118px)}
+.sec>h2,.h2{font-weight:300;font-size:clamp(32px,3.7vw,54px);letter-spacing:-.02em;line-height:1.08}
+.job{margin-top:clamp(36px,5vw,68px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:20px clamp(24px,3vw,48px);border-top:1px solid var(--line);padding-top:22px}
+.job h3{font-size:22px;font-weight:500;line-height:1.25;letter-spacing:-.005em}
+.job .note{color:var(--soft);font-size:16px;margin-top:8px;max-width:20em}
+.job .more{display:inline-block;margin-top:10px;font-size:15.5px;padding-block:10px;text-underline-offset:5px;text-decoration-thickness:1px}
+.pair{display:grid;gap:clamp(12px,1.6vw,22px);align-items:start}
+.pair.a{grid-template-columns:minmax(0,4fr) minmax(0,9fr)}
+.pair.b{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pair img{width:100%;object-fit:cover}
+.pair.a img{aspect-ratio:auto;height:clamp(240px,34vw,470px)}
+.pair.b img{aspect-ratio:16/9}
+.wide{margin-top:clamp(12px,1.6vw,22px)}
+.wide img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 58%}
+
+.four{margin-top:clamp(40px,5.5vw,76px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,3.4vw,48px) clamp(14px,2vw,28px);align-items:start}
+.f1{align-self:end}
+.four a{text-decoration:none;display:block}
+.four img{width:100%;object-fit:cover}
+.four h3{font-size:18px;font-weight:500;margin-top:12px;line-height:1.3}
+.four p{font-size:15px;color:var(--soft);line-height:1.45;margin-top:2px}
+.four a:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.f1{grid-column:1/8}.f1 img{aspect-ratio:3/2}
+.f2{grid-column:8/13}.f2 img{aspect-ratio:4/5;object-position:50% 40%}
+.f3{grid-column:1/5}.f3 img{aspect-ratio:4/5}
+.f4{grid-column:5/13}.f4 img{aspect-ratio:8/5}
+
+.index{margin-top:clamp(48px,6vw,84px)}
+.index h3{font-size:22px;font-weight:500;margin-bottom:14px}
+.index li{border-top:1px solid var(--line)}
+.index li:last-child{border-bottom:1px solid var(--line)}
+.index a{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr) 20px;gap:6px 28px;padding:15px 0;text-decoration:none;align-items:baseline}
+.index a b{font-weight:500}
+.index a span{color:var(--soft);font-size:15.5px;line-height:1.45}
+.index a em{font-style:normal;text-align:right;color:var(--deep)}
+.index a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* services */
+.does{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4.5vw,72px);align-items:end}
+.does .lead{margin-top:22px;color:var(--soft);max-width:28em}
+.does ul{margin-top:28px;font-size:clamp(22px,2.2vw,30px);font-weight:300;line-height:1.2;letter-spacing:-.01em}
+.does ul li{padding:11px 0;border-top:1px solid var(--line)}
+.does ul li:last-child{border-bottom:1px solid var(--line)}
+.draw img{width:100%;mix-blend-mode:multiply}
+.stages{margin-top:clamp(48px,6vw,80px)}
+.stages h3{font-size:22px;font-weight:500}
+.stages ol{margin-top:34px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--ink)}
+.stages li{position:relative;padding:18px 12px 0 0;font-weight:500;font-size:16.5px;line-height:1.3}
+.stages li::before{content:"";position:absolute;top:-7px;left:0;width:1px;height:13px;background:var(--ink)}
+.stages li small{display:block;font-weight:400;font-size:14px;color:var(--soft);margin-bottom:3px;font-variant-numeric:tabular-nums}
+.stages .fact{margin-top:clamp(40px,4.5vw,64px);max-width:44em;border-left:3px solid var(--cyan);padding-left:20px;color:var(--ink)}
+.fact span{display:block;color:var(--soft);font-size:15.5px;margin-top:4px}
+
+/* about */
+.who{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,84px);align-items:start}
+.who figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%}
+.who .body p{max-width:36em;margin-top:18px}
+.who .body p:first-of-type{margin-top:26px;font-size:20px;line-height:1.5}
+.who .sign{margin-top:26px;font-weight:500}
+.who .sign span{display:block;font-weight:400;color:var(--soft);font-size:15.5px}
+.past{margin-top:clamp(36px,4vw,56px)}
+.past h3{font-size:18px;font-weight:500;margin-bottom:10px}
+.past li{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:4px 24px;font-size:16px}
+.past li:last-child{border-bottom:1px solid var(--line)}
+.past li span{color:var(--soft)}
+.past a{text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* contact */
+.night{background:var(--night);color:#fff;position:relative;isolation:isolate}
+.night .pic{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.night .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.night .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,18,.93) 0%,rgba(8,12,18,.8) 34%,rgba(8,12,18,.12) 64%,rgba(8,12,18,.3) 100%)}
+.reach{padding-block:clamp(72px,10vw,150px);min-height:min(78vh,760px);display:flex;flex-direction:column;justify-content:center}
+.reach h2{font-weight:300;font-size:clamp(32px,3.9vw,56px);letter-spacing:-.02em;line-height:1.08;max-width:12em}
+.reach>p{margin-top:20px;max-width:26em;color:#d3d9dc}
+.reach dl{margin-top:34px;display:grid;gap:18px;max-width:30em}
+.reach dt{font-size:14.5px;color:#aab4b9}
+.reach dd a{font-size:clamp(22px,2.3vw,30px);font-weight:300;text-decoration:none;border-bottom:1px solid var(--cyan);display:inline-block;padding:6px 0 3px;overflow-wrap:anywhere}
+.reach dd a:hover{border-bottom-width:3px;padding-bottom:1px}
+.reach address{font-style:normal;font-size:18px;line-height:1.5}
+
+/* footer */
+footer{background:var(--night);color:#aab4b9;border-top:1px solid #232b33;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;align-items:center;padding-block:26px 12px}
+.foot ul{display:flex;flex-wrap:wrap;gap:4px 26px}
+.foot a{color:#e6eaec;text-underline-offset:4px;text-decoration-thickness:1px;display:inline-block;padding-block:10px}
+.concept{padding-block:8px 26px;font-size:13px;color:#8b969c}
+
+@media (max-width:900px){
+  .top{flex-wrap:wrap;padding-block:14px 6px;gap:0 16px}
+  .top nav{order:3;width:100%;border-top:1px solid var(--line);margin-top:8px}
+  .top nav ul{justify-content:space-between;gap:8px}
+  .top nav a{font-size:15.5px;padding-block:13px}
+  .open{grid-template-columns:1fr;align-items:start}
+  .open figure img{aspect-ratio:1/1;object-position:50% 70%}
+  .state{grid-template-columns:1fr}
+  .state blockquote{order:2;max-width:none;padding-top:0}
+  .job{grid-template-columns:1fr}
+  .job .note{max-width:none}
+  .does,.who{grid-template-columns:1fr}
+  .who figure{max-width:420px}
+  .stages ol{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--ink);margin-left:6px}
+  .stages li{padding:0 0 20px 22px}
+  .stages li:last-child{padding-bottom:0}
+  .stages li::before{top:11px;left:-7px;width:13px;height:1px}
+  .f1,.f4{grid-column:1/13}
+  .f2{grid-column:1/8}
+  .f3{grid-column:6/13}
+  .night .pic::after{background:linear-gradient(180deg,rgba(8,12,18,.9) 0%,rgba(8,12,18,.84) 55%,rgba(8,12,18,.55) 100%)}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .mark{font-size:17px}
+  .ring{font-size:15px}
+  .steps{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--ink);margin-left:6px}
+  .steps li{padding:0 0 30px 22px}
+  .steps li:last-child{padding-bottom:0}
+  .steps li::before{top:12px;left:-7px;width:13px;height:1px}
+  .pair.a{grid-template-columns:minmax(0,5fr) minmax(0,8fr)}
+  .pair.a img{height:210px}
+  .pair.b{grid-template-columns:1fr}
+  .wide img{aspect-ratio:3/2}
+  .f2,.f3{grid-column:1/13}
+  .f2 img,.f3 img{aspect-ratio:1/1}
+  .index a{grid-template-columns:minmax(0,1fr) 20px}
+  .index a span{grid-column:1;grid-row:2}
+  .index a em{grid-row:1;grid-column:2}
+  .past li{grid-template-columns:1fr}
+  .btn{padding:16px 22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="mark" href="#top" aria-label="CUBO Design, top of page"><i aria-hidden="true"></i>CUBO <span>DESIGN</span></a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="ring" href="tel:+447771548695">+44(0)77 7154 8695</a>
+</header>
+
+<main id="main">
+<div id="top" class="wrap">
+  <section class="open" aria-labelledby="h1">
+    <div>
+      <h1 id="h1">A new family house, built on top of an old bungalow.</h1>
+      <p class="say">CUBO Design is an architecture and interior design practice led by Alejandro Nieto. We design extensions, conversions and refurbishments, and see them through from the first concept to the build on site.</p>
+      <p class="go"><a class="btn" href="#contact">Talk to Alejandro</a> <a class="txt" href="#projects">See the projects</a></p>
+    </div>
+    <figure>
+      <img src="assets/hampton-house.jpg" width="1711" height="1766" alt="A two-storey brick house in Hampton with a steep dark metal roof, cedar panels and black framed windows">
+      <figcaption>House at Hampton, London. Designed by CUBO Design.</figcaption>
+    </figure>
+  </section>
+
+  <ol class="steps" aria-label="How the house at Hampton came about">
+    <li>
+      <b>The bungalow</b>
+      <img src="assets/hampton-bungalow.jpg" width="1400" height="1050" loading="lazy" alt="The original red brick bungalow in Hampton, seen from the street">
+      <p>An old and tired bungalow in Hampton, as we found it.</p>
+    </li>
+    <li>
+      <b>The drawing</b>
+      <img src="assets/hampton-drawing.jpg" width="1400" height="964" loading="lazy" alt="CUBO Design's drawing of the proposed house: a brick gable front with a dark roof wrapping down both sides">
+      <p>An extra storey on top, with side and rear extensions at ground floor. Richmond Council granted permission in 2021.</p>
+    </li>
+    <li>
+      <b>On site</b>
+      <img src="assets/hampton-on-site.jpg" width="762" height="571" loading="lazy" alt="The new steep roof being framed in steel and timber above the bungalow walls, with scaffolding">
+      <p>2022, and the new roof goes up over the old walls.</p>
+    </li>
+  </ol>
+
+  <section class="state" aria-label="Our approach">
+    <blockquote>&ldquo;Beauty is the harmony of purpose and form.&rdquo;<cite>Alvar Aalto</cite></blockquote>
+    <p>We offer broad design and construction experience, and we use it to make beautiful, tailor-made spaces that will not date.</p>
+  </section>
+</div>
+
+<div class="band">
+  <section class="wrap sec" id="projects" aria-labelledby="h-projects">
+    <h2 id="h-projects">Projects, before and after</h2>
+
+    <article class="job">
+      <div>
+        <h3>Full House Renovation</h3>
+        <p class="note">The back of the house as it was, and as it is now.</p>
+        <a class="more" href="http://www.cubodesign.co.uk/portfolio/house-renovation/">More photographs of this house</a>
+      </div>
+      <div>
+        <div class="pair a">
+          <figure>
+            <img src="assets/renovation-rear-before.jpg" width="1050" height="1400" loading="lazy" alt="Rear of a white rendered semi-detached house with an overgrown garden, before work started">
+            <figcaption>Before</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/renovation-rear-after.jpg" width="1800" height="1350" loading="lazy" alt="The same house with a glazed gable extension opening onto a terrace and lawn, and a new loft dormer above">
+            <figcaption>After</figcaption>
+          </figure>
+        </div>
+        <figure class="wide">
+          <img src="assets/renovation-inside.jpg" width="1800" height="1350" loading="lazy" alt="Inside the extension, looking across the kitchen island to the glazed gable and the garden">
+          <figcaption>Inside, looking out to the garden.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="job">
+      <div>
+        <h3>Outbuilding Design</h3>
+        <p class="note">Our drawing, and the building that now stands at the end of the garden.</p>
+        <a class="more" href="http://www.cubodesign.co.uk/portfolio/outbuilding-design/">More photographs of the outbuilding</a>
+      </div>
+      <div class="pair b">
+        <figure>
+          <img src="assets/outbuilding-drawing.jpg" width="1200" height="553" loading="lazy" alt="Computer drawing of a low black and cedar garden building with a hammock on the front">
+          <figcaption>Drawn</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/outbuilding-built.jpg" width="1600" height="1200" loading="lazy" alt="The finished garden building in black and cedar, hammock included, seen across the lawn">
+          <figcaption>Built</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <div class="four">
+      <a class="f1" href="http://www.cubodesign.co.uk/portfolio/family-house-in-sheen/">
+        <img src="assets/sheen-kitchen.jpg" width="1800" height="1200" loading="lazy" alt="Open kitchen and living room under a pitched roof with rooflights, blue cabinets and doors open to the garden">
+        <h3>Family House in Sheen</h3>
+      </a>
+      <a class="f2" href="http://www.cubodesign.co.uk/portfolio/metal-cladding-extension/">
+        <img src="assets/metal-cladding.jpg" width="1500" height="2000" loading="lazy" alt="Timber clad house with a glazed, dark metal extension to the rear, under a blue sky">
+        <h3>Metal Cladding extension</h3>
+      </a>
+      <a class="f3" href="http://www.cubodesign.co.uk/portfolio/beautiful-bathroom-in-kew/">
+        <img src="assets/kew-bathroom.jpg" width="1000" height="1500" loading="lazy" alt="Pale stone bathroom with a freestanding bath and a long floating vanity unit">
+        <h3>Beautiful bathroom in Kew</h3>
+        <p>Bespoke vanity unit, sink and storage.</p>
+      </a>
+      <a class="f4" href="http://www.cubodesign.co.uk/portfolio/house-refurb-and-interior-design-in-twickenham/">
+        <img src="assets/cobham-kitchen.jpg" width="1600" height="1200" loading="lazy" alt="Kitchen with a grey and oak island, black framed windows and a large rooflight">
+        <h3>House refurb and interior design in Cobham</h3>
+      </a>
+    </div>
+
+    <div class="index">
+      <h3>More projects</h3>
+      <ul>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/detached-house-extension-in-all-directions/"><b>Detached house extension in all directions</b><span>A tired two-bedroom period house in Teddington, extended to the rear, the side and the loft to make five bedrooms.</span><em aria-hidden="true">&rarr;</em></a></li>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/house-refurbishment-and-loft-conversion/"><b>Addlestone House</b><span>House refurbishment, loft conversion and bespoke furniture.</span><em aria-hidden="true">&rarr;</em></a></li>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/rear-extension/"><b>Family Home in Richmond</b><span>Ground floor altered and extended into an open living and dining space, with roof lights over the kitchen and table.</span><em aria-hidden="true">&rarr;</em></a></li>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/loft/"><b>Loft in Hampstead</b><span>With Clifton Interiors. Shortlisted in the Home Interior Design category of New London Architecture&rsquo;s Don&rsquo;t Move, Improve! 2012.</span><em aria-hidden="true">&rarr;</em></a></li>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/awesome-icons/"><b>A Staircase in Camden</b><span>With Clifton Interiors. Timber, steel and glass, rising into a top-lit space in the middle of the house.</span><em aria-hidden="true">&rarr;</em></a></li>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/flat/"><b>Apartment in Walthamstow</b><span>A derelict two-bedroom flat, refurbished on a small budget into a bright family home.</span><em aria-hidden="true">&rarr;</em></a></li>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/redesign-morpheus/"><b>Basement Swimming Pool in Hampstead</b><span>With Zac Monro Architects. Concept design for a basement pool and gym.</span><em aria-hidden="true">&rarr;</em></a></li>
+        <li><a href="http://www.cubodesign.co.uk/portfolio/cinema-room-in-geneva/"><b>Cinema Room in Geneva</b><span>With Zac Monro Architects. Concept design for a basement cinema room in a family house.</span><em aria-hidden="true">&rarr;</em></a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<section class="wrap sec" id="services" aria-labelledby="h-services">
+  <div class="does">
+    <div>
+      <h2 class="h2" id="h-services">What we take on</h2>
+      <p class="lead">Alejandro leads a multi-disciplinary team, so one practice can cover the whole of a building project.</p>
+      <ul>
+        <li>Extensions</li>
+        <li>Conversions</li>
+        <li>Refurbishments</li>
+        <li>Space planning</li>
+        <li>Building optimisation</li>
+        <li>Property investments</li>
+      </ul>
+    </div>
+    <figure class="draw">
+      <img src="assets/twickenham-section.jpg" width="1600" height="892" loading="lazy" alt="Section drawing through a three-storey house showing a new loft room, with dimensions and floor levels marked">
+      <figcaption>Section through a loft extension in Twickenham.</figcaption>
+    </figure>
+  </div>
+
+  <div class="stages">
+    <h3>Every stage, start to finish</h3>
+    <ol>
+      <li><small>1</small>Concept design</li>
+      <li><small>2</small>Feasibility</li>
+      <li><small>3</small>Planning</li>
+      <li><small>4</small>Building control</li>
+      <li><small>5</small>Tender packages</li>
+      <li><small>6</small>Project management</li>
+    </ol>
+    <p class="fact">In June 2019, Richmond Council granted permission for three of our schemes in a single month.<span>A side and rear extension with a new basement light well in Teddington, and loft conversions in St Margarets and Twickenham.</span></p>
+  </div>
+</section>
+
+<div class="band">
+  <section class="wrap sec who" id="about" aria-labelledby="h-about">
+    <figure>
+      <img src="assets/alejandro-nieto.jpg" width="975" height="1300" loading="lazy" alt="Alejandro Nieto, founder of CUBO Design, photographed in black and white beneath a concrete tower">
+      <figcaption>Alejandro Nieto, founder.</figcaption>
+    </figure>
+    <div class="body">
+      <h2 class="h2" id="h-about">About Alejandro</h2>
+      <p>I have worked with Arup, Zaha Hadid and Make, as well as several small practices. I now put that experience into my own projects: beautiful, tailor-made spaces with timeless design.</p>
+      <p>A fresh way of looking at each brief, and a team that covers every discipline, lets me deliver distinctive spaces that are worked out closely around each client.</p>
+      <p>I am also used to working internationally, and have designed and delivered projects overseas. I would love the opportunity to tell you more about my work and design approach.</p>
+      <p class="sign">Alejandro Nieto<span>Owner, Cubo Design</span></p>
+
+      <div class="past">
+        <h3>Earlier work with other practices</h3>
+        <ul>
+          <li><a href="http://www.cubodesign.co.uk/portfolio/london-wall-make/">London Wall Place</a><span>Make Architects. Offices, built 2017.</span></li>
+          <li><a href="http://www.cubodesign.co.uk/portfolio/st-jamess-market-make/">St James&rsquo;s Market</a><span>Make Architects. Built 2016.</span></li>
+          <li><a href="http://www.cubodesign.co.uk/portfolio/cairo-expo-cit-_-zaha-hadid-architects/">Cairo Expo City</a><span>Zaha Hadid Architects.</span></li>
+          <li><a href="http://www.cubodesign.co.uk/portfolio/abu-dhabi-cultural-and-heritage-quarter-asl/">Abu Dhabi Cultural and Heritage Quarter</a><span>ASL.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="night" id="contact" aria-labelledby="h-contact">
+  <div class="pic"><img src="assets/hampton-night.jpg" width="1438" height="712" loading="lazy" alt="The glazed rear gable of the house at Hampton lit up at night"></div>
+  <div class="wrap reach">
+    <h2 id="h-contact">Thinking about your own house?</h2>
+    <p>Ring or email Alejandro and tell him what you have in mind.</p>
+    <dl>
+      <div><dt>Phone</dt><dd><a href="tel:+447771548695">+44(0)77 7154 8695</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:info@cubodesign.co.uk">info@cubodesign.co.uk</a></dd></div>
+      <div><dt>Address</dt><dd><address>CUBO DESIGN<br>64 Hazel Close, Twickenham<br>TW2 7NR</address></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>&copy; CUBO Design. Architecture and interior design.</span>
+    <ul>
+      <li><a href="https://www.houzz.co.uk/pro/info808016">Houzz</a></li>
+      <li><a href="https://www.facebook.com/cubodesign.co.uk/">Facebook</a></li>
+      <li><a href="https://www.linkedin.com/showcase/11214434/">LinkedIn</a></li>
+      <li><a href="https://www.pinterest.co.uk/cubodesign0577/pins/">Pinterest</a></li>
+    </ul>
+  </div>
+  <p class="wrap concept">Concept homepage prepared for Cubo Design Ltd by Opera Solutions. This is not the live website.</p>
+</footer>
+</body>
+</html>

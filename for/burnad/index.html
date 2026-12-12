@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Burnad Construction &amp; Consultancy</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/burnad/"><meta property="og:title" content="Burnad Construction &amp; Consultancy"><meta property="og:description" content="A new homepage for Burnad Construction &amp; Consultancy."><meta property="og:image" content="https://operasolutions.tech/for/burnad/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/burnad/share-card.jpg">
+<meta name="description" content="Burnad Construction &amp; Consultancy is a London based company providing quantity surveying, project management and construction services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5f3ee;
+  --sheet:#fbfaf7;
+  --ink:#14212b;
+  --soft:#4b5a66;
+  --rule:#c9c9c0;
+  --blue:#01619d;
+  --deep:#0a3350;
+  --sans:"Instrument Sans",Arial,Helvetica,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.dark a:focus-visible{outline-color:#fff}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0;padding:0}
+ol,ul{list-style:none}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:24px}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.02em}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:10}
+
+/* header */
+.top{border-top:6px solid var(--blue);background:var(--paper)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{flex:none;width:58px;height:18px}
+.brand b{display:block;font-weight:700;font-size:21px;letter-spacing:.06em;line-height:1}
+.brand span{display:block;font-size:12.5px;color:var(--soft);margin-top:4px;line-height:1}
+.nav{display:flex;gap:34px;align-items:center}
+.nav a{text-decoration:none;font-weight:500;font-size:16px;padding:10px 0}
+.nav a:hover{color:var(--blue)}
+.call{font-family:var(--mono);font-size:14.5px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);padding:11px 16px;white-space:nowrap}
+.call:hover{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{border-top:1px solid var(--rule);
+  background-image:linear-gradient(to right,rgba(1,97,157,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(1,97,157,.07) 1px,transparent 1px);
+  background-size:40px 40px;background-position:center top}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:72px;align-items:end;padding-block:84px 92px}
+.hero h1{font-weight:600;font-size:clamp(38px,5.1vw,72px);line-height:1.03;letter-spacing:-.025em;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .lede{font-size:19px;max-width:33em;margin-top:28px;color:#2a3944}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;font-weight:600;font-size:17px;text-decoration:none;background:var(--blue);color:#fff;border:1.5px solid var(--blue)}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink);font-family:var(--mono);font-weight:500;font-size:15.5px}
+.btn.line:hover{background:var(--ink);color:#fff}
+.plate{background:var(--sheet);border:1px solid var(--ink);padding:10px}
+.plate img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.plate figcaption{display:grid;grid-template-columns:1fr auto;gap:4px 16px;border-top:1px solid var(--ink);margin-top:10px;padding-top:10px}
+.plate figcaption b{font-weight:600;font-size:16px}
+.plate figcaption span{color:var(--soft)}
+figure{margin:0}
+
+/* section heads */
+section{scroll-margin-top:16px}
+.band{padding-block:96px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:end;margin-bottom:48px}
+.head h2{font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.head p{color:#2a3944;max-width:34em}
+
+/* services: a priced-up bill, without the prices */
+.bill{border-top:2px solid var(--ink)}
+.bill li{display:grid;grid-template-columns:88px minmax(0,340px) minmax(0,1fr);gap:8px 40px;padding:30px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.bill .no{font-family:var(--mono);font-size:15px;color:var(--blue);font-weight:500}
+.bill h3{font-weight:600;font-size:26px;line-height:1.15;letter-spacing:-.01em}
+.bill p{max-width:38em;color:#2a3944}
+.scope{display:grid;grid-template-columns:88px minmax(0,1fr);gap:40px;padding-top:26px}
+.scope p{grid-column:2;max-width:46em}
+.scope strong{font-weight:600}
+
+/* projects schedule */
+.sched{background:var(--sheet);border-block:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:56px minmax(0,300px) minmax(0,1fr) 300px;gap:40px;border-bottom:2px solid var(--ink);padding-bottom:10px;color:var(--soft)}
+.job{display:grid;grid-template-columns:56px minmax(0,300px) minmax(0,1fr) 300px;gap:40px;padding:32px 0;border-bottom:1px solid var(--rule);align-items:start}
+.job .no{font-family:var(--mono);font-size:15px;color:var(--blue);font-weight:500;padding-top:5px}
+.job h3{font-weight:600;font-size:24px;line-height:1.18;letter-spacing:-.01em}
+.job .where{color:var(--soft);margin-top:8px}
+.job .role{font-family:var(--mono);font-size:13px;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);line-height:1.55}
+.job p.d{color:#2a3944;max-width:36em}
+.job img{width:300px;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--rule)}
+.abroad{margin-top:72px;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px 72px}
+.abroad h3{font-weight:600;font-size:28px;line-height:1.12;letter-spacing:-.015em}
+.abroad .intro p{margin-top:16px;color:#2a3944}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.pair img{width:100%;border:1px solid var(--rule)}
+.pair h4{margin:16px 0 0;font-weight:600;font-size:19px;line-height:1.25}
+.pair .mono{color:var(--soft);margin-top:6px;display:block}
+.pair p{margin-top:10px;color:#2a3944;font-size:16px}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px}
+.about h2{font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.about .body p{margin-top:22px;max-width:34em;color:#2a3944}
+.about .body p.big{font-size:21px;line-height:1.45;color:var(--ink);margin-top:28px}
+.founder{margin-top:36px;padding-top:20px;border-top:2px solid var(--ink);max-width:34em}
+.founder b{display:block;font-weight:600;font-size:22px}
+.founder span{color:var(--soft)}
+.ways{border-top:2px solid var(--ink)}
+.ways li{padding:24px 0;border-bottom:1px solid var(--rule)}
+.ways h3{font-weight:600;font-size:20px}
+.ways p{margin-top:8px;color:#2a3944;font-size:16px}
+
+/* contact: drawing title block */
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{padding-block:96px}
+.contact h2{font-weight:600;font-size:clamp(32px,4vw,56px);line-height:1.05;letter-spacing:-.02em;max-width:14em;text-wrap:balance}
+.contact .sub{margin-top:20px;max-width:34em;color:#d5e1ea;font-size:18px}
+.block{margin-top:52px;border:1.5px solid #fff;display:grid;grid-template-columns:1.1fr 1.3fr 1.2fr}
+.block > div{padding:22px 24px 26px;border-right:1px solid rgba(255,255,255,.55)}
+.block > div:last-child{border-right:0}
+.block dt{font-family:var(--mono);font-size:13px;color:#b9cddb;letter-spacing:.02em}
+.block dd{margin-top:10px;font-size:22px;font-weight:500;line-height:1.3;overflow-wrap:anywhere}
+.block dd a{text-decoration:none;display:inline-block;padding:6px 0;border-bottom:1.5px solid rgba(255,255,255,.6)}
+.block dd a:hover{border-bottom-color:#fff}
+.block address{font-style:normal;font-size:19px;font-weight:400}
+.block .wide{grid-column:1/-1;border-right:0;border-top:1px solid rgba(255,255,255,.55);display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;align-items:baseline}
+.block .wide dd{margin:0;font-size:17px;font-weight:400}
+
+footer{background:var(--deep);color:#b9cddb;border-top:1px solid rgba(255,255,255,.25);font-size:14.5px}
+footer .wrap{padding-block:28px 34px;display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+footer a{text-decoration:none;padding:8px 0;display:inline-block}
+footer a:hover{color:#fff}
+footer nav{display:flex;gap:24px;flex-wrap:wrap}
+footer .note{flex-basis:100%;font-size:12.5px;color:#93adc0;margin-top:8px}
+
+@media (max-width:1080px){
+  .nav{gap:22px}
+  .hero .wrap{gap:44px}
+  .cols{display:none}
+  .sched .list{border-top:2px solid var(--ink)}
+  .job{grid-template-columns:44px minmax(0,1fr) 260px;gap:8px 28px}
+  .job .no{grid-row:1/3}
+  .job .t{grid-column:2}
+  .job p.d{grid-column:2;margin-top:14px}
+  .job img{grid-column:3;grid-row:1/3;width:260px}
+  .bill li{grid-template-columns:64px minmax(0,1fr)}
+  .bill p{grid-column:2}
+  .scope{grid-template-columns:64px minmax(0,1fr)}
+}
+@media (max-width:820px){
+  body{font-size:16.5px}
+  .top .wrap{flex-wrap:wrap;padding-block:14px 0;gap:10px 16px}
+  .nav{order:3;flex:0 0 calc(100% + 48px);justify-content:space-between;gap:0;border-top:1px solid var(--rule);margin-inline:-24px;padding-inline:24px}
+  .nav a{padding:14px 0;font-size:15.5px}
+  .call{padding:12px 14px;font-size:14px}
+  .hero{background-size:30px 30px}
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding-block:48px 56px;align-items:start}
+  .hero .lede{font-size:17.5px;margin-top:22px}
+  .cta{margin-top:28px}
+  .btn{flex:1 1 100%;justify-content:center}
+  .band{padding-block:64px}
+  .head{grid-template-columns:1fr;gap:18px;margin-bottom:32px}
+  .bill li{grid-template-columns:1fr;padding:24px 0;gap:6px}
+  .bill p{grid-column:1;margin-top:4px}
+  .bill h3{font-size:23px}
+  .scope{grid-template-columns:1fr}
+  .scope p{grid-column:1}
+  .job{grid-template-columns:40px minmax(0,1fr);gap:6px 12px;padding:28px 0}
+  .job .no{grid-row:auto}
+  .job h3{font-size:21.5px}
+  .job p.d{grid-column:1/-1;margin-top:12px}
+  .job img{grid-column:1/-1;grid-row:auto;width:100%;aspect-ratio:3/2;margin-top:14px}
+  .abroad{grid-template-columns:1fr;margin-top:56px}
+  .pair{grid-template-columns:1fr;gap:36px}
+  .about{grid-template-columns:1fr;gap:48px}
+  .about .body p.big{font-size:19px}
+  .contact .wrap{padding-block:64px}
+  .block{grid-template-columns:1fr;margin-top:36px}
+  .block > div{border-right:0;border-bottom:1px solid rgba(255,255,255,.55);padding:18px 18px 20px}
+  .block .wide{border-top:0;border-bottom:0}
+  .block dd{font-size:20px}
+}
+@media (max-width:480px){.brand span{display:none}.brand b{font-size:20px}.call{padding:11px 12px;font-size:13.5px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Burnad Construction &amp; Consultancy, home">
+      <svg viewBox="0 0 58 18" aria-hidden="true" fill="#01619d">
+        <g id="d"><path d="M9 0l4 4-4 4-4-4zM4 5l4 4-4 4-4-4zM14 5l4 4-4 4-4-4zM9 10l4 4-4 4-4-4z"/></g>
+        <use href="#d" x="20"/><use href="#d" x="40"/>
+      </svg>
+      <div><b>BURNAD</b><span>Construction &amp; Consultancy</span></div>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call" href="tel:+447448180359">+44 744 818 0359</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Your project, finished within the <em>budget</em> and the <em>schedule</em> you planned.</h1>
+      <p class="lede">Burnad Construction &amp; Consultancy is a London based company in the construction industry. We provide quantity surveying and project management, on site and during contract negotiations, so that the cost of a project is estimated properly and kept under control.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:infoburnadcons@gmail.com?subject=Request%20a%20quote">Request a quote</a>
+        <a class="btn line" href="tel:+447448180359">+44 744 818 0359</a>
+      </div>
+    </div>
+    <figure class="plate">
+      <img src="assets/sphere-apartments.jpg" width="768" height="576" alt="Sphere Apartments, a six-storey block of flats with curved glass balconies in Mile End, East London">
+      <figcaption>
+        <b>Sphere Apartments, Mile End</b>
+        <span class="mono">Project management</span>
+        <span style="grid-column:1/-1;font-size:15px">Delivered to the quality wanted, at no extra cost to the client.</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>What we do on a project</h2>
+      <p>We work on residential and commercial buildings: renovations, refurbishments, annexes and new construction. Every project in this industry is unique, so we treat each one that way.</p>
+    </div>
+    <ol class="bill">
+      <li>
+        <span class="no">1.0</span>
+        <h3>Quantity surveying</h3>
+        <p>The biggest part of our business. Cost estimation and cost control for the projects we take on, backed by our director's experience of quantity surveying in two countries, Turkey and Algeria.</p>
+      </li>
+      <li>
+        <span class="no">2.0</span>
+        <h3>Project management</h3>
+        <p>Contract administration, approval of payments, inspection of the work on site against the specifications, and the determination of variations and change orders, on refurbishments, repairs and new construction.</p>
+      </li>
+      <li>
+        <span class="no">3.0</span>
+        <h3>Construction works</h3>
+        <p>Consultancy and construction services on commercial and residential works, for individuals and for investment companies. We can also supply the labour, materials and sub-contractors a job needs.</p>
+      </li>
+      <li>
+        <span class="no">4.0</span>
+        <h3>Planning applications</h3>
+        <p>For individual clients, we advise on making the application to the relevant authority, and on finding suitable contractors to carry out the project.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sched" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <h2>Projects in and around London</h2>
+      <p>From a mansard roof extension in Dalston to 159 flats in Tottenham. On most of these we worked for the principal contractor; on others, directly for the client.</p>
+    </div>
+
+    <div class="cols mono" aria-hidden="true"><span>Ref</span><span>Project</span><span>The work</span><span></span></div>
+    <div class="list">
+      <article class="job">
+        <span class="no">01</span>
+        <div class="t"><h3>Sphere Apartments</h3><p class="where">Mile End, East London</p><p class="role">Project management</p></div>
+        <p class="d">Twelve luxury flats, ten with two bedrooms and two with three. Burnad provided project management throughout, on behalf of the London-based principal contractor. Despite the difficulties met along the way, the building was delivered to the quality wanted and at no extra cost to the client.</p>
+        <img src="assets/sphere-apartments.jpg" width="768" height="576" loading="lazy" alt="Sphere Apartments seen from the street">
+      </article>
+      <article class="job">
+        <span class="no">02</span>
+        <div class="t"><h3>Globe2 Harper Apartments</h3><p class="where">Between Stepney Green and Bethnal Green, London</p><p class="role">Project management</p></div>
+        <p class="d">Eight luxury flats (five 2-bedroom, one 1-bedroom and two 3-bedroom) above a retail unit on the ground floor. Burnad provided project management throughout, on behalf of the London-based principal contractor. The most important part of the job was rebuilding the Railway Tavern pub facade to match the one that stood there before.</p>
+        <img src="assets/globe2-harper.jpg" width="768" height="576" loading="lazy" alt="Globe2 Harper Apartments, a brick building above the white facade of the Railway Tavern">
+      </article>
+      <article class="job">
+        <span class="no">03</span>
+        <div class="t"><h3>20 Mint Walk</h3><p class="where">Croydon, South London</p><p class="role">Quantity surveying<br>Contract management</p></div>
+        <p class="d">Three more storeys added on top of an existing four-storey building, giving nine more flats of one to three bedrooms. Burnad gave full quantity surveying and contract management support to the principal contractor.</p>
+        <img src="assets/20-mint-walk.jpg" width="768" height="1024" loading="lazy" alt="20 Mint Walk, a red brick and white block of flats with new upper storeys">
+      </article>
+      <article class="job">
+        <span class="no">04</span>
+        <div class="t"><h3>Apex House</h3><p class="where">Seven Sisters, Tottenham, London</p><p class="role">Quantity surveying</p></div>
+        <p class="d">Two main blocks with 159 flats, four traditional townhouses and retail units across the ground floor, on the former Haringey Council site. The contractor is a Turkish construction company ranked 86th in the 2017 Top 250 International Contractors list published by Engineering News Record.</p>
+        <img src="assets/apex-house.jpg" width="767" height="669" loading="lazy" alt="Apex House tower rising above a tree-lined road in Seven Sisters">
+      </article>
+      <article class="job">
+        <span class="no">05</span>
+        <div class="t"><h3>Sahin House</h3><p class="where">Near Dalston Kingsland Station, London</p><p class="role">Quantity surveying</p></div>
+        <p class="d">A mansard roof extension over an existing three-storey building, creating one 1-bedroom and one 2-bedroom self-contained flat. Burnad provided quantity surveying to the main contractor, and good teamwork saw the job completed on time and in budget.</p>
+        <img src="assets/sahin-house.jpg" width="768" height="576" loading="lazy" alt="Sahin House, a brick building with a new slate mansard roof">
+      </article>
+      <article class="job">
+        <span class="no">06</span>
+        <div class="t"><h3>Dewar House</h3><p class="where">Near Harlow</p><p class="role">Quantity surveying<br>Procurement advice</p></div>
+        <p class="d">Quantity surveying and procurement advice during the extension of Dewar House, a building in industrial use.</p>
+        <img src="assets/dewar-house.jpg" width="768" height="576" loading="lazy" alt="Steel frame of the Dewar House extension against a blue sky">
+      </article>
+      <article class="job">
+        <span class="no">07</span>
+        <div class="t"><h3>1a Crown Road</h3><p class="where">New Malden, South West London</p><p class="role">Project management<br>Quantity surveying<br>Funder's agent</p></div>
+        <p class="d">The conversion of a semi-detached house into three flats. Burnad provided project management and quantity surveying, and acted as the funder's agent.</p>
+        <img src="assets/1a-crown-road.jpg" width="768" height="806" loading="lazy" alt="1a Crown Road, a converted house with a gabled front">
+      </article>
+      <article class="job">
+        <span class="no">08</span>
+        <div class="t"><h3>20 Bewlys Road</h3><p class="where">London</p><p class="role">Budget estimation<br>Quantity surveying</p></div>
+        <p class="d">A semi-detached family house given more space with a double-storey extension, a loft conversion and a rear extension, with landscaping on three sides of the property. Burnad provided budget estimation and quantity surveying, and assisted the client throughout.</p>
+        <img src="assets/20-bewlys-road.jpg" width="768" height="584" loading="lazy" alt="Design image of the extended house at 20 Bewlys Road">
+      </article>
+      <article class="job">
+        <span class="no">09</span>
+        <div class="t"><h3>Mono Lane</h3><p class="where">Feltham, London</p><p class="role">Budget estimation<br>Quantity surveying</p></div>
+        <p class="d">Budget estimation and quantity surveying for the principal contractor on the building that carries the Sir Mo Farah mural. Demolition of the existing roof, a significant amount of steelwork, a new mezzanine floor and internal finishes, with every detail weighed up to protect the mural.</p>
+        <img src="assets/mono-lane.jpg" width="768" height="679" loading="lazy" alt="The building on Mono Lane, Feltham, with its mural of Sir Mo Farah">
+      </article>
+    </div>
+
+    <div class="abroad">
+      <div class="intro">
+        <h3>Experience in Turkey and Algeria</h3>
+        <p>Our portfolio also includes two much larger schemes abroad, in the two countries where our director built his quantity surveying experience.</p>
+      </div>
+      <div class="pair">
+        <div>
+          <img src="assets/ak-asya.jpg" width="429" height="178" loading="lazy" alt="Ak-Asya Shopping Mall and Residences, Istanbul, lit up at dusk">
+          <h4>Ak-Asya Acıbadem Shopping Mall &amp; Residences</h4>
+          <span class="mono">Istanbul, Turkey. ASM Construction Ltd Sti</span>
+          <p>A $1.5 bn project with a total construction area of 450,000 m², and the 2nd highest building in Turkey.</p>
+        </div>
+        <div>
+          <img src="assets/park-mall-setif.jpg" width="429" height="178" loading="lazy" alt="Park Mall Setif, Algeria, with its patterned white facade">
+          <h4>Park Mall Setif &amp; Courtyard Marriott</h4>
+          <span class="mono">Setif, Algeria. Kayi International</span>
+          <p>The Setif Courtyard Marriott is the second Courtyard property of Marriott International in Algeria.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div class="body">
+      <h2>A London firm that sees a building through, from concept planning to completion</h2>
+      <p class="big">We provide professional services to clients who manage, maintain and plan buildings of all types, especially those built by the private sector in London.</p>
+      <p>Our mission is to give clients across London consultancy and management for their buildings with a highly skilled professional team working together, using common sense and practical experience. In the near future we mean to do the same in other parts of the UK.</p>
+      <p>Our motto is short: Burnad serves the best.</p>
+      <div class="founder">
+        <b>Nadir Yıldız</b>
+        <span>Civil Engineer (MSc), Founder</span>
+      </div>
+    </div>
+    <ul class="ways">
+      <li>
+        <h3>Clients who come back</h3>
+        <p>Repeat business is what keeps construction companies going all over the world. We build long-term relationships with our clients and look after them.</p>
+      </li>
+      <li>
+        <h3>On time, on budget, to the specification</h3>
+        <p>Professional, quality services that meet the client's expectations, delivered when we said and for what we said.</p>
+      </li>
+      <li>
+        <h3>We check how we did</h3>
+        <p>We follow up with every client to gauge our performance, and carry what we learn from each management and consultancy job into the next.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact dark" id="contact">
+  <div class="wrap">
+    <h2>Get in touch and request a quote</h2>
+    <p class="sub">Tell us about the building and what you need done. A phone call or an email is the quickest way to start.</p>
+    <dl class="block">
+      <div>
+        <dt>Phone</dt>
+        <dd><a href="tel:+447448180359">+44 744 818 0359</a></dd>
+      </div>
+      <div>
+        <dt>Email</dt>
+        <dd><a href="mailto:infoburnadcons@gmail.com">infoburnadcons@gmail.com</a></dd>
+      </div>
+      <div>
+        <dt>Office</dt>
+        <dd><address>First Floor, 3 Belmont Avenue,<br>New Malden, London KT3 6QE</address></dd>
+      </div>
+      <div class="wide">
+        <dt>Burnad Construction &amp; Consultancy Services Ltd</dt>
+        <dd>Quantity surveying. Project management. Construction works.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <span>Copyright © BURNAD Construction &amp; Consultancy</span>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="note">Concept homepage prepared for Burnad Construction &amp; Consultancy Services Ltd by Opera Solutions. This is not the live website.</p>
+  </div>
+</footer>
+</body>
+</html>

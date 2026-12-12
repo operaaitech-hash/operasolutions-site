@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Longstar Estates</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/longstar-estates/"><meta property="og:title" content="Longstar Estates"><meta property="og:description" content="A new homepage for Longstar Estates."><meta property="og:image" content="https://operasolutions.tech/for/longstar-estates/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/longstar-estates/share-card.jpg">
+<meta name="description" content="Specialists in Residential and Commercial Sales and Lettings">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1e23bf;
+  --blue-deep:#14188a;
+  --night:#0d0f3d;
+  --orange:#ff9a0a;
+  --paper:#f5f1e8;
+  --card:#fffdf8;
+  --ink:#17182b;
+  --soft:#4b4d63;
+  --rule:#d9d2c2;
+  --serif:"Libre Caslon Text", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.12;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:min(1180px, 100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--ink);padding:12px 16px;z-index:10}
+.skip:focus{left:8px;top:8px}
+
+/* Fascia */
+.fascia{background:var(--blue);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.name{font-family:var(--serif);font-size:26px;text-decoration:none;white-space:nowrap;line-height:1}
+.bar nav{display:flex;gap:6px;margin-left:auto}
+.bar nav a{text-decoration:none;font-size:16px;padding:12px 14px;border-radius:3px}
+.bar nav a:hover{background:rgba(255,255,255,.14)}
+.ring{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--orange);color:var(--night);font-weight:700;text-decoration:none;border-radius:3px;white-space:nowrap;font-size:17px}
+.ring:hover{background:#ffb13d}
+
+.hero{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:56px;align-items:end;padding:88px 0 250px}
+.hero h1{font-size:clamp(40px,4.9vw,72px);text-wrap:balance}
+.hero h1 em{font-style:italic;display:block}
+@media (min-width:981px){.hero h1 em{white-space:nowrap}}
+.hero-side p{font-size:19px;line-height:1.6;color:#e6e7ff}
+.hero-side .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.plain{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid rgba(255,255,255,.6);color:#fff;text-decoration:none;border-radius:3px;font-size:17px}
+.plain:hover{background:rgba(255,255,255,.12)}
+
+/* Office photo */
+.front{margin-top:-190px;display:grid;grid-template-columns:minmax(0,898px) minmax(0,1fr);gap:40px;align-items:end}
+.front figure{margin:0;border:10px solid var(--card);box-shadow:0 18px 40px rgba(13,15,61,.28);background:var(--card)}
+.front figure img{width:100%}
+.front .cap{font-size:16px;color:var(--soft);padding-bottom:10px;max-width:22ch}
+.front .cap strong{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;color:var(--ink);margin-bottom:8px}
+
+section{padding:112px 0 0}
+.lede{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:72px}
+.lede h2{font-size:clamp(32px,3.4vw,46px)}
+
+/* Who we help */
+.who{border-top:2px solid var(--ink)}
+.who div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.who h3{font-size:28px}
+.who p{color:var(--soft);max-width:52ch}
+.who p a{color:var(--blue);font-weight:500}
+
+/* Promise */
+.promise{padding:120px 0 0}
+.promise blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(30px,4.3vw,60px);line-height:1.18;max-width:20ch;color:var(--blue)}
+.promise p{margin-top:22px;color:var(--soft);max-width:48ch}
+
+/* The window */
+.window{background:var(--night);border:16px solid var(--blue);border-bottom:0;padding:56px 48px 60px;color:#fff}
+.window-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:44px}
+.window-head h2{font-size:clamp(32px,3.4vw,46px)}
+.window-head p{color:#c9cbf2;max-width:36ch;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:0;padding:0}
+.cards a{display:flex;flex-direction:column;min-height:250px;background:var(--card);color:var(--ink);text-decoration:none;padding:0 0 22px;border-radius:2px;box-shadow:0 0 34px rgba(255,236,190,.16);transition:transform .15s ease}
+.cards a:hover{transform:translateY(-4px)}
+.cards .strip{background:var(--blue);color:#fff;font-family:var(--serif);font-size:14px;padding:7px 20px}
+.cards h3{font-size:34px;padding:26px 20px 10px}
+.cards p{padding:0 20px;color:var(--soft);font-size:16px;line-height:1.5}
+.cards .go{margin-top:auto;padding:18px 20px 0;color:var(--blue);font-weight:700;font-size:16px}
+.cards li:last-child a{background:var(--orange)}
+.cards li:last-child .strip{background:var(--night)}
+.cards li:last-child p,.cards li:last-child .go{color:var(--night)}
+.riser{background:var(--blue);color:#fff;text-align:center;font-weight:700;letter-spacing:.2em;font-size:15px;padding:16px 12px;text-transform:uppercase}
+
+/* Landlords */
+.land{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start}
+.land h2{font-size:clamp(32px,3.4vw,46px);margin-bottom:20px}
+.land p{color:var(--soft);max-width:44ch}
+.land .textlink{display:inline-block;margin-top:22px;color:var(--blue);font-weight:700;padding:10px 0}
+.fee{border-left:6px solid var(--orange);padding:4px 0 4px 32px}
+.fee .big{font-family:var(--serif);font-size:clamp(84px,10vw,150px);line-height:.95;color:var(--blue)}
+.fee .what{font-family:var(--serif);font-size:26px;margin-top:10px}
+.fee .also{margin-top:22px;padding-top:22px;border-top:1px solid var(--rule);font-size:20px;color:var(--ink);max-width:26ch}
+
+/* Find us */
+.find{background:var(--blue);color:#fff;margin-top:120px;padding:104px 0}
+.find-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:72px;align-items:end}
+.find h2{font-size:20px;font-family:var(--sans);font-weight:500;letter-spacing:0;color:#d5d7ff;margin-bottom:18px}
+.find address{font-style:normal;font-family:var(--serif);font-size:clamp(44px,6vw,88px);line-height:1.02}
+.find address span{display:block;font-size:.42em;line-height:1.4;margin-top:16px;color:#e6e7ff}
+.lines{margin:0;border-top:1px solid rgba(255,255,255,.35)}
+.lines div{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid rgba(255,255,255,.35);min-height:66px}
+.lines dt{color:#d5d7ff;font-size:16px}
+.lines dd{margin:0;font-size:21px;text-align:right}
+.lines a{text-decoration:none;display:inline-block;padding:14px 0;overflow-wrap:anywhere}
+.lines a:hover{text-decoration:underline}
+
+footer{background:var(--night);color:#c9cbf2;padding:44px 0 36px;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px}
+.foot .name{color:#fff;font-size:22px}
+.foot a{text-decoration:underline;text-underline-offset:3px}
+.concept{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);font-size:13px;color:#a3a6d6}
+
+@media (max-width:980px){
+  .bar nav{display:none}
+  .hero{grid-template-columns:1fr;gap:28px;padding:64px 0 200px}
+  .front{grid-template-columns:1fr;gap:18px;margin-top:-150px}
+  .front .cap{max-width:none;padding:0}
+  .lede,.land,.find-grid{grid-template-columns:1fr;gap:36px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .window-head{display:block}
+  .window-head p{margin-top:14px}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .wrap{width:calc(100% - 40px)}
+  .bar{padding:12px 0;gap:12px}
+  .name{font-size:20px}
+  .ring{padding:0 14px;font-size:16px}
+  .hero{padding:44px 0 120px}
+  .hero h1{font-size:37px;text-wrap:wrap}
+  .hero h1 em{font-size:31px;line-height:1.3;white-space:nowrap}
+  .hero-side p{font-size:17px}
+  .hero-side .acts a{flex:1 1 100%;justify-content:center}
+  .front{margin-top:-84px}
+  .front figure{border-width:6px}
+  .front .cap strong{font-size:21px}
+  section{padding-top:76px}
+  .who div{grid-template-columns:1fr;gap:6px;padding:22px 0}
+  .who h3{font-size:25px}
+  .promise{padding-top:80px}
+  .window-wrap{width:100%}
+  .window{border-width:10px;border-bottom:0;padding:40px 18px 36px}
+  .cards{grid-template-columns:1fr;gap:14px}
+  .cards a{min-height:0}
+  .cards h3{font-size:29px;padding-top:20px}
+  .riser{font-size:12px;letter-spacing:.14em}
+  .fee{padding-left:22px}
+  .find{margin-top:80px;padding:72px 0}
+  .lines div{min-height:60px}
+  .lines dd{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cards a{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="fascia">
+  <div class="wrap">
+    <div class="bar">
+      <a class="name" href="#top" id="top">Longstar Estates</a>
+      <nav aria-label="Main">
+        <a href="#who">Who we help</a>
+        <a href="#properties">Properties</a>
+        <a href="#landlords">Landlords</a>
+        <a href="#find">Find us</a>
+      </nav>
+      <a class="ring" href="tel:02085663210" aria-label="Call Longstar Estates on 020 8566 3210">020 8566 3210</a>
+    </div>
+    <div class="hero">
+      <h1>Renting, letting, buying or selling? <em>Come and talk it over.</em></h1>
+      <div class="hero-side">
+        <p>We are an established estate agent on Uxbridge Road, working in both the residential and the commercial markets. The first chat is informal, with no pressure and no obligation.</p>
+        <div class="acts">
+          <a class="ring" href="tel:02085663210">Call 020 8566 3210</a>
+          <a class="plain" href="mailto:info@longstarestates.co.uk">Email us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap front">
+    <figure>
+      <img src="assets/office-front.jpg" width="898" height="315" alt="The Longstar Estates office front, with property cards displayed in the window and an open sign on the door">
+    </figure>
+    <p class="cap"><strong>158 Uxbridge Road</strong>Our office in London W7, with property cards in the window.</p>
+  </div>
+
+  <section id="who">
+    <div class="wrap lede">
+      <h2>Residential and commercial, sales and lettings.</h2>
+      <div class="who">
+        <div>
+          <h3>Landlords</h3>
+          <p>Ask us for a valuation before you let. Guaranteed rent schemes are available, and we manage properties too.</p>
+        </div>
+        <div>
+          <h3>Sellers</h3>
+          <p>Thinking of selling? Request a valuation and we will talk you through it, with no obligation to go further.</p>
+        </div>
+        <div>
+          <h3>Tenants</h3>
+          <p>Looking for somewhere to rent, or have a query about a tenancy? <a href="mailto:info@longstarestates.co.uk">Contact us</a> and we will help.</p>
+        </div>
+        <div>
+          <h3>Buyers</h3>
+          <p>Homes and commercial premises for sale. Have a look at <a href="#properties">what is in the window</a>, then give us a ring.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap promise">
+    <blockquote>We aim to please and deal honestly with all our customers.</blockquote>
+    <p>An established estate agent, with over 10 years of experience in property.</p>
+  </div>
+
+  <section id="properties">
+    <div class="wrap window-wrap">
+      <div class="window">
+        <div class="window-head">
+          <h2>In the window</h2>
+          <p>Pick a card to see what we have. Our latest properties are listed on Zoopla.</p>
+        </div>
+        <ul class="cards">
+          <li><a href="https://longstarestates.co.uk/property_type/to-let/">
+            <span class="strip">Longstar Estates</span>
+            <h3>To let</h3>
+            <p>Houses and flats to rent.</p>
+            <span class="go">See properties to let</span>
+          </a></li>
+          <li><a href="https://longstarestates.co.uk/property_type/for-sale/">
+            <span class="strip">Longstar Estates</span>
+            <h3>For sale</h3>
+            <p>Homes to buy.</p>
+            <span class="go">See properties for sale</span>
+          </a></li>
+          <li><a href="https://longstarestates.co.uk/property_type/commercial/">
+            <span class="strip">Longstar Estates</span>
+            <h3>Commercial</h3>
+            <p>Shops and premises, for sale and to lease.</p>
+            <span class="go">See commercial property</span>
+          </a></li>
+          <li><a href="http://www.zoopla.co.uk/find-agents/branch/longstar-estates-52988/">
+            <span class="strip">Longstar Estates</span>
+            <h3>On Zoopla</h3>
+            <p>Our latest properties, all in one place.</p>
+            <span class="go">Open our Zoopla page</span>
+          </a></li>
+        </ul>
+      </div>
+      <div class="riser">Sales &middot; Lettings &middot; Commercial</div>
+    </div>
+  </section>
+
+  <section id="landlords">
+    <div class="wrap land">
+      <div>
+        <h2>For landlords, a plain fee.</h2>
+        <p>If you would like us to look after your property, our management fee is 8%. If you would rather know exactly what is coming in each month, ask us about a guaranteed rent scheme.</p>
+        <a class="textlink" href="mailto:info@longstarestates.co.uk?subject=Valuation%20request">Request a valuation</a>
+      </div>
+      <div class="fee">
+        <div class="big">8%</div>
+        <p class="what">Management fee for landlords</p>
+        <p class="also">Guaranteed rent schemes available.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="wrap find-grid">
+      <div>
+        <h2>Find us</h2>
+        <address>158 Uxbridge Road<span>London, W7 3TB</span></address>
+      </div>
+      <dl class="lines">
+        <div><dt>Phone</dt><dd><a href="tel:02085663210">020 8566 3210</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@longstarestates.co.uk">info@longstarestates.co.uk</a></dd></div>
+        <div><dt>Fax</dt><dd>020 8566 3460</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="name">Longstar Estates</span>
+      <span>Specialists in Residential and Commercial Sales and Lettings</span>
+      <span>158 Uxbridge Road, London, W7 3TB</span>
+    </div>
+    <p class="concept">Concept homepage prepared for Longstar Estates by Opera Solutions. This is not the live website.</p>
+  </div>
+</footer>
+</body>
+</html>

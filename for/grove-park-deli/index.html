@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Grove Park Deli, Chiswick: fresh home-cooked food and catering</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/grove-park-deli/"><meta property="og:title" content="Grove Park Deli, Chiswick: fresh home-cooked food and catering"><meta property="og:description" content="A new homepage for Grove Park Deli, Chiswick: fresh home-cooked food and catering."><meta property="og:image" content="https://operasolutions.tech/for/grove-park-deli/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/grove-park-deli/share-card.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f1e4;
+  --card:#fffdf6;
+  --ink:#252d1b;
+  --soft:#4f573d;
+  --sage:#cad4ab;
+  --sage-deep:#b5c292;
+  --green:#2a3420;
+  --tomato:#b3361e;
+  --rule:rgba(37,45,27,.22);
+  --display:"Young Serif",Georgia,"Times New Roman",serif;
+  --text:"Hanken Grotesk",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--tomato);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.08;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--card);padding:10px 14px;z-index:9}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+.name{font-family:var(--display);font-size:27px;text-decoration:none;line-height:1}
+.name span{display:block;font-family:var(--text);font-size:14px;color:var(--soft);margin-top:7px;letter-spacing:.01em}
+.top nav{display:flex;gap:30px;align-items:center}
+.top nav a{text-decoration:none;font-weight:500;font-size:16.5px;padding:10px 0}
+.top nav a:hover{text-decoration:underline}
+.top .tel{font-family:var(--display);font-size:20px;text-decoration:none;white-space:nowrap;border-bottom:2px solid var(--tomato);padding:6px 0 3px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:72px;align-items:center;padding-top:72px;padding-bottom:104px}
+.hero h1{font-size:clamp(40px,5.3vw,78px)}
+.hero .lede{font-size:21px;max-width:31em;margin-top:30px;color:var(--soft)}
+.acts{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:34px}
+.btn{display:inline-block;background:var(--green);color:var(--paper);text-decoration:none;font-weight:600;padding:16px 26px;border-radius:3px}
+.btn:hover{background:#1c2415}
+.plain{font-weight:600;padding:14px 0}
+.note{font-size:14.5px;color:var(--soft);margin-top:14px}
+.week{position:relative;justify-self:end;width:100%;max-width:500px}
+.week img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:3px}
+.ticket{position:absolute;left:-46px;bottom:-40px;background:var(--card);padding:20px 26px 22px;width:290px;transform:rotate(-2.2deg);box-shadow:0 1px 0 rgba(37,45,27,.25),0 14px 26px -14px rgba(37,45,27,.45)}
+.ticket p{margin:0}
+.ticket .k{font-size:15px;color:var(--tomato);font-weight:600}
+.ticket .v{font-family:var(--display);font-size:25px;line-height:1.15;margin-top:6px}
+
+/* hours strip */
+.strip{background:var(--sage)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 44px;padding-top:20px;padding-bottom:20px;font-size:16.5px}
+.strip strong{font-family:var(--display);font-weight:400;font-size:18px}
+
+/* counter */
+.counter{padding-top:112px;padding-bottom:96px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:end;margin-bottom:60px}
+h2{font-size:clamp(34px,4vw,56px)}
+.intro p{margin:0;font-size:19.5px;color:var(--soft);max-width:30em}
+.clock{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px;border-bottom:1px solid var(--rule);padding:30px 0}
+.when{font-family:var(--display);font-size:25px;color:var(--tomato);line-height:1.15;padding-top:2px}
+.items{display:grid;gap:26px}
+.item{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:start}
+.item h3{font-size:25px}
+.item p{margin:0;max-width:36em}
+.item.pic{grid-template-columns:200px minmax(0,1fr) 190px}
+.item.pic img{width:190px;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:64px}
+.shots img{width:100%;aspect-ratio:5/3;object-fit:cover;border-radius:3px}
+.shots p{grid-column:1/-1;margin:6px 0 0;font-size:15px;color:var(--soft)}
+
+/* catering */
+.catering{background:var(--sage);padding:104px 0 100px}
+.cat{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:88px}
+.cat h2{margin-bottom:30px;max-width:11em}
+.cat .say p{max-width:33em}
+.try{font-family:var(--display);font-size:29px;line-height:1.22;margin:34px 0 0;padding-left:22px;border-left:3px solid var(--tomato);max-width:17em}
+.menus{background:var(--paper);padding:38px 40px 34px;border-radius:3px;align-self:start}
+.menus h3{font-size:23px;margin-bottom:10px}
+.menus h3 + p{color:var(--soft);margin-bottom:22px}
+.menus .second{margin-top:30px;padding-top:28px;border-top:1px solid var(--rule)}
+.menus .go{margin:28px 0 0}
+.ask{margin-top:64px;padding-top:30px;border-top:1px solid rgba(37,45,27,.35);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:48px}
+.ask h3{font-size:22px;margin-bottom:10px}
+.ask p{margin:0;font-size:17px}
+.ask a{font-weight:600}
+a[href^="tel:"]{white-space:nowrap}
+
+/* suppliers */
+.buy{padding:112px 0 104px}
+.buy .intro{margin-bottom:52px}
+.ledger{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.ledger li{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);gap:40px;padding:19px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.ledger b{font-family:var(--display);font-weight:400;font-size:25px;line-height:1.15}
+.ledger span{color:var(--soft)}
+.also{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;margin-top:44px}
+.also h3{font-size:22px;margin-bottom:10px}
+.also p{margin:0;color:var(--soft);max-width:32em}
+
+/* visit */
+.visit{background:var(--green);color:var(--paper);padding:104px 0 96px}
+.visit h2{max-width:12em}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:88px;margin-top:52px}
+.addr{font-family:var(--display);font-size:29px;line-height:1.25;font-style:normal}
+.way{margin-top:20px;max-width:27em;color:#dfe4cf}
+.reach{margin:34px 0 0;padding:0;list-style:none}
+.reach li{padding:15px 0;border-top:1px solid rgba(246,241,228,.24);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.reach li:last-child{border-bottom:1px solid rgba(246,241,228,.24)}
+.reach span{color:#c3caaf}
+.reach a{font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:20px;border-bottom:1px solid rgba(246,241,228,.24)}
+.hours caption{text-align:left;font-family:var(--display);font-size:25px;padding-bottom:16px}
+.hours th,.hours td{text-align:left;font-weight:400;padding:18px 0;border-top:1px solid rgba(246,241,228,.24)}
+.hours td{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.now th,.hours tr.now td{color:#fff;font-weight:600}
+.hours tr.now th::after{content:"  (today)";color:var(--sage);font-weight:400;font-size:15px}
+.roo{margin-top:40px}
+.roo h3{font-size:22px;margin-bottom:8px}
+.roo p{color:#dfe4cf;margin:0 0 6px}
+.roo a{font-weight:600;color:var(--paper)}
+.out{margin-top:40px;display:flex;gap:22px;align-items:center}
+.out img{width:210px;border-radius:3px;flex:none}
+.out p{margin:0;color:#dfe4cf;font-size:17px;max-width:17em}
+.allergy{margin-top:72px;padding-top:26px;border-top:1px solid rgba(246,241,228,.24);font-size:16px;color:#dfe4cf;max-width:60em}
+.allergy strong{color:var(--paper)}
+
+/* footer */
+footer{background:var(--green);color:#c3caaf;font-size:15px;padding:0 0 44px}
+.foot{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;border-top:1px solid rgba(246,241,228,.24);padding-top:26px}
+.foot p{margin:0}
+.foot a{padding:8px 0;display:inline-block}
+.concept{margin:26px 0 0;font-size:13px;color:#a2aa8c}
+
+@media (max-width:1020px){
+  .top nav a.n{display:none}
+  .hero{grid-template-columns:1fr;gap:56px;padding-top:48px;padding-bottom:92px}
+  .week{justify-self:start;max-width:460px}
+  .ticket{left:auto;right:-14px;bottom:-34px}
+  .intro,.cat,.vgrid,.also{grid-template-columns:1fr;gap:28px}
+  .cat{gap:48px}.vgrid{gap:56px}
+  .row{grid-template-columns:1fr;gap:16px}
+  .ask{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:640px){
+  body{font-size:17px;line-height:1.55}
+  .wrap{padding:0 22px}
+  .top{padding-top:18px;padding-bottom:16px}
+  .name{font-size:22px}
+  .name span{font-size:13px;margin-top:5px}
+  .top .tel{font-size:17px;padding:12px 0 6px}
+  .hero{padding-top:36px;padding-bottom:78px;gap:40px}
+  .hero h1{font-size:39px}
+  .hero .lede{font-size:18.5px;margin-top:20px}
+  .acts{margin-top:24px}
+  .btn{width:100%;text-align:center}
+  .week{max-width:none;padding-right:10px}
+  .ticket{right:0;bottom:-36px;width:250px;padding:16px 20px 18px}
+  .ticket .v{font-size:22px}
+  .strip .wrap{flex-direction:column;gap:2px;padding-top:16px;padding-bottom:16px;font-size:16px}
+  .counter{padding-top:56px;padding-bottom:56px}
+  .intro{margin-bottom:34px;gap:18px}
+  h2{font-size:33px}
+  .intro p{font-size:17.5px}
+  .row{padding:22px 0;gap:12px}
+  .when{font-size:21px}
+  .items{gap:20px}
+  .item,.item.pic{grid-template-columns:1fr;gap:5px}
+  .item h3{font-size:22px}
+  .item.pic{grid-template-columns:minmax(0,1fr) 116px;column-gap:16px}
+  .item.pic h3{grid-column:1/-1}
+  .item.pic img{width:116px;aspect-ratio:1/1;margin-top:4px}
+  .shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:36px}
+  .shots img:nth-of-type(n+7){display:none}
+  .out,.also div + div{display:none}
+  .catering{padding:56px 0}
+  .cat h2{margin-bottom:20px}
+  .try{font-size:23px;margin-top:24px;padding-left:16px}
+  .menus{padding:26px 22px 24px}
+  .ask{margin-top:44px;padding-top:24px;gap:22px}
+  .buy{padding:56px 0}
+  .buy .intro{margin-bottom:30px}
+  .ledger li{grid-template-columns:1fr;gap:3px;padding:15px 0}
+  .ledger b{font-size:22px}
+  .also{margin-top:32px;gap:24px}
+  .visit{padding:56px 0 48px}
+  .vgrid{margin-top:32px;gap:44px}
+  .addr{font-size:25px}
+  .hours{font-size:17px}
+  .out img{width:150px}
+  .allergy{margin-top:40px}
+  .roo{margin-top:32px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="wrap top">
+  <a class="name" href="#top" id="top">Grove Park Deli<span>22 Fauconberg Road, Chiswick</span></a>
+  <nav aria-label="Main">
+    <a class="n" href="#counter">The counter</a>
+    <a class="n" href="#catering">Catering</a>
+    <a class="n" href="#suppliers">Our suppliers</a>
+    <a class="n" href="#visit">Visit us</a>
+    <a class="tel" href="tel:02089958219">020 8995 8219</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="wrap hero">
+  <div>
+    <h1>A small but perfectly formed deli in the heart of Grove Park.</h1>
+    <p class="lede">Fresh, home-cooked food from our own kitchen in Chiswick, and catering for private and corporate customers. We have been cooking for the neighbourhood for over 20 years.</p>
+    <div class="acts">
+      <a class="btn" href="https://deliveroo.co.uk/backlinks/132070">Order take-out on Deliveroo</a>
+      <a class="plain" href="#visit">Opening hours and how to find us</a>
+    </div>
+    <p class="note">Deliveroo orders involve a charge.</p>
+  </div>
+  <div class="week">
+    <img src="assets/sandwich-of-the-week.jpg" width="808" height="808" alt="A focaccia sandwich of roast Mediterranean vegetables, mozzarella and pesto, cut in quarters on the counter with a handwritten card.">
+    <div class="ticket">
+      <p class="k">Sandwich of the week</p>
+      <p class="v">Roast Med Veg, Mozzarella &amp; Pesto</p>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span><strong>Open 7 days a week</strong></span>
+    <span>Monday to Saturday 7.30am to 5.00pm</span>
+    <span>Sunday 8.00am to 4.00pm</span>
+  </div>
+</div>
+
+<section class="wrap counter" id="counter">
+  <div class="intro">
+    <h2>What is on the counter, and when.</h2>
+    <p>The range changes daily, but you will always find our sausage rolls, quiches, frittatas, salads and soup, along with a selection of main courses. Everything is made in house by our chefs.</p>
+  </div>
+
+  <div class="clock">
+    <div class="row">
+      <p class="when">Every day</p>
+      <div class="items">
+        <div class="item">
+          <h3>Soup</h3>
+          <p>A different one each day, made in store 24 hours ahead so the flavours can blend. Not a stock cube or thickening agent in sight. Ask and we will heat it up for you.</p>
+        </div>
+        <div class="item">
+          <h3>Dinner</h3>
+          <p>At least six choices, fully cooked and ready to reheat at home. The regulars are Moroccan Chicken with Preserved Lemon, Lamb Shanks with Dauphin Potatoes, Rich Beef in Beer and our Beef Lasagne in a rich Vine Tomato Sauce.</p>
+        </div>
+        <div class="item">
+          <h3>Cakes</h3>
+          <p>A minimum of six cake specials, baked in store by our pastry chef Justina. The Passion Fruit Iced Carrot Cake is the famous one. The brownies are a secret recipe made with Belgian chocolate.</p>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <p class="when">While you wait</p>
+      <div class="items">
+        <div class="item">
+          <h3>Sandwiches</h3>
+          <p>Deep filled and made to order. Choose from our fillings or come up with your own idea. <a href="https://groveparkdeli.com/Sandwich%20Board%20Menu%202020.pdf">See the sandwich board</a>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <p class="when">Every Thursday</p>
+      <div class="items">
+        <div class="item pic">
+          <h3>Fish cakes</h3>
+          <p>Fish Cake Thursdays, as the locals call it. We always have them on that day.</p>
+          <img src="assets/counter-tray.jpg" width="460" height="278" alt="A tray on the deli counter, dressed with lemon wedges and dill.">
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <p class="when">With 24 hours' notice</p>
+      <div class="items">
+        <div class="item">
+          <h3>Whole cakes</h3>
+          <p>For a party or an occasion, from our <a href="https://groveparkdeli.com/Cake%20and%20Dessert%20Menu%20%201-5.pdf">cake and dessert menu</a>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <p class="when">Every June</p>
+      <div class="items">
+        <div class="item">
+          <h3>Christmas puddings</h3>
+          <p>We are already making the puddings and the mince pie filling, so the spices have months to infuse in brandy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="shots">
+    <img src="assets/frittata.jpg" width="460" height="278" alt="A green vegetable frittata on the counter with a slice taken out.">
+    <img src="assets/roast-beef.jpg" width="460" height="278" alt="Rare roast beef sliced on a platter with cherry tomatoes and salad leaves.">
+    <img src="assets/pavlova.jpg" width="460" height="278" alt="A pavlova piled with strawberries, raspberries and blueberries.">
+    <img src="assets/prawns.jpg" width="446" height="278" alt="Spiced prawn skewers on salad leaves with lime wedges.">
+    <img src="assets/quiches.jpg" width="430" height="278" alt="Rows of small baked quiches.">
+    <img src="assets/roast-vegetables.jpg" width="460" height="278" alt="Roast peppers, aubergine and tomatoes with a herb topping.">
+    <img src="assets/chocolate-raspberry-cake.jpg" width="460" height="278" alt="A chocolate cake topped with fresh raspberries.">
+    <img src="assets/salad.jpg" width="460" height="278" alt="A shredded salad with cashews and mint.">
+    <p>All made in our kitchen at 22 Fauconberg Road.</p>
+  </div>
+</section>
+
+<section class="catering" id="catering">
+  <div class="wrap">
+    <div class="cat">
+      <div class="say">
+        <h2>Catering, from a few canapés to a wedding.</h2>
+        <p>All our catering is prepared here in our professional kitchen. Our chefs cook for small lunch and dinner parties, corporate events and weddings, and we are happy to provide just one part of your party: the canapés, or perhaps only the desserts.</p>
+        <p>If you are set on a lamb tagine, or you are just a fish pie kind of person, give us a little notice and we can make it for you. We can also arrange friendly and efficient staff, so nobody has to top up glasses, tidy the buffet table or take coats.</p>
+        <p class="try">You can try before you buy, right here at the Deli.</p>
+      </div>
+      <div class="menus">
+        <h3>Private</h3>
+        <p>Canapés, finger food and platters, dinner party menus, hot and cold mains, salads, cakes and desserts.</p>
+        <div class="second">
+          <h3>Corporate</h3>
+          <p>Breakfast, lunch buffets, sandwiches and finger food, on-the-go lunch boxes and VIP dining for the office.</p>
+        </div>
+        <p class="go"><a class="btn" href="https://groveparkdeli.com/deli_menus.shtml">See all the menus</a></p>
+      </div>
+    </div>
+    <div class="ask">
+      <div>
+        <h3>Catering enquiries</h3>
+        <p>Email <a href="mailto:info@groveparkdeli.com">info@groveparkdeli.com</a> or call our Catering Manager, Sue Gay, on <a href="tel:07730037367">07730 037 367</a>.</p>
+      </div>
+      <div>
+        <h3>Picnics</h3>
+        <p>Chiswick Park, Kew, Marble Hill, Hampton Court, Richmond Park or by the river. Choose from the picnic menus or create your own, and pick everything up in one stop.</p>
+      </div>
+      <div>
+        <h3>Gifts and hampers</h3>
+        <p>Available all year round. Pick what you like from the shelves and we will make the hamper up for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="buy" id="suppliers">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Who we buy from.</h2>
+      <p>We take extra care to source the very best, natural and organic where we can. We are proud to work with these suppliers.</p>
+    </div>
+    <ul class="ledger">
+      <li><b>Neal's Yard Dairy</b><span>Our cheese, mainly British, delivered direct. They also supply our Brie de Meaux.</span></li>
+      <li><b>Monmouth Coffee Company</b><span>Every coffee we make, to drink here or take away. We sell the beans too and grind them to order.</span></li>
+      <li><b>Macken Brothers</b><span>All our butcher meat, from Turnham Green, Chiswick.</span></li>
+      <li><b>Millers Bakery</b><span>Fresh bread every day except Sundays, from a small artisan bakery in West London.</span></li>
+      <li><b>Brindisa</b><span>A range of Spanish foods from the country's most respected producers.</span></li>
+      <li><b>The Fresh Olive Company</b><span>Mediterranean olives, extra virgin olive oils, char-grilled artichokes and sun dried tomatoes.</span></li>
+    </ul>
+    <div class="also">
+      <div>
+        <h3>Also on the shelves</h3>
+        <p>Vallebona, Norbiton Cheeses, Camaya Chocolates, Judes Ice Cream, Le Mesurier, Seggiano, Booja-Booja and the Fine Cheese Company.</p>
+      </div>
+      <div>
+        <h3>Found something we should stock?</h3>
+        <p>Most of what is on our shelves can't be bought in supermarkets, and we are always interested in something new. Drop us a line or pop in and see us.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>Call or drop in.</h2>
+    <div class="vgrid">
+      <div>
+        <address class="addr">22 Fauconberg Road<br>Chiswick<br>London W4 3JY</address>
+        <p class="way">We are off Sutton Court Road. Walk a couple of minutes down Fauconberg Road and you will find us in the parade.</p>
+        <ul class="reach">
+          <li><span>The Deli</span><a href="tel:02089958219">020 8995 8219</a></li>
+          <li><span>Email</span><a href="mailto:info@groveparkdeli.com">info@groveparkdeli.com</a></li>
+          <li><span>Catering</span><a href="tel:07730037367">07730 037 367</a></li>
+          <li><span>Follow</span><span><a href="https://www.facebook.com/GroveParkDeli/">Facebook</a> &nbsp;and&nbsp; <a href="https://twitter.com/groveparkdeli">Twitter</a></span></li>
+        </ul>
+        <div class="out">
+          <img src="assets/outside.jpg" width="308" height="207" alt="Tables and chairs on the pavement outside the Deli.">
+          <p>A warm welcome, fully stocked shelves and a friendly smile.</p>
+        </div>
+      </div>
+      <div>
+        <table class="hours" id="hours">
+          <caption>Open 7 days a week</caption>
+          <tbody>
+            <tr data-d="123456"><th scope="row">Monday to Saturday</th><td>7.30am to 5.00pm</td></tr>
+            <tr data-d="0"><th scope="row">Sunday</th><td>8.00am to 4.00pm</td></tr>
+          </tbody>
+        </table>
+        <div class="roo">
+          <h3>Delivered by Deliveroo</h3>
+          <p><a href="https://deliveroo.co.uk/backlinks/132070">Take-out from the kitchen</a></p>
+          <p><a href="https://deliveroo.co.uk/menu/london/chiswick/grove-park-deli-shop">Shelf and shop items</a></p>
+          <p>Both involve a charge.</p>
+        </div>
+      </div>
+    </div>
+    <p class="allergy"><strong>Food allergies and intolerances.</strong> Before ordering please speak to our staff about your requirements. Because our kitchen is not an allergen controlled environment it is possible all food may contain traces of allergens.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <p>Grove Park Deli Limited. Company number: 05401980. Registered address 22 Fauconberg Road, London, W4 3JY.</p>
+      <p><a href="https://groveparkdeli.com/policies.shtml">Policies and cookies</a></p>
+    </div>
+    <p class="concept">Concept homepage prepared for Grove Park Deli Limited by Opera Solutions. This is not the live website.</p>
+  </div>
+</footer>
+
+<script>
+(function(){var d=String(new Date().getDay());document.querySelectorAll('#hours tr').forEach(function(r){if((r.getAttribute('data-d')||'').indexOf(d)>-1)r.className='now';});})();
+</script>
+</body>
+</html>
