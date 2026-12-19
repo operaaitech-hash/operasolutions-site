@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Easyway Systems &amp; Support | IT &amp; Computer Support for Surrey &amp; SW London</title>
+<meta property="og:type" content="website"><meta property="og:url" content="https://operasolutions.tech/for/easyway/"><meta property="og:title" content="Easyway Systems &amp; Support | IT &amp; Computer Support for Surrey &amp; SW London"><meta property="og:description" content="A new homepage for Easyway Systems &amp; Support | IT &amp; Computer Support for Surrey &amp; SW London."><meta property="og:image" content="https://operasolutions.tech/for/easyway/share-card.jpg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="945"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://operasolutions.tech/for/easyway/share-card.jpg">
+<meta name="description" content="IT and computer support for Surrey, Hampshire, SW London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0c2140;
+  --navy-2:#16315a;
+  --ink:#16202e;
+  --muted:#4d5a6b;
+  --orange:#f47a1f;
+  --paper:#f5f2ec;
+  --white:#ffffff;
+  --rule:#d9d3c7;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--head);color:var(--navy);margin:0;line-height:1.05;letter-spacing:-0.02em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:var(--white);padding:12px 16px;z-index:20}
+
+/* header */
+.top{background:var(--white);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:10}
+.top .wrap{display:flex;align-items:center;gap:32px;min-height:76px}
+.top .logo img{width:156px}
+.top nav{margin-left:auto}
+.top nav ul{display:flex;gap:30px}
+.top nav a{text-decoration:none;font-weight:500;font-size:16px;color:var(--navy);padding:12px 0;display:block}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:6px}
+.call{display:inline-flex;align-items:center;background:var(--orange);color:var(--navy);font-weight:600;text-decoration:none;padding:0 22px;min-height:48px;border-radius:4px;white-space:nowrap}
+.call:hover{background:#ff8d38}
+
+/* hero */
+.hero{padding:96px 0 0}
+.hero h1{font-size:clamp(46px,8.3vw,124px);font-weight:700}
+.hero h1 span{color:var(--orange)}
+.hero-row{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:end;margin-top:44px}
+.hero-row .lede{font-size:22px;line-height:1.5;color:var(--ink);max-width:34em}
+.hero-act{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.call.big{font-size:22px;min-height:64px;padding:0 30px}
+.hero-act p{color:var(--muted);font-size:17px}
+
+/* three routes, drawn from the logo mark */
+.routes{margin-top:88px;padding-bottom:88px}
+.routes ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);position:relative}
+.routes ol::before{content:"";position:absolute;left:11px;right:calc(33.333% - 11px);top:10px;height:3px;background:var(--orange)}
+.routes li{position:relative;padding:48px 40px 0 0}
+.routes li::before{content:"";position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;background:var(--orange)}
+.routes h2{font-size:26px;font-weight:700;letter-spacing:-0.01em}
+.routes p{margin-top:10px;color:var(--muted);max-width:26em}
+.routes a{color:var(--navy);font-weight:600;text-underline-offset:4px;text-decoration-color:var(--orange);text-decoration-thickness:2px}
+
+/* sections */
+section{scroll-margin-top:80px}
+.band{padding:104px 0}
+.band h2.big{font-size:clamp(36px,4.6vw,64px);font-weight:700}
+.intro{font-size:21px;line-height:1.5;margin-top:22px;max-width:30em;color:var(--ink)}
+
+/* business */
+.business{background:var(--white);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.business .grid{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.business .lead{position:sticky;top:120px}
+.svc{border-top:3px solid var(--navy)}
+.svc li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.svc h3{font-size:23px;font-weight:700;letter-spacing:-0.01em;line-height:1.2}
+.svc p{color:var(--muted)}
+.note{margin-top:28px;font-size:17px;color:var(--muted)}
+.note a{color:var(--navy);font-weight:600;text-underline-offset:4px;text-decoration-color:var(--orange);text-decoration-thickness:2px}
+
+/* home */
+.home .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px}
+.home .lead{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:end}
+.home .intro{margin-top:0}
+.home article{border-top:1px solid var(--navy);padding-top:22px}
+.home h3{font-size:26px;font-weight:700}
+.home article p{margin-top:12px;color:var(--muted);max-width:32em}
+
+/* workshop */
+.workshop{background:var(--navy);color:#e6ebf2}
+.workshop h2,.workshop h3{color:var(--white)}
+.workshop .intro{color:#d5dde8}
+.q{margin-top:72px;display:grid;grid-template-columns:repeat(12,1fr);gap:56px 48px}
+.q article{grid-column:span 6;border-top:1px solid #3a557e;padding-top:24px}
+.q article.wide{grid-column:span 7}
+.q article.narrow{grid-column:span 5}
+.q article.full{grid-column:1 / -1;display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:baseline}
+.q article.full p{margin-top:0}
+.q h3{font-size:30px;font-weight:700;line-height:1.12}
+.q h3 em{font-style:normal;color:var(--orange)}
+.q p{margin-top:14px;color:#cdd6e2;max-width:34em}
+.q ul{margin-top:16px;display:grid;gap:8px}
+.q li{padding-left:22px;position:relative;color:#e6ebf2}
+.q li::before{content:"";position:absolute;left:0;top:0.72em;width:10px;height:2px;background:var(--orange)}
+
+/* about */
+.about .grid{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:start}
+.about blockquote,.about .say{font-family:var(--head);font-size:clamp(28px,3.2vw,44px);line-height:1.18;color:var(--navy);font-weight:500;letter-spacing:-0.015em;margin:0}
+.about .rest p{color:var(--muted)}
+.about .rest p + p{margin-top:18px}
+.about .rest h2{font-size:22px;font-weight:700;margin-bottom:16px;letter-spacing:-0.01em}
+
+/* areas */
+.areas{background:var(--white);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:80px 0}
+.areas .grid{display:grid;grid-template-columns:5fr 7fr;gap:72px}
+.areas h2{font-size:clamp(30px,3.2vw,44px);font-weight:700}
+.areas .counties{margin-top:18px;color:var(--muted)}
+.areas .towns{font-size:20px;line-height:1.75;color:var(--navy);font-weight:500}
+
+/* contact */
+.contact .grid{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:start}
+.tel-xl{display:inline-block;font-family:var(--head);font-weight:700;font-size:clamp(44px,7vw,104px);line-height:1;letter-spacing:-0.03em;color:var(--navy);text-decoration:none;margin-top:28px;border-bottom:6px solid var(--orange);padding-bottom:10px}
+.tel-xl:hover{color:var(--navy-2)}
+.contact .sub{margin-top:26px;color:var(--muted);max-width:30em}
+.contact address{font-style:normal;font-size:20px;line-height:1.55;color:var(--navy)}
+.contact h3{font-size:22px;font-weight:700;margin-bottom:12px;letter-spacing:-0.01em}
+.contact .block + .block{margin-top:40px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:2px solid var(--navy);border-radius:4px;color:var(--navy);font-weight:600;text-decoration:none;margin-top:6px}
+.btn:hover{background:var(--navy);color:var(--white)}
+.contact .block p{color:var(--muted);margin-bottom:12px}
+
+/* footer */
+footer{background:var(--navy);color:#cdd6e2;padding:56px 0 32px;font-size:16px}
+footer .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px}
+footer .name{font-family:var(--head);font-weight:700;font-size:26px;color:var(--white);letter-spacing:-0.01em}
+footer .co{margin-top:6px}
+footer a{color:var(--white);text-underline-offset:4px}
+footer li a{display:inline-block;padding:7px 0}
+footer .concept{margin-top:48px;padding-top:20px;border-top:1px solid #2c466f;font-size:13px;color:#9fb0c6}
+
+/* mobile */
+.menu-btn{display:none}
+@media (max-width:980px){
+  body{font-size:17px}
+  .wrap{padding:0 22px}
+  .top .wrap{min-height:64px;gap:12px}
+  .top .logo img{width:128px}
+  .top nav{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--rule);display:none;margin:0}
+  .top nav.open{display:block}
+  .top nav ul{flex-direction:column;gap:0;padding:8px 22px 16px}
+  .top nav a{padding:14px 0;font-size:18px;border-bottom:1px solid var(--rule)}
+  .top .call{margin-left:auto;padding:0 14px;font-size:16px;min-height:44px}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;background:none;border:2px solid var(--navy);border-radius:4px;color:var(--navy);font:600 16px var(--body)}
+  .hero{padding:52px 0 0}
+  .hero-row{grid-template-columns:1fr;gap:30px;margin-top:26px}
+  .hero-row .lede{font-size:19px}
+  .call.big{width:100%;justify-content:center;font-size:21px}
+  .routes{margin-top:56px;padding-bottom:64px}
+  .routes ol{grid-template-columns:1fr}
+  .routes ol::before{display:none}
+  .routes li:not(:last-child)::after{content:"";position:absolute;left:10px;top:11px;width:3px;height:100%;background:var(--orange)}
+  .routes li{padding:0 0 34px 46px}
+  .routes li:last-child{padding-bottom:0}
+  .routes h2{font-size:23px}
+  .band{padding:68px 0}
+  .intro{font-size:19px}
+  .business .grid,.about .grid,.areas .grid,.contact .grid{grid-template-columns:1fr;gap:40px}
+  .business .lead{position:static}
+  .svc li{grid-template-columns:1fr;gap:8px;padding:22px 0}
+  .home .grid{grid-template-columns:1fr;gap:36px}
+  .home .lead{grid-template-columns:1fr;gap:20px}
+  .q{margin-top:44px;grid-template-columns:1fr;gap:40px}
+  .q article,.q article.wide,.q article.narrow,.q article.full{grid-column:auto}
+  .q article.full{display:block}
+  .q article.full p{margin-top:14px}
+  .q h3{font-size:26px}
+  .areas{padding:60px 0}
+  .areas .towns{font-size:18px}
+  footer .grid{grid-template-columns:1fr;gap:32px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Easyway, back to top"><img src="assets/logo.png" alt="Easyway" width="245" height="60"></a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#business">Business IT support</a></li>
+        <li><a href="#home">Home users</a></li>
+        <li><a href="#repairs">PC &amp; Mac repairs</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="call" href="tel:01932989484">01932 989484</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <h1>IT support,<br>the easy way<span>.</span></h1>
+    <div class="hero-row">
+      <p class="lede">Managed IT, networks, cloud email and PC and Mac repairs for businesses and home users across Surrey, Hampshire and SW London, from our office on Church Street in Weybridge.</p>
+      <div class="hero-act">
+        <a class="call big" href="tel:01932989484">Call 01932 989484</a>
+        <p>Get in touch to talk it through.</p>
+      </div>
+    </div>
+
+    <div class="routes">
+      <ol>
+        <li>
+          <h2>Remotely</h2>
+          <p>Help desk support by remote connection and telephone, for Windows and MacOS. <a href="https://www.easyway-it.com/remote.html">Remote support downloads</a></p>
+        </li>
+        <li>
+          <h2>At your home</h2>
+          <p>Home visits on a pre-arranged appointment basis, in Weybridge and the surrounding areas.</p>
+        </li>
+        <li>
+          <h2>In our workshop</h2>
+          <p>A dedicated workshop with skilled engineers for hardware and software repairs.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band business" id="business">
+  <div class="wrap grid">
+    <div class="lead">
+      <h2 class="big">For your business</h2>
+      <p class="intro">Easyway provide a range of IT support to suit your business, and will proactively and efficiently manage all of your business IT requirements.</p>
+      <p class="note">Please <a href="#contact">contact us</a> for our full range of packages.</p>
+    </div>
+    <ul class="svc">
+      <li>
+        <h3>Managed IT services</h3>
+        <p>Bespoke IT management. We look after all of your business IT, proactively.</p>
+      </li>
+      <li>
+        <h3>Server &amp; network support</h3>
+        <p>Network infrastructure and server monitoring systems. We design and implement networks using the latest server hardware and virtualisation technologies.</p>
+      </li>
+      <li>
+        <h3>Backup &amp; disaster recovery</h3>
+        <p>Secure backup and disaster recovery to protect your valuable data.</p>
+      </li>
+      <li>
+        <h3>Remote support</h3>
+        <p>As part of your support package, professional help desk support for a range of end user software on Windows and MacOS.</p>
+      </li>
+      <li>
+        <h3>Email &amp; cloud</h3>
+        <p>Specialists in developing and managing cloud-based email and data storage for SMEs.</p>
+      </li>
+      <li>
+        <h3>Security &amp; virus protection</h3>
+        <p>Business security and anti-virus.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="band home" id="home">
+  <div class="wrap grid">
+    <div class="lead">
+      <h2 class="big">For you, at home</h2>
+      <p class="intro">IT support and on-site assistance for individuals in Weybridge and the surrounding areas.</p>
+    </div>
+    <article>
+      <h3>IT support</h3>
+      <p>Looking for regular IT assistance? Our support packages offer remote and telephone support on a monthly or ad-hoc basis.</p>
+    </article>
+    <article>
+      <h3>WiFi &amp; network improvements</h3>
+      <p>We supply and install wireless systems, from basic boosters through to multi access-point, controller-based systems, to improve the WiFi range and performance in your home.</p>
+    </article>
+    <article>
+      <h3>Home visits</h3>
+      <p>A range of services in your home on a pre-arranged appointment basis. Please contact us for further information.</p>
+    </article>
+    <article>
+      <h3>New hardware set-up</h3>
+      <p>Help installing new devices such as printers, computers and routers.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band workshop" id="repairs">
+  <div class="wrap">
+    <h2 class="big">PC &amp; Mac repairs</h2>
+    <p class="intro">Hardware and software repairs on Windows and MacOS machines, laptops and desktops, in our own workshop.</p>
+
+    <div class="q">
+      <article class="wide">
+        <h3>Computer <em>running slow?</em></h3>
+        <p>We can perform a health check and system clean-up to restore your machine to its former glory. We also provide full backup and rebuilds, and upgrades to improve performance:</p>
+        <ul>
+          <li>RAM memory upgrades</li>
+          <li>SSD (solid state drive) upgrades</li>
+          <li>Windows and MacOS software upgrades</li>
+          <li>Bespoke computer builds</li>
+        </ul>
+      </article>
+      <article class="narrow">
+        <h3>Lost all your data, or computer <em>not booting?</em></h3>
+        <p>We have a range of specialised software tools and techniques to recover your data from damaged or failing hard drives and water damaged machines.</p>
+      </article>
+      <article class="narrow">
+        <h3>Viruses <em>and spyware</em></h3>
+        <p>Our workshop engineers are experienced in the detection and removal of all types of viruses and spyware.</p>
+      </article>
+      <article class="wide">
+        <h3>Something <em>broken</em></h3>
+        <p>Repairs to laptops and desktops, including but not limited to:</p>
+        <ul>
+          <li>Hard drive replacements</li>
+          <li>LCD screen replacements</li>
+          <li>Laptop keyboard repairs</li>
+          <li>Power supply and motherboard replacements</li>
+        </ul>
+      </article>
+      <article class="full">
+        <h3>Moving to <em>a new computer</em></h3>
+        <p>We transfer your personal data and settings from your old machine to your new one.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap grid">
+    <p class="say">The Easyway team have a long standing working relationship and over 30 years combined experience in IT support and computer servicing.</p>
+    <div class="rest">
+      <h2>About us</h2>
+      <p>Easyway is extremely proud of its local reputation. We provide a friendly and personal service to the local community and surrounding areas, for individual home users and SMEs alike.</p>
+      <p>We aim to be more than just technically proficient and knowledgeable. We aim to provide professional, accountable IT services, and to complete projects to the highest standards and within agreed deadlines.</p>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap grid">
+    <div>
+      <h2>Where we work</h2>
+      <p class="counties">Serving Surrey, Hampshire, East Sussex, West Sussex, Berkshire and SW London.</p>
+    </div>
+    <p class="towns">Addlestone, Weybridge, Chertsey, Esher, Kingston-Upon-Thames, Walton-on-Thames, Woking, Guildford, Surbiton, Thames Ditton, Molesey, Cobham, Chobham, Chessington, London, Hersham, Staines, Sunbury-on-Thames, Shepperton, New Haw, Camberley, Farnborough</p>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2 class="big">Contact Easyway</h2>
+      <a class="tel-xl" href="tel:01932989484">01932 989484</a>
+      <p class="sub">Tell us what is going wrong, or what you would like looked after, and we will take it from there.</p>
+    </div>
+    <div>
+      <div class="block">
+        <h3>Weybridge office</h3>
+        <address>51 Church Street<br>Weybridge<br>Surrey<br>KT13 8DJ</address>
+      </div>
+      <div class="block">
+        <h3>Prefer to write?</h3>
+        <p>Send us a message through the contact form.</p>
+        <a class="btn" href="https://www.easyway-it.com/contact.html">Open the contact form</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="name">Easyway Systems &amp; Support</p>
+        <p class="co">Attis Technology Limited</p>
+      </div>
+      <address style="font-style:normal">51 Church Street<br>Weybridge<br>Surrey<br>KT13 8DJ<br>Tel: <a href="tel:01932989484">01932 989484</a></address>
+      <ul>
+        <li><a href="#business">Business IT support</a></li>
+        <li><a href="#home">Home users</a></li>
+        <li><a href="#repairs">PC &amp; Mac repairs</a></li>
+        <li><a href="https://www.easyway-it.com/remote.html">Remote support downloads</a></li>
+      </ul>
+    </div>
+    <p class="concept">Concept homepage prepared for Easyway Systems &amp; Support by Opera Solutions. This is not the live website.</p>
+  </div>
+</footer>
+
+<script>
+(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+</script>
+</body>
+</html>
