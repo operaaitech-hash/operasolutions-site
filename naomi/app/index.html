@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naomi Bridal Boutique</title>
+<meta name="description" content="Book your bridal appointment, shortlist gowns and follow your dress all the way to the big day.">
+<meta property="og:title" content="Naomi Bridal Boutique">
+<meta property="og:description" content="Book your appointment, shortlist gowns and follow your dress to the big day.">
+<meta property="og:image" content="../img/og.jpg">
+<meta name="theme-color" content="#FBF7F3">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="stylesheet" href="../shared/brand.css">
+<style>
+body{min-height:100vh}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center;gap:56px;padding:32px 16px;
+  background:radial-gradient(1200px 600px at 20% 10%, #fff 0%, transparent 60%), linear-gradient(160deg,#F7ECE5 0%,#FBF7F3 55%,#F2E4DA 100%)}
+.side{max-width:300px}
+.side img{width:260px;mix-blend-mode:multiply}
+.side p{color:var(--muted);line-height:1.6;font-size:15px;margin:18px 0 0}
+.side .hint{font-size:13px;margin-top:22px;color:var(--gold)}
+.side button{background:none;border:0;padding:0;color:var(--muted);text-decoration:underline;font-size:12px;margin-top:14px}
+.phone{position:relative;width:390px;height:844px;border-radius:48px;background:var(--cream);overflow:hidden;
+  box-shadow:0 0 0 10px #1f1b19, 0 0 0 11px #3a3330, 0 40px 80px rgba(60,35,20,.28)}
+@media (max-width:760px){
+  .stage{padding:0;display:block;background:var(--cream)}
+  .side{display:none}
+  .phone{width:100%;height:100vh;height:100dvh;border-radius:0;box-shadow:none}
+}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding-bottom:24px}
+.scroll::-webkit-scrollbar{display:none}
+.statusbar{height:calc(env(safe-area-inset-top,0px) + 44px);flex:none}
+@media (max-width:760px){.statusbar{height:calc(env(safe-area-inset-top,0px) + 12px)}}
+.top{display:flex;align-items:center;justify-content:space-between;padding:6px 22px 10px}
+.top .logo{height:34px;mix-blend-mode:multiply}
+.top .back{background:none;border:0;font-size:14px;color:var(--muted);padding:6px 0;display:flex;align-items:center;gap:6px}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-family:var(--serif);color:var(--gold);font-size:16px;border:1px solid var(--line)}
+h1{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.15;margin:0}
+h1 em{color:var(--gold)}
+h2{font-family:var(--serif);font-weight:400;font-size:21px;margin:0}
+.pad{padding:0 22px}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.muted{color:var(--muted)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:16px 20px;font-size:15px;font-weight:500;letter-spacing:.02em;background:var(--ink);color:#fff}
+.btn.gold{background:var(--gold)}
+.btn.ghost{background:transparent;border:1px solid var(--sand);color:var(--ink)}
+.btn:disabled{opacity:.35}
+.chip{border:1px solid var(--sand);background:var(--paper);border-radius:999px;padding:9px 15px;font-size:13px;white-space:nowrap}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 22px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.wrapchips{display:flex;flex-wrap:wrap;gap:8px}
+.tabs{flex:none;display:flex;justify-content:space-around;border-top:1px solid var(--line);background:rgba(255,253,251,.96);backdrop-filter:blur(10px);padding:8px 6px calc(env(safe-area-inset-bottom,0px) + 18px)}
+.tabs button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10.5px;color:var(--muted);padding:4px 8px;letter-spacing:.02em}
+.tabs button svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.5}
+.tabs button.on{color:var(--gold)}
+.tabs .dot{position:relative}
+.tabs .dot:after{content:'';position:absolute;top:-1px;right:-3px;width:8px;height:8px;border-radius:50%;background:var(--gold);border:2px solid #fff}
+/* home */
+.hero{margin:6px 22px 0;border-radius:26px;overflow:hidden;position:relative;height:300px}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(30,18,12,.62) 100%)}
+.hero .txt{position:absolute;left:20px;right:20px;bottom:18px;color:#fff}
+.hero .count{font-family:var(--serif);font-size:44px;line-height:1}
+.hero .lab{font-size:13px;opacity:.9;margin-top:4px;letter-spacing:.04em}
+.row{display:flex;gap:12px}
+.next{display:flex;gap:14px;align-items:center}
+.next .cal{width:56px;flex:none;text-align:center;border-radius:16px;background:var(--blush);padding:8px 0}
+.next .cal b{display:block;font-family:var(--serif);font-size:24px;font-weight:400;color:var(--ink)}
+.next .cal span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qa button{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px;text-align:left;display:flex;flex-direction:column;gap:10px;min-height:104px}
+.qa svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.qa b{font-weight:500;font-size:14px}
+.qa small{color:var(--muted);font-size:12px;line-height:1.35}
+.strip{display:flex;gap:10px;overflow-x:auto;padding:0 22px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{width:108px;height:150px;object-fit:cover;border-radius:16px;flex:none}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin:26px 22px 12px}
+.sec a{font-size:13px;color:var(--gold);cursor:pointer}
+.quote{font-family:var(--serif);font-style:italic;font-size:17px;line-height:1.5}
+/* booking */
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 22px 6px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:none;width:58px;border:1px solid var(--line);background:var(--paper);border-radius:18px;padding:10px 0;text-align:center}
+.day small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.day b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;margin:2px 0}
+.day i{display:block;font-style:normal;font-size:10px;color:var(--gold);height:13px}
+.day.closed{opacity:.38}
+.day.full i{color:var(--muted)}
+.day.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.day.on small,.day.on i{color:#E8D6C2}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.slot{border:1px solid var(--sand);background:var(--paper);border-radius:16px;padding:14px;text-align:left}
+.slot b{display:block;font-weight:500;font-size:16px}
+.slot small{color:var(--muted);font-size:12px}
+.slot.taken{opacity:.4;text-decoration:line-through}
+.slot.on{border-color:var(--gold);background:#FBF1E6;box-shadow:inset 0 0 0 1px var(--gold)}
+.stepper{display:flex;align-items:center;gap:16px}
+.stepper button{width:38px;height:38px;border-radius:50%;border:1px solid var(--sand);background:var(--paper);font-size:18px}
+.stepper b{font-family:var(--serif);font-size:24px;font-weight:400;min-width:20px;text-align:center}
+.note{font-size:13px;color:var(--muted);line-height:1.5}
+.feeline{display:flex;justify-content:space-between;font-size:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.feeline:last-child{border:0}
+.sils{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sil{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper);padding:0;text-align:center;font-size:11.5px}
+.sil img{width:100%;height:92px;object-fit:cover;object-position:center 30%}
+.sil span{display:block;padding:7px 0}
+.sil.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.sil.on span{color:var(--gold);font-weight:500}
+.progress{display:flex;gap:6px;padding:0 22px;margin:4px 0 18px}
+.progress i{flex:1;height:3px;border-radius:3px;background:var(--line)}
+.progress i.on{background:var(--gold)}
+.input{width:100%;border:1px solid var(--sand);background:var(--paper);border-radius:14px;padding:14px;font:inherit;font-size:15px;color:var(--ink)}
+.done-ring{width:84px;height:84px;border-radius:50%;margin:10px auto 0;display:grid;place-items:center;background:#FBF1E6;border:1px solid var(--sand)}
+.done-ring svg{width:38px;height:38px;stroke:var(--gold);fill:none;stroke-width:1.6}
+/* gowns */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 22px}
+.gown{position:relative;text-align:left;background:none;border:0;padding:0}
+.gown img{width:100%;height:230px;object-fit:cover;object-position:center 18%;border-radius:18px;background:var(--blush)}
+.gown .nm{font-size:12.5px;margin-top:8px;line-height:1.3}
+.gown .pr{font-size:11.5px;color:var(--muted);margin-top:2px}
+.heart{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,253,251,.92);border:0;display:grid;place-items:center}
+.heart svg{width:17px;height:17px;stroke:var(--gold);fill:none;stroke-width:1.7}
+.heart.on svg{fill:var(--gold)}
+.tag{position:absolute;left:10px;top:10px;background:rgba(43,37,34,.82);color:#fff;font-size:10.5px;padding:5px 9px;border-radius:999px;letter-spacing:.03em}
+.tag.ok{background:rgba(94,139,110,.92)}
+.seg{display:flex;background:var(--blush);border-radius:999px;padding:4px;margin:0 22px 14px}
+.seg button{flex:1;border:0;background:none;border-radius:999px;padding:10px;font-size:13.5px;color:var(--muted)}
+.seg button.on{background:var(--paper);color:var(--ink);box-shadow:0 1px 4px rgba(60,35,20,.08)}
+/* sheet */
+.sheet{position:absolute;inset:0;background:rgba(30,20,15,.35);display:flex;align-items:flex-end;z-index:20;animation:fade .2s}
+.sheet .in{background:var(--cream);width:100%;max-height:92%;overflow-y:auto;border-radius:28px 28px 0 0;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 22px);animation:up .26s ease}
+.sheet .in::-webkit-scrollbar{display:none}
+.sheet .big{width:100%;height:420px;object-fit:cover;object-position:center 15%}
+@keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+/* journey */
+.tl{position:relative;padding-left:26px}
+.tl:before{content:'';position:absolute;left:8px;top:6px;bottom:6px;width:1px;background:var(--sand)}
+.tl .st{position:relative;padding:0 0 18px}
+.tl .st:before{content:'';position:absolute;left:-23px;top:3px;width:11px;height:11px;border-radius:50%;background:var(--cream);border:1.5px solid var(--sand)}
+.tl .st.done:before{background:var(--gold);border-color:var(--gold)}
+.tl .st.now:before{background:var(--paper);border-color:var(--gold);box-shadow:0 0 0 4px #F4E3CF}
+.tl .st b{font-weight:500;font-size:14.5px;display:block}
+.tl .st small{font-size:12.5px;color:var(--muted)}
+.bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold-2),var(--gold));border-radius:8px}
+.kv{display:flex;justify-content:space-between;font-size:14px;margin-top:10px}
+.remind{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.remind:last-child{border:0}
+.remind .ic{width:38px;height:38px;border-radius:12px;background:var(--blush);display:grid;place-items:center;flex:none}
+.remind .ic svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.6}
+.remind b{font-weight:500;font-size:14px;display:block}
+.remind small{font-size:12px;color:var(--muted)}
+.toggle{margin-left:auto;width:44px;height:26px;border-radius:26px;background:var(--gold);position:relative;flex:none;border:0}
+.toggle:after{content:'';position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.toggle.off{background:var(--sand)}
+.toggle.off:after{right:auto;left:3px}
+/* chat */
+.msgs{display:flex;flex-direction:column;gap:8px;padding:6px 18px}
+.msg{max-width:78%;padding:11px 14px;border-radius:20px;font-size:14px;line-height:1.45}
+.msg.them{background:var(--paper);border:1px solid var(--line);border-bottom-left-radius:6px;align-self:flex-start}
+.msg.me{background:var(--ink);color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+.msg small{display:block;font-size:10.5px;opacity:.6;margin-top:4px}
+.compose{flex:none;display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line);background:var(--paper)}
+.compose input{flex:1;border:1px solid var(--sand);border-radius:999px;padding:12px 16px;font:inherit;font-size:14px;background:var(--cream)}
+.compose button{width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);display:grid;place-items:center}
+.compose svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:1.8}
+/* onboarding */
+.ob{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--cream)}
+.ob .ph{height:52%;position:relative;overflow:hidden}
+.ob .ph img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.ob .ph:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(251,247,243,0) 55%,var(--cream) 100%)}
+.ob .body{flex:1;padding:0 26px calc(env(safe-area-inset-bottom,0px) + 26px);display:flex;flex-direction:column;gap:12px;margin-top:-30px;position:relative;z-index:2}
+.ob .logo{width:190px;mix-blend-mode:multiply;margin:0 auto 4px}
+.toast{position:absolute;left:50%;bottom:110px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;padding:11px 18px;border-radius:999px;z-index:40;white-space:nowrap;animation:fade .2s}
+label.f{display:block;font-size:12px;color:var(--muted);margin:14px 0 6px;letter-spacing:.04em}
+select.input{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="side">
+    <img src="../img/logo.png" alt="Naomi Bridal Boutique">
+    <p>Your own Naomi Bridal Boutique app. Brides book their appointment, shortlist gowns before they arrive, and follow their dress all the way to the big day.</p>
+    <p class="hint">Best on your phone: open this same link there.</p>
+    <button onclick="NBB.reset();location.reload()">Start again</button>
+  </div>
+  <div class="phone" id="phone"></div>
+</div>
+
+<script src="../shared/store.js"></script>
+<script>
+(function(){
+var S = NBB.load(), phone = document.getElementById('phone');
+var view = 'home', book = null, gownsKind = null, gownsSil = 'All', sheet = null, toastT = null;
+
+var I = {
+  home:'<svg viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',
+  cal:'<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+  dress:'<svg viewBox="0 0 24 24"><path d="M9 3h6l-1 5 5 13H5l5-13z"/><path d="M10 8h4"/></svg>',
+  heart:'<svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg>',
+  ring:'<svg viewBox="0 0 24 24"><circle cx="12" cy="14.5" r="6"/><path d="m9.5 3.5 2.5 3 2.5-3"/></svg>',
+  chat:'<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+  back:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m15 5-7 7 7 7"/></svg>',
+  check:'<svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+  bell:'<svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21h4"/></svg>',
+  pound:'<svg viewBox="0 0 24 24"><path d="M16 6.5A3.5 3.5 0 0 0 9.5 8v11M7 13h7M6.5 19H17"/></svg>',
+  pin:'<svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>',
+  send:'<svg viewBox="0 0 24 24"><path d="M4 12 20 4l-6 16-2.5-6.5z"/></svg>',
+  star:'<svg viewBox="0 0 24 24"><path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z"/></svg>',
+  school:'<svg viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5z"/><path d="M7 11.5V16c2.5 2 7.5 2 10 0v-4.5"/></svg>'
+};
+function img(n){ return NBB.IMG + n + '.jpg'; }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+function save(){ NBB.save(S); }
+function isProm(){ return S.me && S.me.kind === 'prom'; }
+function toast(t){ var el=document.createElement('div'); el.className='toast'; el.textContent=t; phone.appendChild(el); clearTimeout(toastT); toastT=setTimeout(function(){el.remove();},2200); }
+
+/* ---------------- onboarding ---------------- */
+function onboarding(step, kind){
+  var h = '<div class="ob">';
+  if(!step){
+    h += '<div class="ph"><img src="'+img('b-strapless')+'" alt=""></div><div class="body">'+
+      '<img class="logo" src="../img/logo.png" alt="Naomi Bridal Boutique">'+
+      '<h1 style="text-align:center">Your dress journey<br><em>starts here</em></h1>'+
+      '<p class="muted" style="text-align:center;margin:0 0 8px;font-size:14px;line-height:1.5">Book your appointment, save the gowns you love and follow your dress all the way to the big day.</p>'+
+      '<button class="btn" data-ob="bridal">I\'m getting married</button>'+
+      '<button class="btn ghost" data-ob="prom">I\'m going to prom</button></div>';
+  } else {
+    var bridal = kind === 'bridal';
+    h += '<div class="statusbar"></div><div class="top"><button class="back" data-ob="">'+I.back+' Back</button><img class="logo" src="../img/logo.png" alt=""></div>'+
+      '<div class="scroll pad"><div class="eyebrow" style="margin-top:14px">'+(bridal?'Congratulations':'Prom 2027')+'</div>'+
+      '<h1 style="margin:8px 0 6px">'+(bridal?'Tell us a little<br><em>about you</em>':'Find the dress<br><em>nobody else will have</em>')+'</h1>'+
+      '<p class="muted" style="font-size:14px;line-height:1.5">'+(bridal?'So Naomi can have the right gowns ready before you arrive.':'We never sell the same dress to the same school. Tell us yours and we\'ll show you what\'s still available.')+'</p>'+
+      '<label class="f">Your first name</label><input class="input" id="obName" placeholder="e.g. Sophie" autocomplete="given-name">';
+    if(bridal){
+      var d = NBB.iso(NBB.addDays(NBB.today(), 420));
+      h += '<label class="f">Your wedding date</label><input class="input" id="obDate" type="date" value="'+d+'">'+
+        '<label class="f">Venue (optional)</label><input class="input" id="obVenue" placeholder="e.g. Brackenborough Hall">';
+    } else {
+      h += '<label class="f">Your school</label><select class="input" id="obSchool">'+NBB.SCHOOLS.map(function(s){return '<option>'+s+'</option>';}).join('')+'</select>'+
+        '<label class="f">Prom date</label><input class="input" id="obDate" type="date" value="2027-07-02">';
+    }
+    h += '<div style="height:22px"></div><button class="btn" data-obgo="'+kind+'">Continue</button></div>';
+  }
+  h += '</div>';
+  phone.innerHTML = h;
+}
+phone.addEventListener('click', function(e){
+  var t = e.target.closest('[data-ob]'); if(t){ var k=t.getAttribute('data-ob'); onboarding(k?1:0, k); return; }
+  var g = e.target.closest('[data-obgo]'); if(g){
+    var kind = g.getAttribute('data-obgo'), name = (document.getElementById('obName').value||'').trim() || 'Sophie';
+    S.me = { kind: kind, name: name.charAt(0).toUpperCase()+name.slice(1), date: document.getElementById('obDate').value || NBB.iso(NBB.addDays(NBB.today(),420)) };
+    if(kind==='prom') S.me.school = document.getElementById('obSchool').value;
+    else S.me.venue = (document.getElementById('obVenue').value||'').trim();
+    S.messages = [
+      { me:false, t: kind==='prom' ? 'Hi '+S.me.name+'! Welcome to Naomi Bridal Boutique. Save the dresses you love and I\'ll check none of them are going to '+S.me.school+' already. Naomi x' : 'Hi '+S.me.name+', congratulations! Welcome to Naomi Bridal Boutique. Heart any gowns you love and I\'ll have them ready for your appointment. Naomi x', at:'Just now' }
+    ];
+    save(); view='home'; render(); return;
+  }
+});
+
+/* ---------------- shell ---------------- */
+function shell(inner, opts){
+  opts = opts || {};
+  var unread = S.messages && S.messages.some(function(m){return !m.me && m.unread;});
+  var tabs = [['home','Home',I.home],['book','Book',I.cal],['gowns',isProm()?'Dresses':'Gowns',I.dress],['journey',isProm()?'My prom':'My dress',isProm()?I.star:I.ring],['chat','Naomi',I.chat]];
+  var top = opts.top !== undefined ? opts.top : '<div class="top"><img class="logo" src="../img/logo.png" alt="Naomi Bridal Boutique"><div class="avatar">'+esc(S.me.name.charAt(0))+'</div></div>';
+  return '<div class="screen"><div class="statusbar"></div>'+top+'<div class="scroll" id="sc">'+inner+'</div>'+(opts.compose||'')+
+    '<nav class="tabs">'+tabs.map(function(t){return '<button data-tab="'+t[0]+'" class="'+(view===t[0]?'on':'')+'"><span class="'+(t[0]==='chat'&&unread?'dot':'')+'">'+t[2]+'</span>'+t[1]+'</button>';}).join('')+'</nav></div>';
+}
+
+/* ---------------- home ---------------- */
+function home(){
+  var me = S.me, days = Math.max(0, NBB.daysBetween(NBB.today(), me.date));
+  var h = '<div class="hero"><img src="'+img(isProm()?'p-royal-fitted':'b-lace-aline')+'" alt=""><div class="veil"></div><div class="txt">'+
+    '<div class="eyebrow" style="color:#F2DFC7">Hi '+esc(me.name)+'</div><div class="count">'+days+' days</div><div class="lab">until '+(isProm()?'prom at '+esc(me.school):'your wedding, '+NBB.nice(me.date,{year:true}))+'</div></div></div>';
+  h += '<div class="pad" style="margin-top:16px">';
+  if(S.myAppt){
+    var a = S.myAppt, d = NBB.parse(a.date);
+    h += '<div class="card next"><div class="cal"><span>'+NBB.MONTHS[d.getMonth()].slice(0,3)+'</span><b>'+d.getDate()+'</b></div><div style="flex:1"><div class="eyebrow">Your appointment</div>'+
+      '<div style="font-size:15px;margin-top:4px">'+NBB.DAYS[d.getDay()]+' at '+a.time+'</div><div class="muted" style="font-size:12.5px;margin-top:2px">1 hour 30 · you + '+a.guests+' guest'+(a.guests>1?'s':'')+' · '+S.shortlist.length+' gown'+(S.shortlist.length===1?'':'s')+' ready to try</div></div></div>';
+  } else {
+    h += '<div class="card" style="background:#FBF1E6;border-color:#EBD7BF"><div class="eyebrow">Next step</div><h2 style="margin:6px 0 6px">Book your appointment</h2>'+
+      '<p class="note" style="margin:0 0 14px">An hour and a half with the gowns, just you and your favourite people. We book up two to three weeks ahead.</p><button class="btn" data-go="book">See available dates</button></div>';
+  }
+  h += '</div><div class="pad" style="margin-top:12px"><div class="qa">'+
+    '<button data-go="gowns">'+I.heart+'<b>'+(S.shortlist.length? S.shortlist.length+' saved':'Shortlist '+(isProm()?'dresses':'gowns'))+'</b><small>'+(isProm()?'We check your school for every one':'Naomi pulls them before you arrive')+'</small></button>'+
+    '<button data-go="journey">'+(isProm()?I.school:I.ring)+'<b>'+(isProm()?'Your school':'Your dress')+'</b><small>'+(isProm()?esc(S.me.school):(S.myDress?'Track it to the big day':'Orders, fittings, payments'))+'</small></button>'+
+    '</div></div>';
+  h += '<div class="sec"><h2>'+(isProm()?'Prom 2027':'The collections')+'</h2><a data-go="gowns">See all</a></div><div class="strip">'+
+    NBB.DRESSES.filter(function(d){return d.kind===(isProm()?'prom':'bridal');}).map(function(d){return '<img src="'+img(d.img)+'" alt="'+esc(d.name)+'" data-dress="'+d.id+'">';}).join('')+'</div>';
+  if(!isProm()){
+    h += '<div class="pad" style="margin-top:12px"><p class="note" style="margin:0">Stella York, Eva Lendel and Bianco Evento, in sample sizes UK 10 to UK 32. Interest-free payment plans on every gown.</p></div>';
+  } else {
+    h += '<div class="pad" style="margin-top:14px"><div class="card"><div class="eyebrow">Our prom promise</div><p class="quote" style="margin:8px 0 0">We never sell the same dress to the same school.</p><p class="note" style="margin:8px 0 0">Every dress you save is checked against '+esc(S.me.school)+' straight away.</p></div></div>';
+  }
+  h += '<div class="pad" style="margin-top:18px"><div class="card"><div class="eyebrow">From our brides</div><p class="quote" style="margin:10px 0 8px">From the moment I walked in, I felt so at ease. Naomi really listened and helped me find the one.</p>'+
+    '<div class="muted" style="font-size:12px">Verified review</div></div></div>';
+  h += '<div class="pad" style="margin-top:18px"><div class="card" style="display:flex;gap:12px;align-items:flex-start"><div class="remind" style="padding:0;border:0"><div class="ic">'+I.pin+'</div></div><div><b style="font-weight:500;font-size:14px">The Old Post Office, Yarra Road</b><div class="note" style="margin-top:2px">Cleethorpes DN35 8LS. Paid parking right across from the shop.<br>Tue, Wed, Sat, Sun 10am to 5pm · Thu 5pm to 7pm</div></div></div></div>';
+  return shell(h);
+}
+
+/* ---------------- booking ---------------- */
+function bookView(){
+  if(!book) book = { step:0, date:null, time:null, guests:1, sil:[], budget:null, notes:'' };
+  var steps = 3, h = '<div class="progress">'+[0,1,2].map(function(i){return '<i class="'+(i<=book.step?'on':'')+'"></i>';}).join('')+'</div>';
+  var top = '<div class="top">'+(book.step>0&&book.step<3?'<button class="back" data-bk="back">'+I.back+' Back</button>':'<img class="logo" src="../img/logo.png" alt="">')+'<div class="avatar">'+esc(S.me.name.charAt(0))+'</div></div>';
+  if(book.step===0){
+    h += '<div class="pad"><div class="eyebrow">Step 1 of 3</div><h1 style="margin:6px 0 4px">Choose your <em>day</em></h1><p class="note" style="margin:0 0 14px">Your appointment is an hour and a half with Naomi and the gowns. Closed Mondays and Fridays.</p></div>';
+    h += '<div class="days">';
+    for(var i=1;i<29;i++){
+      var d = NBB.addDays(NBB.today(), i), slots = NBB.slotsFor(d), free = slots.filter(function(s){return !NBB.taken(S, NBB.iso(d), s);}).length, id = NBB.iso(d);
+      var cls = 'day'+(slots.length?'':' closed')+(slots.length&&!free?' full':'')+(book.date===id?' on':'');
+      h += '<button class="'+cls+'" '+(slots.length&&free?'data-day="'+id+'"':'disabled')+'><small>'+NBB.DAYS[d.getDay()].slice(0,3)+'</small><b>'+d.getDate()+'</b><i>'+(!slots.length?'Closed':free?free+' free':'Full')+'</i></button>';
+    }
+    h += '</div>';
+    if(book.date){
+      var dd = NBB.parse(book.date), sl = NBB.slotsFor(dd), fee = NBB.feeFor(dd);
+      h += '<div class="pad" style="margin-top:18px"><div style="display:flex;justify-content:space-between;align-items:baseline"><h2>'+NBB.nice(book.date,{day:true})+'</h2><span class="muted" style="font-size:12px">'+(dd.getDay()===4?'Evening appointment':'')+'</span></div><div class="slots" style="margin-top:12px">'+
+        sl.map(function(s){var tk=NBB.taken(S,book.date,s); var end=endTime(s); return '<button class="slot'+(tk?' taken':'')+(book.time===s?' on':'')+'" '+(tk?'disabled':'data-time="'+s+'"')+'><b>'+s+'</b><small>'+(tk?'Booked':'until '+end)+'</small></button>';}).join('')+
+        '</div><p class="note" style="margin-top:12px">'+(fee?'A £20 booking fee applies to weekend and Thursday evening appointments. It comes off your dress if you say yes on the day.':'No booking fee on Tuesdays and Wednesdays.')+'</p></div>';
+      if(book.time){
+        var max = NBB.guestsFor(dd); if(book.guests>max) book.guests=max;
+        h += '<div class="pad" style="margin-top:6px"><div class="card" style="display:flex;align-items:center;justify-content:space-between"><div><b style="font-weight:500">Guests</b><div class="note">Up to '+max+' on '+(max===3?'weekends':'weekdays')+'. Children welcome.</div></div>'+
+          '<div class="stepper"><button data-g="-1">−</button><b>'+book.guests+'</b><button data-g="1">+</button></div></div></div>';
+        h += '<div class="pad" style="margin-top:18px"><button class="btn" data-bk="next">Continue</button></div>';
+      }
+    }
+  } else if(book.step===1){
+    var sils = isProm()? [['Fitted','p-royal-fitted'],['A-line','p-blue-satin'],['Fishtail','p-blue-fishtail'],['Ballgown','p-burgundy-ballgown']] : [['A-line','b-lace-aline'],['Fitted','b-halter-crepe'],['Fishtail','b-fit-flare'],['Ballgown','b-ballgown-garden']];
+    var budgets = isProm()? ['£399 to £499','£499 to £599','£599 to £699','Not sure yet'] : ['£1,000 to £1,500','£1,500 to £2,000','£2,000 to £2,500','Sample sale gowns','Not sure yet'];
+    h += '<div class="pad"><div class="eyebrow">Step 2 of 3</div><h1 style="margin:6px 0 4px">Your <em>style</em></h1><p class="note" style="margin:0 0 16px">Naomi reads this before you arrive, so the right gowns are waiting for you.</p>'+
+      '<b style="font-weight:500;font-size:14px">Shapes you like</b><div class="sils" style="margin:10px 0 20px">'+
+      sils.map(function(s){return '<button class="sil'+(book.sil.indexOf(s[0])>-1?' on':'')+'" data-sil="'+s[0]+'"><img src="'+img(s[1])+'" alt=""><span>'+s[0]+'</span></button>';}).join('')+'</div>'+
+      '<b style="font-weight:500;font-size:14px">Budget</b><div class="wrapchips" style="margin:10px 0 20px">'+budgets.map(function(b){return '<button class="chip'+(book.budget===b?' on':'')+'" data-budget="'+b+'">'+b+'</button>';}).join('')+'</div>'+
+      '<p class="note" style="margin:-8px 0 18px">Interest-free payment plans on every '+(isProm()?'dress':'gown')+'.</p>'+
+      '<b style="font-weight:500;font-size:14px">Anything else Naomi should know?</b><textarea class="input" id="bkNotes" rows="3" style="margin-top:10px;resize:none" placeholder="'+(isProm()?'Colours you love, anything you want to avoid':'Venue, season, sleeves or no sleeves, who you\'re bringing')+'">'+esc(book.notes)+'</textarea>'+
+      (S.shortlist.length?'<div class="card" style="margin-top:16px;display:flex;align-items:center;gap:12px"><div style="display:flex">'+S.shortlist.slice(0,3).map(function(id,i){return '<img src="'+img(NBB.dress(id).img)+'" style="width:36px;height:48px;object-fit:cover;border-radius:8px;margin-left:'+(i?'-10px':'0')+';border:2px solid #fff">';}).join('')+'</div><div class="note">Your '+S.shortlist.length+' saved '+(isProm()?'dresses':'gowns')+' go to Naomi with your booking</div></div>':'')+
+      '<div style="height:18px"></div><button class="btn" data-bk="next">Continue</button></div>';
+  } else if(book.step===2){
+    var d2 = NBB.parse(book.date), fee2 = NBB.feeFor(d2);
+    h += '<div class="pad"><div class="eyebrow">Step 3 of 3</div><h1 style="margin:6px 0 14px">Check and <em>confirm</em></h1>'+
+      '<div class="card"><div class="feeline"><span class="muted">Day</span><span>'+NBB.nice(book.date,{day:true})+'</span></div>'+
+      '<div class="feeline"><span class="muted">Time</span><span>'+book.time+' to '+endTime(book.time)+'</span></div>'+
+      '<div class="feeline"><span class="muted">Guests</span><span>You + '+book.guests+'</span></div>'+
+      '<div class="feeline"><span class="muted">Style</span><span>'+(book.sil.join(', ')||'Open to anything')+'</span></div>'+
+      '<div class="feeline"><span class="muted">Budget</span><span>'+(book.budget||'Not sure yet')+'</span></div>'+
+      '<div class="feeline"><span class="muted">Booking fee</span><span>'+(fee2?'£20, comes off your dress':'None')+'</span></div></div>'+
+      '<p class="note" style="margin:14px 2px 18px">Nothing to pay now. Naomi will be in touch before the day to find out a little more about you'+(isProm()?'':' and your wedding')+'.</p>'+
+      '<button class="btn gold" data-bk="confirm">Book my appointment</button></div>';
+  } else {
+    var d3 = NBB.parse(book.date);
+    h += '<div class="pad" style="text-align:center;padding-top:20px"><div class="done-ring">'+I.check+'</div><h1 style="margin:18px 0 8px">You\'re <em>booked in</em></h1>'+
+      '<p class="muted" style="font-size:15px;line-height:1.55;margin:0 0 22px">'+NBB.DAYS[d3.getDay()]+' '+NBB.nice(book.date)+' at '+book.time+'.<br>We can\'t wait to meet you, '+esc(S.me.name)+'.</p></div>'+
+      '<div class="pad"><div class="card"><div class="eyebrow" style="margin-bottom:6px">We\'ll remind you</div>'+
+      remindRow(I.bell,'A week before','What to bring and what to wear underneath',true)+remindRow(I.bell,'The day before','Your time, parking and directions',true)+remindRow(I.heart,'Add to your shortlist','Save gowns any time before you come in',true)+
+      '</div><div style="height:16px"></div><button class="btn ghost" data-go="gowns">Browse '+(isProm()?'dresses':'gowns')+'</button><div style="height:10px"></div><button class="btn" data-go="home">Done</button></div>';
+  }
+  return shell(h,{top:top});
+}
+function endTime(s){ var p=s.split(':'), m=+p[0]*60+ +p[1]+90; return Math.floor(m/60)+':'+String(m%60).padStart(2,'0'); }
+function remindRow(ic,b,s,on){ return '<div class="remind"><div class="ic">'+ic+'</div><div><b>'+b+'</b><small>'+s+'</small></div><button class="toggle'+(on?'':' off')+'" data-toggle></button></div>'; }
+
+/* ---------------- gowns ---------------- */
+function gownsView(){
+  var kind = gownsKind || (isProm()?'prom':'bridal');
+  var list = NBB.DRESSES.filter(function(d){return d.kind===kind && (gownsSil==='All'||d.sil===gownsSil);});
+  var h = '<div class="pad"><h1 style="margin:2px 0 14px">'+(kind==='prom'?'Prom <em>dresses</em>':'Bridal <em>gowns</em>')+'</h1></div>'+
+    '<div class="seg"><button data-kind="bridal" class="'+(kind==='bridal'?'on':'')+'">Bridal</button><button data-kind="prom" class="'+(kind==='prom'?'on':'')+'">Prom</button></div>'+
+    '<div class="chips" style="margin-bottom:16px">'+['All','A-line','Fitted','Fishtail','Ballgown'].map(function(s){return '<button class="chip'+(gownsSil===s?' on':'')+'" data-silf="'+s+'">'+s+'</button>';}).join('')+'</div>';
+  if(kind==='prom' && isProm()) h += '<div class="pad" style="margin:-4px 0 14px"><p class="note" style="margin:0">Showing what\'s still available for <b style="color:var(--ink);font-weight:500">'+esc(S.me.school)+'</b>.</p></div>';
+  h += '<div class="grid">'+list.map(function(d){
+    var on = S.shortlist.indexOf(d.id)>-1, tk = (d.kind==='prom' && isProm()) ? NBB.promTaken(S, S.me.school, d.id) : null;
+    return '<div class="gown"><button style="background:none;border:0;padding:0;width:100%;text-align:left" data-dress="'+d.id+'"><img src="'+img(d.img)+'" alt="'+esc(d.name)+'" style="'+(tk?'opacity:.45':'')+'"><div class="nm">'+esc(d.name)+'</div><div class="pr">'+d.band+'</div></button>'+
+      (tk?'<span class="tag">Taken at your school</span>':'')+'<button class="heart'+(on?' on':'')+'" data-heart="'+d.id+'" aria-label="Save">'+I.heart+'</button></div>';
+  }).join('')+'</div>';
+  if(!list.length) h += '<p class="pad muted">Nothing in this shape yet. Ask Naomi, new samples arrive all the time.</p>';
+  if(kind==='bridal') h += '<div class="pad" style="margin-top:22px"><div class="card"><div class="eyebrow">Sample sale</div><p class="note" style="margin:8px 0 12px">Ready-to-take-home samples from £499 to £1,200. Paid in full and collected the same day.</p>'+
+    S.samples.map(function(s){var d=NBB.dress(s.dress); return '<div class="remind"><img src="'+img(d.img)+'" style="width:42px;height:56px;object-fit:cover;border-radius:10px"><div><b>'+esc(d.name)+'</b><small>'+s.size+' · <s>'+NBB.money(s.was)+'</s> '+NBB.money(s.now)+'</small></div></div>';}).join('')+'</div></div>';
+  return shell(h);
+}
+function dressSheet(id){
+  var d = NBB.dress(id), on = S.shortlist.indexOf(id)>-1, tk = (d.kind==='prom' && isProm()) ? NBB.promTaken(S,S.me.school,id) : null;
+  var h = '<div class="sheet" data-close><div class="in"><img class="big" src="'+img(d.img)+'" alt=""><div class="pad" style="padding-top:18px">'+
+    '<div class="eyebrow">'+(d.kind==='prom'?'To The Nines prom':'Bridal collection')+' · '+d.sil+'</div><h2 style="margin:6px 0 4px;font-size:24px">'+esc(d.name)+'</h2><div class="muted" style="font-size:14px">'+d.band+(d.kind==='bridal'?' · sample sizes UK 10 to UK 32':' · order in your size')+'</div>';
+  if(d.kind==='prom' && isProm()){
+    h += tk ? '<div class="card" style="margin-top:14px;background:#F7ECEA;border-color:#EBCFCB"><b style="font-weight:500">Already chosen for '+esc(S.me.school)+'</b><div class="note" style="margin-top:4px">Our promise: no two girls from the same school in the same dress. Have a look at the others in this shape.</div></div>'
+      : '<div class="card" style="margin-top:14px;background:#EEF4EF;border-color:#D3E3D7"><b style="font-weight:500;color:var(--ok)">Available for '+esc(S.me.school)+'</b><div class="note" style="margin-top:4px">Nobody from your school has this one. Say yes and it\'s yours alone.</div></div>';
+  } else if(d.kind==='bridal'){
+    h += '<p class="note" style="margin:14px 0 0">Most gowns take up to nine months to arrive, then two to three months for alterations. Save it and Naomi will have it ready for your appointment.</p>';
+  }
+  h += '<div style="height:18px"></div><button class="btn'+(on?' ghost':' gold')+'" data-heart="'+id+'" '+(tk?'disabled':'')+'>'+(on?'Saved to your shortlist':'Save to my shortlist')+'</button>';
+  if(!S.myAppt) h += '<div style="height:10px"></div><button class="btn ghost" data-go="book">Book to try it on</button>';
+  h += '</div></div></div>';
+  return h;
+}
+
+/* ---------------- journey ---------------- */
+function journeyView(){
+  if(isProm()) return promJourney();
+  var h = '<div class="pad"><div class="eyebrow">'+NBB.nice(S.me.date,{year:true})+(S.me.venue?' · '+esc(S.me.venue):'')+'</div><h1 style="margin:6px 0 16px">Your <em>dress</em></h1></div>';
+  if(!S.myDress){
+    var orderBy = NBB.addDays(NBB.parse(S.me.date), -365), left = NBB.daysBetween(NBB.today(), orderBy);
+    h += '<div class="pad"><div class="card" style="background:#FBF1E6;border-color:#EBD7BF"><div class="eyebrow">Good to know</div><h2 style="margin:6px 0 8px">'+(left>0?'Say yes by '+NBB.nice(orderBy,{year:true}):'Time to find the one')+'</h2>'+
+      '<p class="note" style="margin:0">Gowns can take nine months to arrive and alterations take two to three more. '+(left>0?'Saying yes by then leaves room for everything, with no rush fees.':'Your date is under a year away, so Naomi will look at gowns that can arrive in time.')+'</p></div></div>';
+    h += '<div class="pad" style="margin-top:16px"><div class="card"><div class="eyebrow" style="margin-bottom:12px">How it works after you say yes</div><div class="tl">'+
+      NBB.STAGES.map(function(s,i){return '<div class="st"><b>'+s+'</b><small>'+['Your gown is chosen, we celebrate (selfie wall included)','50% today, the rest when your gown is ready to ship','We order with the designer in your size','We let you know the moment it lands in Cleethorpes','Usually two or three, booked right here','Your gown, steamed and ready for the big day'][i]+'</small></div>';}).join('')+
+      '</div></div><div style="height:16px"></div><button class="btn gold" data-demo="yes">See it after you say yes</button><p class="note" style="text-align:center;margin-top:10px">A quick look at how your dress page fills in</p></div>';
+    return shell(h);
+  }
+  var md = S.myDress, d = NBB.dress(md.dress), stage = md.stage, pct = Math.round(md.paid/md.total*100);
+  h += '<div class="pad"><div class="card" style="display:flex;gap:14px;align-items:center"><img src="'+img(d.img)+'" style="width:76px;height:100px;object-fit:cover;border-radius:14px"><div><div class="eyebrow">Your gown</div><div style="font-family:var(--serif);font-size:18px;margin-top:4px">'+esc(d.name)+'</div><div class="note">Ordered in UK '+md.size+' · arriving around '+NBB.nice(md.arrive,{year:true})+'</div></div></div></div>';
+  h += '<div class="pad" style="margin-top:14px"><div class="card"><div class="eyebrow" style="margin-bottom:14px">Where it is now</div><div class="tl">'+
+    NBB.STAGES.map(function(s,i){var sub=[NBB.nice(md.said,{short:true}),'50% paid, '+NBB.nice(md.said,{short:true}),'With the designer',' Around '+NBB.nice(md.arrive,{short:true,year:true}),'First fitting around '+NBB.nice(NBB.addDays(NBB.parse(md.arrive),21),{short:true,year:true}),'Two weeks before the wedding'][i];
+      return '<div class="st '+(i<stage?'done':i===stage?'now':'')+'"><b>'+s+'</b><small>'+sub+'</small></div>';}).join('')+'</div></div></div>';
+  h += '<div class="pad" style="margin-top:14px"><div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><div class="eyebrow">Payment plan</div><span class="muted" style="font-size:12px">Interest free</span></div>'+
+    '<div style="font-family:var(--serif);font-size:30px;margin:10px 0 2px">'+NBB.money(md.paid)+' <span class="muted" style="font-size:15px;font-family:var(--sans)">of '+NBB.money(md.total)+'</span></div>'+
+    '<div class="bar" style="margin:10px 0 4px"><i style="width:'+pct+'%"></i></div>'+
+    '<div class="kv"><span class="muted">Next payment</span><span>'+NBB.money(md.monthly)+' on '+NBB.nice(md.nextDue)+'</span></div>'+
+    '<div class="kv"><span class="muted">Left to pay</span><span>'+NBB.money(md.total-md.paid)+'</span></div>'+
+    '<div style="height:14px"></div><button class="btn" data-pay>'+(md.paid>=md.total?'All paid, thank you':'Pay '+NBB.money(md.monthly)+' now')+'</button></div></div>';
+  h += '<div class="pad" style="margin-top:14px"><div class="card"><div class="eyebrow" style="margin-bottom:4px">Reminders</div>'+
+    remindRow(I.bell,'When your gown arrives','We\'ll message you the day it lands',true)+remindRow(I.cal,'Fitting reminders','Bring your shoes and underwear for the day',true)+remindRow(I.pound,'Payment reminders','Three days before each payment',true)+'</div></div>';
+  return shell(h);
+}
+function promJourney(){
+  var me = S.me, mine = S.shortlist.map(NBB.dress).filter(function(d){return d && d.kind==='prom';});
+  var h = '<div class="pad"><div class="eyebrow">'+esc(me.school)+' · '+NBB.nice(me.date,{year:true})+'</div><h1 style="margin:6px 0 16px">Your <em>prom</em></h1>'+
+    '<div class="card" style="background:#FBF1E6;border-color:#EBD7BF"><div class="eyebrow">Exclusive prom promise</div><p class="quote" style="margin:8px 0 6px">No one at '+esc(me.school)+' will wear your dress.</p><p class="note" style="margin:0">When you say yes, your dress is locked to your school. Nobody else from '+esc(me.school)+' can buy it here.</p></div></div>';
+  h += '<div class="sec"><h2>Your shortlist</h2><a data-go="gowns">Add more</a></div><div class="pad">';
+  if(!mine.length) h += '<div class="card note">Heart the dresses you love and we\'ll check each one against your school.</div>';
+  mine.forEach(function(d){ var tk = NBB.promTaken(S, me.school, d.id), mineSold = S.myDress && S.myDress.dress===d.id;
+    h += '<div class="card" style="display:flex;gap:12px;align-items:center;margin-bottom:10px"><img src="'+img(d.img)+'" style="width:58px;height:78px;object-fit:cover;border-radius:12px"><div style="flex:1"><b style="font-weight:500;font-size:14px">'+esc(d.name)+'</b><div class="note">'+d.band+'</div>'+
+      '<div style="font-size:12.5px;margin-top:4px;color:'+(mineSold?'var(--gold)':tk?'var(--bad)':'var(--ok)')+'">'+(mineSold?'Yours, locked to '+esc(me.school):tk?'Already chosen at your school':'Available for your school')+'</div></div></div>'; });
+  h += '</div>';
+  if(mine.some(function(d){return !NBB.promTaken(S,me.school,d.id);}) && !S.myDress){
+    var first = mine.filter(function(d){return !NBB.promTaken(S,me.school,d.id);})[0];
+    h += '<div class="pad" style="margin-top:6px"><button class="btn gold" data-lock="'+first.id+'">Say yes and lock it to my school</button><p class="note" style="text-align:center;margin-top:10px">In the boutique this happens when you pay your deposit</p></div>';
+  }
+  h += '<div class="pad" style="margin-top:16px"><div class="card"><div class="eyebrow">Payment plan</div><p class="note" style="margin:8px 0 0">Spread the cost of your dress before prom, interest free. Your plan and reminders show up here once you say yes.</p></div></div>';
+  return shell(h);
+}
+
+/* ---------------- chat ---------------- */
+function chatView(){
+  S.messages.forEach(function(m){ m.unread=false; }); save();
+  var top = '<div class="top"><div style="display:flex;align-items:center;gap:10px"><div class="avatar" style="width:40px;height:40px">N</div><div><b style="font-weight:500">Naomi</b><div class="muted" style="font-size:12px">Usually replies the same day</div></div></div></div>';
+  var h = '<div class="msgs">'+S.messages.map(function(m){return '<div class="msg '+(m.me?'me':'them')+'">'+esc(m.t)+'<small>'+esc(m.at)+'</small></div>';}).join('')+'</div>';
+  var quick = isProm()? ['Can I bring my mum and nan?','Do you do payment plans?','Can I order in a different colour?'] : ['What should I wear underneath?','Can I bring my little girl?','How do payment plans work?'];
+  h += '<div class="chips" style="margin-top:12px">'+quick.map(function(q){return '<button class="chip" data-q="'+esc(q)+'">'+esc(q)+'</button>';}).join('')+'</div>';
+  var compose = '<form class="compose" id="cf"><input id="ci" placeholder="Message Naomi" autocomplete="off"><button aria-label="Send">'+I.send+'</button></form>';
+  return shell(h,{top:top,compose:compose});
+}
+var ANSWERS = {
+  'What should I wear underneath?':'Nude, seamless underwear is perfect, and a strapless bra if you have one. We have everything else here, shoes included x',
+  'Can I bring my little girl?':'Of course! Children are always welcome at your appointment. Bride plus 2 guests on weekdays, plus 3 at weekends x',
+  'How do payment plans work?':'It\'s 50% when you order, then the rest spread however suits you, interest free, until your gown is ready to ship x',
+  'Can I bring my mum and nan?':'Yes please! Up to 2 guests on weekdays and 3 at weekends x',
+  'Do you do payment plans?':'We do, interest free on every prom dress. Pay it off bit by bit before the big night x',
+  'Can I order in a different colour?':'Most of the To The Nines range comes in other colours, ask me at your appointment and I\'ll show you the swatches x'
+};
+function sendMsg(t){
+  if(!t) return; var now = new Date(), at = String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
+  S.messages.push({me:true,t:t,at:at}); save(); render();
+  setTimeout(function(){ S.messages.push({me:false,t:ANSWERS[t]||'Thanks '+S.me.name+'! I\'m with a bride right now, I\'ll reply as soon as I\'m out x',at:at,unread:view!=='chat'}); save(); render(); }, 1300);
+}
+
+/* ---------------- render + events ---------------- */
+function render(){
+  if(!S.me){ onboarding(0); return; }
+  var html = view==='book'?bookView():view==='gowns'?gownsView():view==='journey'?journeyView():view==='chat'?chatView():home();
+  if(sheet) html += dressSheet(sheet);
+  var sc = document.getElementById('sc'), keep = sc && phone.getAttribute('data-v')===view+(book?book.step:'') ? sc.scrollTop : 0;
+  phone.innerHTML = html; phone.setAttribute('data-v', view+(book?book.step:''));
+  var sc2 = document.getElementById('sc'); if(sc2){ sc2.scrollTop = keep; if(view==='chat') sc2.scrollTop = sc2.scrollHeight; }
+  var cf = document.getElementById('cf'); if(cf) cf.addEventListener('submit', function(e){ e.preventDefault(); sendMsg(document.getElementById('ci').value.trim()); });
+}
+function go(v){ view=v; sheet=null; if(v!=='book' && book && book.step===3) book=null; if(v==='book' && book && book.step===3) book=null; var sc=document.getElementById('sc'); if(sc) sc.scrollTop=0; phone.setAttribute('data-v',''); render(); }
+
+phone.addEventListener('click', function(e){
+  if(!S.me) return;
+  var t;
+  if((t=e.target.closest('[data-tab]'))) return go(t.getAttribute('data-tab'));
+  if((t=e.target.closest('[data-go]'))) return go(t.getAttribute('data-go'));
+  if((t=e.target.closest('[data-heart]'))){ e.stopPropagation(); var id=t.getAttribute('data-heart'), i=S.shortlist.indexOf(id);
+    if(i>-1){S.shortlist.splice(i,1); toast('Removed from your shortlist');} else {S.shortlist.push(id); toast(isProm()?'Saved, nobody at your school has it':'Saved. Naomi will have it ready');}
+    if(S.myAppt){ S.myAppt.shortlist = S.shortlist.slice(); syncAppt(); }
+    save(); render(); return; }
+  if((t=e.target.closest('[data-dress]'))){ sheet=t.getAttribute('data-dress'); render(); return; }
+  if(e.target.matches('[data-close]')){ sheet=null; render(); return; }
+  if((t=e.target.closest('[data-kind]'))){ gownsKind=t.getAttribute('data-kind'); gownsSil='All'; render(); return; }
+  if((t=e.target.closest('[data-silf]'))){ gownsSil=t.getAttribute('data-silf'); render(); return; }
+  if((t=e.target.closest('[data-day]'))){ book.date=t.getAttribute('data-day'); book.time=null; render(); return; }
+  if((t=e.target.closest('[data-time]'))){ book.time=t.getAttribute('data-time'); render(); var sc=document.getElementById('sc'); if(sc) sc.scrollTo({top:sc.scrollHeight,behavior:'smooth'}); return; }
+  if((t=e.target.closest('[data-g]'))){ var mx=NBB.guestsFor(NBB.parse(book.date)); book.guests=Math.max(0,Math.min(mx,book.guests+ +t.getAttribute('data-g'))); render(); return; }
+  if((t=e.target.closest('[data-sil]'))){ var s=t.getAttribute('data-sil'), k=book.sil.indexOf(s); if(k>-1) book.sil.splice(k,1); else book.sil.push(s); render(); return; }
+  if((t=e.target.closest('[data-budget]'))){ book.budget=t.getAttribute('data-budget'); render(); return; }
+  if((t=e.target.closest('[data-bk]'))){ var a=t.getAttribute('data-bk'); var n=document.getElementById('bkNotes'); if(n) book.notes=n.value;
+    if(a==='back') book.step--; else if(a==='next') book.step++; else if(a==='confirm') confirmBooking();
+    phone.setAttribute('data-v',''); render(); return; }
+  if((t=e.target.closest('[data-toggle]'))){ t.classList.toggle('off'); return; }
+  if((t=e.target.closest('[data-q]'))){ sendMsg(t.getAttribute('data-q')); return; }
+  if((t=e.target.closest('[data-demo]'))){ var dd=S.shortlist.map(NBB.dress).filter(function(x){return x&&x.kind==='bridal';})[0] || NBB.dress('b1');
+    var said=NBB.addDays(NBB.today(),-34), total=1890;
+    S.myDress={dress:dd.id,size:14,said:NBB.iso(said),arrive:NBB.iso(NBB.addDays(said,250)),stage:2,total:total,paid:total/2+158,monthly:158,nextDue:NBB.iso(NBB.addDays(NBB.today(),9))};
+    save(); render(); toast('This is your dress page after you say yes'); return; }
+  if((t=e.target.closest('[data-pay]'))){ var md=S.myDress; if(md.paid<md.total){ md.paid=Math.min(md.total,md.paid+md.monthly); md.nextDue=NBB.iso(NBB.addDays(NBB.parse(md.nextDue),30)); save(); render(); toast('Payment received, thank you'); } return; }
+  if((t=e.target.closest('[data-lock]'))){ var pid=t.getAttribute('data-lock'); S.myDress={dress:pid}; S.prom.push({school:S.me.school,dress:pid,name:S.me.name,date:NBB.iso(NBB.today()),fromApp:true}); save(); render(); toast('Locked to '+S.me.school); return; }
+});
+function syncAppt(){ for(var i=0;i<S.appts.length;i++) if(S.appts[i].id===S.myAppt.id) S.appts[i].shortlist=S.myAppt.shortlist; }
+function confirmBooking(){
+  var d=NBB.parse(book.date);
+  var a={id:'me'+Date.now(),date:book.date,time:book.time,name:S.me.name+(S.me.kind==='prom'?' (prom)':''),guests:book.guests,kind:S.me.kind,note:book.notes||(book.sil.length?'Likes '+book.sil.join(', ').toLowerCase():'Open to anything'),
+    budget:book.budget||'Not sure yet',wedding:S.me.kind==='bridal'?S.me.date:null,school:S.me.school||null,fee:NBB.feeFor(d),source:'App',shortlist:S.shortlist.slice(),sil:book.sil.slice(),fromApp:true};
+  S.appts.push(a); S.myAppt=a; book.step=3; save();
+  setTimeout(function(){ S.messages.push({me:false,t:'Lovely, you\'re booked in for '+NBB.DAYS[d.getDay()]+' at '+book.time+'! I\'ll message you before the day to hear a bit more about '+(S.me.kind==='prom'?'what you\'re looking for':'your wedding')+'. Naomi x',at:'Just now',unread:true}); save(); render(); }, 2200);
+}
+
+render();
+})();
+</script>
+</body>
+</html>

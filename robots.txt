@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://operasolutions.tech/sitemap.xml
