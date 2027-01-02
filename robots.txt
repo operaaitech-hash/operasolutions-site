@@ -1,0 +1,61 @@
+User-agent: *
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /book/manage/
+Disallow: /pay/
+Disallow: /go/
+
+Sitemap: https://operasolutions.tech/sitemap.xml
